@@ -1,0 +1,1674 @@
+{
+ "_doc": "Sorts des tours. kind: projectile | instant | aoe | line | self_aoe | glyph | trap | buff_towers | heal_allies | shield_allies | debuff_aoe | push. dmg = [min,max] par coup. cd = recharge (s) pour les sorts secondaires ; l'attaque principale suit la cadence de la tour. radius/length en px. effects: slow{pct,dur} dot{dmg,dur} vuln{el,pct,dur} stun{dur} push{dist} weaken{pct,dur} ap_delay{dur} lifesteal{pct} gold{amount} execute{below,mult} gamble{min,max} crit{chance,mult} rate_buff{pct,dur} heal{amount} shield{amount,dur}. icon = id d'icône (clips/spells/icons). dofus = id du sort Rétro. Les visuels (animation de lancement, clip, trajectoire, timing) ne sont PAS ici : ils viennent de spell_catalog.json via 'dofus'.",
+ "spells": {
+  "cra_fleche_magique": {
+   "name": "Flèche Magique",
+   "dofus": 161,
+   "icon": 161,
+   "kind": "projectile",
+   "el": "feu",
+   "dmg": [
+    16.9,
+    24.4
+   ],
+   "speed": 1400,
+   "effects": []
+  },
+  "cra_tir_critique": {
+   "name": "Tir Critique",
+   "dofus": 162,
+   "icon": 162,
+   "kind": "buff_self",
+   "cd": 29.2,
+   "dur": 5,
+   "effects": [
+    {
+     "type": "crit",
+     "chance": 40,
+     "mult": 1.6
+    }
+   ],
+   "desc": "Pendant 5 s, 40 % de coups critiques."
+  },
+  "cra_fleche_enflammee": {
+   "name": "Flèche Enflammée",
+   "dofus": 165,
+   "icon": 165,
+   "kind": "line",
+   "el": "feu",
+   "dmg": [
+    30,
+    41.2
+   ],
+   "length": 300,
+   "width": 70,
+   "effects": [
+    {
+     "type": "dot",
+     "dmg": 4,
+     "dur": 3
+    }
+   ]
+  },
+  "cra_fleche_explosive": {
+   "name": "Flèche Explosive",
+   "dofus": 179,
+   "icon": 179,
+   "kind": "aoe",
+   "el": "feu",
+   "dmg": [
+    71.2,
+    93.8
+   ],
+   "radius": 130,
+   "cd": 14.6,
+   "effects": [],
+   "target": "densest"
+  },
+  "cra_pluie_ardente": {
+   "name": "Flèche Persécutrice",
+   "dofus": 176,
+   "icon": 176,
+   "kind": "projectile",
+   "el": "feu",
+   "dmg": [
+    41.2,
+    56.2
+   ],
+   "cd": 8.3,
+   "multishot": 3,
+   "effects": [
+    {
+     "type": "dot",
+     "dmg": 6,
+     "dur": 3
+    }
+   ]
+  },
+  "cra_fleche_destructrice": {
+   "name": "Flèche Destructrice",
+   "dofus": 175,
+   "icon": 175,
+   "kind": "projectile",
+   "el": "terre",
+   "dmg": [
+    103.1,
+    131.2
+   ],
+   "speed": 1700,
+   "effects": [],
+   "target": "strongest"
+  },
+  "cra_fleche_punitive": {
+   "name": "Flèche Punitive",
+   "dofus": 171,
+   "icon": 171,
+   "kind": "projectile",
+   "el": "terre",
+   "dmg": [
+    168.8,
+    225
+   ],
+   "cd": 18.8,
+   "effects": [
+    {
+     "type": "execute",
+     "below": 30,
+     "mult": 1.8
+    }
+   ],
+   "target": "strongest",
+   "desc": "Dégâts ×1,8 sur un monstre sous 30 % de ses PV."
+  },
+  "cra_oeil_de_taupe": {
+   "name": "Oeil de Taupe",
+   "dofus": 168,
+   "icon": 168,
+   "kind": "debuff_aoe",
+   "el": "eau",
+   "dmg": [
+    37.5,
+    48.8
+   ],
+   "radius": 120,
+   "cd": 20.8,
+   "effects": [
+    {
+     "type": "vuln",
+     "el": "terre",
+     "pct": 25,
+     "dur": 5
+    }
+   ],
+   "target": "densest"
+  },
+  "feca_bulle": {
+   "name": "Bulle",
+   "dofus": 19,
+   "icon": 19,
+   "kind": "projectile",
+   "el": "eau",
+   "dmg": [
+    16.9,
+    26.2
+   ],
+   "speed": 900,
+   "effects": []
+  },
+  "feca_attaque_naturelle": {
+   "name": "Attaque Naturelle",
+   "dofus": 3,
+   "icon": 3,
+   "kind": "instant",
+   "el": "feu",
+   "dmg": [
+    22.5,
+    33.8
+   ],
+   "effects": []
+  },
+  "feca_attaque_nuageuse": {
+   "name": "Attaque Nuageuse",
+   "dofus": 9,
+   "icon": 9,
+   "kind": "instant",
+   "el": "feu",
+   "dmg": [
+    30,
+    56.2
+   ],
+   "effects": []
+  },
+  "feca_armure_aqueuse": {
+   "name": "Armure Aqueuse",
+   "dofus": 18,
+   "icon": 18,
+   "kind": "shield_allies",
+   "cd": 16.7,
+   "radius": 360,
+   "effects": [
+    {
+     "type": "shield",
+     "amount": 40,
+     "dur": 8
+    }
+   ],
+   "desc": "Bouclier de 40 PV sur les invocations alliées proches."
+  },
+  "feca_armure_incandescente": {
+   "name": "Armure Incandescente",
+   "dofus": 1,
+   "icon": 1,
+   "kind": "shield_allies",
+   "cd": 16.7,
+   "radius": 380,
+   "effects": [
+    {
+     "type": "shield",
+     "amount": 70,
+     "dur": 8
+    },
+    {
+     "type": "thorns",
+     "dmg": 6
+    }
+   ]
+  },
+  "feca_glyphe_aveuglement": {
+   "name": "Glyphe d'Aveuglement",
+   "dofus": 12,
+   "icon": 12,
+   "kind": "glyph",
+   "cd": 18.8,
+   "radius": 95,
+   "dur": 4,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "weaken",
+     "pct": 40,
+     "dur": 1
+    },
+    {
+     "type": "slow",
+     "pct": 15,
+     "dur": 1
+    }
+   ],
+   "color": "#7f8cff",
+   "target": "path_ahead"
+  },
+  "feca_glyphe_enflamme": {
+   "name": "Glyphe Enflammé",
+   "dofus": 10,
+   "icon": 10,
+   "kind": "glyph",
+   "el": "feu",
+   "cd": 14.6,
+   "radius": 110,
+   "dur": 5,
+   "tick": 0.5,
+   "dmg": [
+    13.1,
+    16.9
+   ],
+   "effects": [],
+   "color": "#ff5a1e",
+   "target": "path_ahead"
+  },
+  "feca_glyphe_agressif": {
+   "name": "Glyphe Agressif",
+   "dofus": 17,
+   "icon": 17,
+   "kind": "glyph",
+   "el": "feu",
+   "cd": 20.8,
+   "radius": 130,
+   "dur": 4,
+   "tick": 0.5,
+   "dmg": [
+    22.5,
+    28.1
+   ],
+   "effects": [
+    {
+     "type": "vuln",
+     "el": "feu",
+     "pct": 15,
+     "dur": 1
+    }
+   ],
+   "color": "#ffb02e",
+   "target": "densest"
+  },
+  "feca_retour_baton": {
+   "name": "Retour du Bâton",
+   "dofus": 8,
+   "icon": 8,
+   "kind": "instant",
+   "el": "neutre",
+   "dmg": [
+    63.8,
+    97.5
+   ],
+   "effects": [
+    {
+     "type": "weaken",
+     "pct": 25,
+     "dur": 4
+    },
+    {
+     "type": "push",
+     "dist": 30
+    }
+   ]
+  },
+  "feca_aveuglement": {
+   "name": "Aveuglement",
+   "dofus": 2,
+   "icon": 2,
+   "kind": "instant",
+   "el": "neutre",
+   "dmg": [
+    18.8,
+    30
+   ],
+   "cd": 8.3,
+   "effects": [
+    {
+     "type": "ap_delay",
+     "dur": 3
+    },
+    {
+     "type": "weaken",
+     "pct": 30,
+     "dur": 3
+    }
+   ]
+  },
+  "feca_bouclier": {
+   "name": "Bouclier Féca",
+   "dofus": 7,
+   "icon": 7,
+   "kind": "shield_allies",
+   "cd": 18.8,
+   "radius": 360,
+   "effects": [
+    {
+     "type": "shield",
+     "amount": 120,
+     "dur": 6
+    }
+   ]
+  },
+  "feca_treve": {
+   "name": "Trêve",
+   "dofus": 5,
+   "icon": 5,
+   "kind": "debuff_aoe",
+   "cd": 52.1,
+   "radius": 160,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "stun",
+     "dur": 2.5
+    }
+   ],
+   "target": "densest",
+   "desc": "Fige un groupe 2,5 s."
+  },
+  "osa_fouet": {
+   "name": "Fouet",
+   "dofus": 30,
+   "icon": 30,
+   "kind": "instant",
+   "el": "neutre",
+   "dmg": [
+    9.4,
+    15
+   ],
+   "effects": []
+  },
+  "osa_griffe_spectrale": {
+   "name": "Griffe Spectrale",
+   "dofus": 21,
+   "icon": 21,
+   "kind": "instant",
+   "el": "feu",
+   "dmg": [
+    33.8,
+    48.8
+   ],
+   "effects": []
+  },
+  "osa_corbeau": {
+   "name": "Corbeau",
+   "dofus": 24,
+   "icon": 24,
+   "kind": "projectile",
+   "el": "feu",
+   "dmg": [
+    56.2,
+    75
+   ],
+   "cd": 8.3,
+   "speed": 700,
+   "effects": [
+    {
+     "type": "dot",
+     "dmg": 5,
+     "dur": 3
+    }
+   ]
+  },
+  "osa_soin_animal": {
+   "name": "Soin Animal",
+   "dofus": 25,
+   "icon": 25,
+   "kind": "heal_allies",
+   "cd": 12.5,
+   "radius": 400,
+   "effects": [
+    {
+     "type": "heal",
+     "amount": 35
+    }
+   ]
+  },
+  "osa_cri_ours": {
+   "name": "Cri de l'Ours",
+   "dofus": 23,
+   "icon": 23,
+   "kind": "buff_summons",
+   "cd": 25,
+   "radius": 400,
+   "dur": 6,
+   "effects": [
+    {
+     "type": "summon_dmg",
+     "pct": 50
+    }
+   ]
+  },
+  "enu_lancer_pieces": {
+   "name": "Lancer de Pièces",
+   "dofus": 51,
+   "icon": 51,
+   "kind": "projectile",
+   "el": "eau",
+   "dmg": [
+    15,
+    22.5
+   ],
+   "speed": 1100,
+   "effects": []
+  },
+  "enu_lancer_pieces_bonus": {
+   "name": "Pluie de Pièces",
+   "dofus": 51,
+   "icon": 51,
+   "kind": "projectile",
+   "el": "eau",
+   "dmg": [
+    26.2,
+    33.8
+   ],
+   "cd": 8.3,
+   "multishot": 4,
+   "effects": []
+  },
+  "enu_cupidite": {
+   "name": "Cupidité",
+   "dofus": 52,
+   "icon": 52,
+   "kind": "passive",
+   "effects": [
+    {
+     "type": "gold",
+     "amount": 1
+    }
+   ],
+   "radius": 380,
+   "desc": "+1 kama par monstre vaincu à portée."
+  },
+  "enu_cupidite_2": {
+   "name": "Cupidité",
+   "dofus": 52,
+   "icon": 52,
+   "kind": "passive",
+   "effects": [
+    {
+     "type": "gold",
+     "amount": 3
+    }
+   ],
+   "radius": 420,
+   "desc": "+3 kamas par monstre vaincu à portée."
+  },
+  "enu_lancer_pelle": {
+   "name": "Lancer de Pelle",
+   "dofus": 43,
+   "icon": 43,
+   "kind": "projectile",
+   "el": "terre",
+   "dmg": [
+    30,
+    41.2
+   ],
+   "speed": 900,
+   "effects": []
+  },
+  "enu_pelle_jugement": {
+   "name": "Pelle du Jugement",
+   "dofus": 56,
+   "icon": 56,
+   "kind": "projectile",
+   "el": "eau",
+   "dmg": [
+    45,
+    63.8
+   ],
+   "speed": 1000,
+   "effects": [
+    {
+     "type": "gold",
+     "amount": 1
+    }
+   ]
+  },
+  "enu_pelle_massacrante": {
+   "name": "Pelle Massacrante",
+   "dofus": 58,
+   "icon": 58,
+   "kind": "aoe",
+   "el": "eau",
+   "dmg": [
+    103.1,
+    131.2
+   ],
+   "radius": 110,
+   "cd": 16.7,
+   "effects": [],
+   "target": "densest"
+  },
+  "enu_remblai": {
+   "name": "Remblai",
+   "dofus": 48,
+   "icon": 48,
+   "kind": "aoe",
+   "el": "terre",
+   "dmg": [
+    33.8,
+    45
+   ],
+   "radius": 140,
+   "cd": 12.5,
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 45,
+     "dur": 3
+    }
+   ],
+   "target": "densest"
+  },
+  "enu_maladresse_masse": {
+   "name": "Maladresse de Masse",
+   "dofus": 54,
+   "icon": 54,
+   "kind": "debuff_aoe",
+   "cd": 33.3,
+   "radius": 200,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 30,
+     "dur": 5
+    },
+    {
+     "type": "ap_delay",
+     "dur": 5
+    }
+   ],
+   "target": "densest"
+  },
+  "sram_sournoiserie": {
+   "name": "Sournoiserie",
+   "dofus": 61,
+   "icon": 61,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    22.5,
+    33.8
+   ],
+   "effects": []
+  },
+  "sram_piege_sournois": {
+   "name": "Piège Sournois",
+   "dofus": 65,
+   "icon": 65,
+   "kind": "trap",
+   "el": "terre",
+   "dmg": [
+    75,
+    93.8
+   ],
+   "radius": 90,
+   "cd": 12.5,
+   "max": 3,
+   "effects": []
+  },
+  "sram_piege_masse": {
+   "name": "Piège de Masse",
+   "dofus": 79,
+   "icon": 79,
+   "kind": "trap",
+   "el": "terre",
+   "dmg": [
+    103.1,
+    121.9
+   ],
+   "radius": 140,
+   "cd": 18.8,
+   "max": 2,
+   "effects": []
+  },
+  "sram_piege_mortel": {
+   "name": "Piège Mortel",
+   "dofus": 80,
+   "icon": 80,
+   "kind": "trap",
+   "el": "terre",
+   "dmg": [
+    337.5,
+    412.5
+   ],
+   "radius": 80,
+   "cd": 37.5,
+   "max": 1,
+   "effects": []
+  },
+  "sram_attaque_mortelle": {
+   "name": "Attaque Mortelle",
+   "dofus": 76,
+   "icon": 76,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    75,
+    103.1
+   ],
+   "effects": [
+    {
+     "type": "execute",
+     "below": 25,
+     "mult": 2.0
+    }
+   ]
+  },
+  "sram_poison_insidieux": {
+   "name": "Poison Insidieux",
+   "dofus": 66,
+   "icon": 66,
+   "kind": "instant",
+   "el": "air",
+   "dmg": [
+    7.5,
+    11.2
+   ],
+   "effects": [
+    {
+     "type": "dot",
+     "dmg": 9,
+     "dur": 4
+    }
+   ]
+  },
+  "sram_arnaque": {
+   "name": "Arnaque",
+   "dofus": 70,
+   "icon": 70,
+   "kind": "instant",
+   "el": "air",
+   "dmg": [
+    37.5,
+    48.8
+   ],
+   "cd": 10.4,
+   "effects": [
+    {
+     "type": "gold",
+     "amount": 2
+    }
+   ]
+  },
+  "sram_fourvoiement": {
+   "name": "Fourvoiement",
+   "dofus": 68,
+   "icon": 68,
+   "kind": "aoe",
+   "el": "air",
+   "dmg": [
+    52.5,
+    67.5
+   ],
+   "radius": 130,
+   "cd": 16.7,
+   "effects": [
+    {
+     "type": "dot",
+     "dmg": 8,
+     "dur": 3
+    }
+   ],
+   "target": "densest"
+  },
+  "xel_aiguille": {
+   "name": "Aiguille",
+   "dofus": 83,
+   "icon": 83,
+   "kind": "projectile",
+   "el": "feu",
+   "dmg": [
+    16.9,
+    24.4
+   ],
+   "speed": 1300,
+   "effects": [
+    {
+     "type": "ap_delay",
+     "dur": 0.5
+    }
+   ]
+  },
+  "xel_ralentissement": {
+   "name": "Ralentissement",
+   "dofus": 81,
+   "icon": 81,
+   "kind": "instant",
+   "cd": 8.3,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 40,
+     "dur": 3
+    },
+    {
+     "type": "ap_delay",
+     "dur": 3
+    }
+   ],
+   "target": "fastest"
+  },
+  "xel_gelure": {
+   "name": "Gelure",
+   "dofus": 84,
+   "icon": 84,
+   "kind": "instant",
+   "el": "air",
+   "dmg": [
+    26.2,
+    33.8
+   ],
+   "cd": 6.2,
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 20,
+     "dur": 2
+    }
+   ]
+  },
+  "xel_rayon_obscur": {
+   "name": "Rayon Obscur",
+   "dofus": 92,
+   "icon": 92,
+   "kind": "instant",
+   "el": "feu",
+   "dmg": [
+    45,
+    60
+   ],
+   "effects": [
+    {
+     "type": "ap_delay",
+     "dur": 1.5
+    }
+   ]
+  },
+  "xel_sablier": {
+   "name": "Sablier de Xélor",
+   "dofus": 100,
+   "icon": 100,
+   "kind": "aoe",
+   "el": "feu",
+   "dmg": [
+    56.2,
+    75
+   ],
+   "radius": 140,
+   "cd": 18.8,
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 50,
+     "dur": 3
+    }
+   ],
+   "target": "densest"
+  },
+  "xel_poussiere_temporelle": {
+   "name": "Poussière Temporelle",
+   "dofus": 96,
+   "icon": 96,
+   "kind": "aoe",
+   "el": "feu",
+   "dmg": [
+    84.4,
+    103.1
+   ],
+   "radius": 170,
+   "cd": 25,
+   "effects": [
+    {
+     "type": "ap_delay",
+     "dur": 4
+    }
+   ],
+   "target": "densest"
+  },
+  "xel_frappe": {
+   "name": "Frappe de Xélor",
+   "dofus": 91,
+   "icon": 91,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    93.8,
+    123.8
+   ],
+   "effects": [
+    {
+     "type": "ap_delay",
+     "dur": 2
+    }
+   ],
+   "target": "strongest"
+  },
+  "xel_momification": {
+   "name": "Momification",
+   "dofus": 99,
+   "icon": 99,
+   "kind": "instant",
+   "cd": 33.3,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "stun",
+     "dur": 3
+    }
+   ],
+   "target": "first"
+  },
+  "xel_horloge": {
+   "name": "Horloge",
+   "dofus": 95,
+   "icon": 95,
+   "kind": "instant",
+   "el": "eau",
+   "dmg": [
+    131.2,
+    159.4
+   ],
+   "cd": 14.6,
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 30,
+     "dur": 3
+    }
+   ],
+   "target": "strongest"
+  },
+  "eca_pile_face": {
+   "name": "Pile ou Face",
+   "dofus": 102,
+   "icon": 102,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    15,
+    30
+   ],
+   "effects": [
+    {
+     "type": "gamble",
+     "min": 0.6,
+     "max": 1.8
+    }
+   ]
+  },
+  "eca_trefle": {
+   "name": "Trèfle",
+   "dofus": 104,
+   "icon": 104,
+   "kind": "buff_self",
+   "cd": 31.2,
+   "dur": 5,
+   "effects": [
+    {
+     "type": "crit",
+     "chance": 50,
+     "mult": 2.0
+    }
+   ]
+  },
+  "eca_esprit_felin": {
+   "name": "Esprit Félin",
+   "dofus": 108,
+   "icon": 108,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    56.2,
+    93.8
+   ],
+   "effects": [
+    {
+     "type": "gamble",
+     "min": 0.5,
+     "max": 2.2
+    }
+   ]
+  },
+  "eca_tout_ou_rien": {
+   "name": "Tout ou Rien",
+   "dofus": 119,
+   "icon": 119,
+   "kind": "aoe",
+   "el": "neutre",
+   "dmg": [
+    37.5,
+    262.5
+   ],
+   "radius": 120,
+   "cd": 16.7,
+   "effects": [],
+   "target": "densest",
+   "desc": "Dégâts très variables, minimum garanti de 20."
+  },
+  "eca_bluff": {
+   "name": "Bluff",
+   "dofus": 109,
+   "icon": 109,
+   "kind": "instant",
+   "el": "air",
+   "dmg": [
+    18.8,
+    33.8
+   ],
+   "effects": [
+    {
+     "type": "gamble",
+     "min": 0.7,
+     "max": 1.5
+    }
+   ]
+  },
+  "eca_roue_fortune": {
+   "name": "Roue de la Fortune",
+   "dofus": 106,
+   "icon": 106,
+   "kind": "buff_towers",
+   "cd": 25,
+   "radius": 340,
+   "dur": 6,
+   "effects": [
+    {
+     "type": "random_buff",
+     "pool": [
+      "rate",
+      "dmg",
+      "range",
+      "crit"
+     ]
+    }
+   ]
+  },
+  "eca_griffe_joueuse": {
+   "name": "Griffe Joueuse",
+   "dofus": 110,
+   "icon": 110,
+   "kind": "line",
+   "el": "terre",
+   "dmg": [
+    48.8,
+    63.8
+   ],
+   "length": 240,
+   "width": 60,
+   "cd": 10.4,
+   "effects": []
+  },
+  "eni_mot_interdit": {
+   "name": "Mot Interdit",
+   "dofus": 125,
+   "icon": 125,
+   "kind": "instant",
+   "el": "feu",
+   "dmg": [
+    18.8,
+    28.1
+   ],
+   "effects": []
+  },
+  "eni_mot_soignant": {
+   "name": "Mot Soignant",
+   "dofus": 124,
+   "icon": 124,
+   "kind": "heal_allies",
+   "cd": 10.4,
+   "radius": 360,
+   "effects": [
+    {
+     "type": "heal",
+     "amount": 30
+    }
+   ]
+  },
+  "eni_mot_stimulant": {
+   "name": "Mot Stimulant",
+   "dofus": 126,
+   "icon": 126,
+   "kind": "buff_towers",
+   "cd": 20.8,
+   "radius": 320,
+   "dur": 6,
+   "effects": [
+    {
+     "type": "rate_buff",
+     "pct": 15
+    }
+   ]
+  },
+  "eni_mot_stimulant_2": {
+   "name": "Mot Stimulant",
+   "dofus": 126,
+   "icon": 126,
+   "kind": "buff_towers",
+   "cd": 18.8,
+   "radius": 360,
+   "dur": 7,
+   "effects": [
+    {
+     "type": "rate_buff",
+     "pct": 25
+    }
+   ]
+  },
+  "eni_mot_revitalisant": {
+   "name": "Mot Revitalisant",
+   "dofus": 130,
+   "icon": 130,
+   "kind": "heal_allies",
+   "cd": 8.3,
+   "radius": 400,
+   "effects": [
+    {
+     "type": "heal",
+     "amount": 60
+    }
+   ]
+  },
+  "eni_mot_reconstitution": {
+   "name": "Mot de Reconstitution",
+   "dofus": 140,
+   "icon": 140,
+   "kind": "heal_allies",
+   "cd": 41.7,
+   "radius": 420,
+   "effects": [
+    {
+     "type": "heal",
+     "amount": 999
+    },
+    {
+     "type": "revive"
+    }
+   ],
+   "desc": "Soigne totalement et relève les invocations tombées."
+  },
+  "eni_mot_vampirique": {
+   "name": "Mot Vampirique",
+   "dofus": 134,
+   "icon": 134,
+   "kind": "instant",
+   "el": "eau",
+   "dmg": [
+    37.5,
+    52.5
+   ],
+   "effects": [
+    {
+     "type": "lifesteal",
+     "pct": 50
+    }
+   ]
+  },
+  "eni_mot_blessant": {
+   "name": "Mot Blessant",
+   "dofus": 122,
+   "icon": 122,
+   "kind": "instant",
+   "el": "air",
+   "dmg": [
+    48.8,
+    63.8
+   ],
+   "cd": 6.2,
+   "effects": []
+  },
+  "eni_mot_silence": {
+   "name": "Mot de Silence",
+   "dofus": 138,
+   "icon": 138,
+   "kind": "debuff_aoe",
+   "cd": 29.2,
+   "radius": 160,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "ap_delay",
+     "dur": 6
+    }
+   ],
+   "target": "densest"
+  },
+  "iop_pression": {
+   "name": "Pression",
+   "dofus": 141,
+   "icon": 141,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    48.8,
+    67.5
+   ],
+   "effects": []
+  },
+  "iop_intimidation": {
+   "name": "Intimidation",
+   "dofus": 143,
+   "icon": 143,
+   "kind": "instant",
+   "el": "neutre",
+   "dmg": [
+    22.5,
+    30
+   ],
+   "cd": 10.4,
+   "effects": [
+    {
+     "type": "push",
+     "dist": 60
+    }
+   ]
+  },
+  "iop_concentration": {
+   "name": "Concentration",
+   "dofus": 158,
+   "icon": 158,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    103.1,
+    140.6
+   ],
+   "effects": [],
+   "target": "strongest"
+  },
+  "iop_colere": {
+   "name": "Colère de Iop",
+   "dofus": 159,
+   "icon": 159,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    487.5,
+    600
+   ],
+   "cd": 29.2,
+   "windup": 1.2,
+   "effects": [],
+   "target": "strongest"
+  },
+  "iop_puissance": {
+   "name": "Puissance",
+   "dofus": 153,
+   "icon": 153,
+   "kind": "buff_self",
+   "cd": 31.2,
+   "dur": 6,
+   "effects": [
+    {
+     "type": "dmg_buff",
+     "pct": 40
+    }
+   ]
+  },
+  "iop_epee_destin": {
+   "name": "Épée du Destin",
+   "dofus": 146,
+   "icon": 146,
+   "kind": "line",
+   "el": "feu",
+   "dmg": [
+    75,
+    97.5
+   ],
+   "length": 260,
+   "width": 70,
+   "effects": []
+  },
+  "iop_couper": {
+   "name": "Couper",
+   "dofus": 150,
+   "icon": 150,
+   "kind": "line",
+   "el": "feu",
+   "dmg": [
+    63.8,
+    78.8
+   ],
+   "length": 320,
+   "width": 90,
+   "cd": 10.4,
+   "effects": []
+  },
+  "iop_epee_celeste": {
+   "name": "Épée Céleste",
+   "dofus": 157,
+   "icon": 157,
+   "kind": "self_aoe",
+   "el": "air",
+   "dmg": [
+    112.5,
+    140.6
+   ],
+   "radius": 220,
+   "cd": 18.8,
+   "effects": []
+  },
+  "sad_ronce": {
+   "name": "Ronce",
+   "dofus": 183,
+   "icon": 183,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    22.5,
+    31.9
+   ],
+   "effects": []
+  },
+  "sad_ronces_multiples": {
+   "name": "Ronces Multiples",
+   "dofus": 191,
+   "icon": 191,
+   "kind": "aoe",
+   "el": "terre",
+   "dmg": [
+    41.2,
+    52.5
+   ],
+   "radius": 120,
+   "cd": 12.5,
+   "effects": [],
+   "target": "densest"
+  },
+  "sad_ronces_agressives": {
+   "name": "Ronces Agressives",
+   "fx_speed": 1.8,
+   "dofus": 194,
+   "icon": 194,
+   "kind": "aoe",
+   "el": "terre",
+   "dmg": [
+    48.8,
+    63.8
+   ],
+   "radius": 90,
+   "effects": []
+  },
+  "sad_tremblement": {
+   "name": "Tremblement",
+   "dofus": 181,
+   "icon": 181,
+   "kind": "aoe",
+   "el": "feu",
+   "dmg": [
+    75,
+    93.8
+   ],
+   "radius": 220,
+   "cd": 25,
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 25,
+     "dur": 2
+    }
+   ],
+   "target": "densest"
+  },
+  "sad_vent_empoisonne": {
+   "name": "Vent Empoisonné",
+   "dofus": 196,
+   "icon": 196,
+   "kind": "glyph",
+   "el": "neutre",
+   "cd": 16.7,
+   "radius": 140,
+   "dur": 6,
+   "tick": 1.0,
+   "dmg": [
+    18.8,
+    22.5
+   ],
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 15,
+     "dur": 1
+    }
+   ],
+   "color": "#7bd14b",
+   "target": "densest"
+  },
+  "sad_poison_paralysant": {
+   "name": "Poison Paralysant",
+   "dofus": 200,
+   "icon": 200,
+   "kind": "instant",
+   "el": "feu",
+   "dmg": [
+    11.2,
+    15
+   ],
+   "cd": 8.3,
+   "effects": [
+    {
+     "type": "dot",
+     "dmg": 12,
+     "dur": 4
+    },
+    {
+     "type": "ap_delay",
+     "dur": 4
+    }
+   ]
+  },
+  "sac_pied": {
+   "name": "Pied du Sacrieur",
+   "dofus": 432,
+   "icon": 236,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    22.5,
+    33.8
+   ],
+   "effects": []
+  },
+  "sac_dissolution": {
+   "name": "Dissolution",
+   "dofus": 439,
+   "icon": 243,
+   "kind": "self_aoe",
+   "el": "eau",
+   "dmg": [
+    37.5,
+    52.5
+   ],
+   "radius": 260,
+   "effects": [
+    {
+     "type": "lifesteal",
+     "pct": 30
+    }
+   ]
+  },
+  "sac_furie": {
+   "name": "Furie",
+   "dofus": 447,
+   "icon": 251,
+   "kind": "self_aoe",
+   "el": "eau",
+   "dmg": [
+    93.8,
+    120
+   ],
+   "radius": 280,
+   "cd": 18.8,
+   "effects": []
+  },
+  "sac_assaut": {
+   "name": "Assaut",
+   "dofus": 436,
+   "icon": 240,
+   "kind": "instant",
+   "el": "air",
+   "dmg": [
+    18.8,
+    26.2
+   ],
+   "effects": []
+  },
+  "sac_attirance": {
+   "name": "Attirance",
+   "dofus": 434,
+   "icon": 238,
+   "kind": "push",
+   "cd": 16.7,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "push",
+     "dist": 90
+    }
+   ],
+   "target": "first"
+  },
+  "sac_attirance_2": {
+   "name": "Attirance",
+   "dofus": 434,
+   "icon": 238,
+   "kind": "push",
+   "cd": 10.4,
+   "dmg": [
+    18.8,
+    18.8
+   ],
+   "effects": [
+    {
+     "type": "push",
+     "dist": 130
+    },
+    {
+     "type": "slow",
+     "pct": 30,
+     "dur": 2
+    }
+   ],
+   "target": "first"
+  },
+  "sac_folie_sanguinaire": {
+   "name": "Folie Sanguinaire",
+   "dofus": 450,
+   "icon": 254,
+   "kind": "buff_self",
+   "cd": 37.5,
+   "dur": 6,
+   "effects": [
+    {
+     "type": "rate_buff",
+     "pct": 60
+    }
+   ]
+  },
+  "pan_gueule_de_bois": {
+   "name": "Gueule de Bois",
+   "dofus": 692,
+   "icon": 273,
+   "kind": "instant",
+   "el": "terre",
+   "dmg": [
+    22.5,
+    33.8
+   ],
+   "effects": []
+  },
+  "pan_vulnerabilite": {
+   "name": "Vulnérabilité",
+   "dofus": 688,
+   "icon": 269,
+   "kind": "instant",
+   "cd": 10.4,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "vuln",
+     "el": "auto",
+     "pct": 25,
+     "dur": 6
+    }
+   ],
+   "target": "strongest",
+   "desc": "Réduit la meilleure résistance de la cible."
+  },
+  "pan_vulnerabilite_zone": {
+   "name": "Souillure",
+   "dofus": 698,
+   "icon": 279,
+   "kind": "debuff_aoe",
+   "cd": 14.6,
+   "radius": 170,
+   "dmg": [
+    0,
+    0
+   ],
+   "effects": [
+    {
+     "type": "vuln",
+     "el": "all",
+     "pct": 30,
+     "dur": 6
+    }
+   ],
+   "target": "densest"
+  },
+  "pan_karcham": {
+   "name": "Karcham",
+   "dofus": 693,
+   "icon": 274,
+   "kind": "push",
+   "cd": 18.8,
+   "dmg": [
+    15,
+    18.8
+   ],
+   "effects": [
+    {
+     "type": "push",
+     "dist": 160,
+     "carry": {
+      "height": 136,
+      "hold": 0.6
+     }
+    },
+    {
+     "type": "stun",
+     "dur": 0.6
+    }
+   ],
+   "target": "first"
+  },
+  "pan_chamrak": {
+   "name": "Chamrak",
+   "dofus": 696,
+   "icon": 277,
+   "kind": "push",
+   "cd": 14.6,
+   "dmg": [
+    37.5,
+    45
+   ],
+   "effects": [
+    {
+     "type": "push",
+     "dist": 200,
+     "flight": {
+      "height": 150,
+      "dur": 0.55,
+      "spin": 50
+     }
+    },
+    {
+     "type": "stun",
+     "dur": 0.8
+    }
+   ],
+   "target": "first"
+  },
+  "pan_lait_bambou": {
+   "name": "Lait de Bambou",
+   "dofus": 699,
+   "icon": 280,
+   "kind": "heal_allies",
+   "cd": 16.7,
+   "radius": 380,
+   "effects": [
+    {
+     "type": "heal",
+     "amount": 45
+    }
+   ]
+  },
+  "pan_souffle_alcoolise": {
+   "name": "Souffle Alcoolisé",
+   "dofus": 690,
+   "icon": 271,
+   "kind": "aoe",
+   "el": "air",
+   "dmg": [
+    26.2,
+    33.8
+   ],
+   "radius": 100,
+   "effects": [
+    {
+     "type": "slow",
+     "pct": 15,
+     "dur": 1.5
+    }
+   ]
+  },
+  "pan_vague_a_lame": {
+   "name": "Vague à Lame",
+   "dofus": 700,
+   "icon": 281,
+   "kind": "line",
+   "el": "eau",
+   "dmg": [
+    56.2,
+    75
+   ],
+   "length": 280,
+   "width": 80,
+   "effects": []
+  },
+  "pan_pandatak": {
+   "name": "Pandatak",
+   "dofus": 703,
+   "icon": 284,
+   "kind": "line",
+   "el": "terre",
+   "dmg": [
+    82.5,
+    101.2
+   ],
+   "length": 300,
+   "width": 90,
+   "cd": 12.5,
+   "effects": [
+    {
+     "type": "push",
+     "dist": 50
+    }
+   ]
+  },
+  "pan_flasque_explosive": {
+   "name": "Flasque Explosive",
+   "dofus": 702,
+   "icon": 283,
+   "kind": "aoe",
+   "el": "feu",
+   "dmg": [
+    112.5,
+    135
+   ],
+   "radius": 150,
+   "cd": 20.8,
+   "effects": [],
+   "target": "densest"
+  }
+ }
+}

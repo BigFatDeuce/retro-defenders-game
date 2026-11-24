@@ -1,0 +1,115 @@
+{
+ "_doc": "Héros (EX-159..161) : monstres du client de puissance croissante, débloqués au fil de la campagne (unlock_after = index de la carte de campagne à terminer, -1 = dès le début). Sorts = sorts du client (dofus_spell) avec leurs animations ; rang 1 à 3 acheté avec les points de héros (1 point par niveau de héros). Types : strike (cible engagée), bolt (cible la plus avancée à portée), aoe (autour du héros), aoe_target (autour de la cible), heal_self, heal_allies, shield_self, summon, leap (bond sur la cible + zone). scale = taille en jeu (toujours plus grand que les monstres). special = sort spécial déclenché par le joueur (EX-254) : nova (dégâts + effets autour du héros), volley (les monstres les plus avancés de la carte), frenzy (cadence et dégâts du héros), rally (invocations temporaires + soin), flurry (rafale de coups), bulwark (soin + invulnérabilité + effets autour).",
+ "order": ["bouftou", "abraknyde", "bwork_archer", "kwak_flamme", "bouftou_royal", "kanigrou", "mulou", "dragon_cochon", "tofu_royal", "craqueleur_legendaire", "moon", "minotoror", "vil_smisse"],
+ "heroes": {
+  "bouftou": {"dofus": 36, "gfx": 1566, "name": "Bouftou", "title": "Le bélier du berceau", "unlock_after": -1, "scale": 1.5,
+   "hp": 170, "dmg": [28.1, 41.2], "el": "neutre", "rate": 0.48, "speed": 120, "res": [20, 0, 0, 5, -10],
+   "desc": "Robuste et têtu : il encaisse au contact et étourdit les monstres d'un coup de tête.",
+   "special": {"id": "charge", "icon_spell": 632, "name": "Charge du Bouftou", "type": "nova", "dmg": [50, 70], "radius": 240, "cd": 45, "anim": "anim1", "color": "ffd34a", "effects": [{"type": "stun", "dur": 2.5}], "desc": "Charge tête baissée : dégâts et étourdissement de 2,5 s tout autour de lui."},
+   "spells": [
+    {"id": "morsure", "dofus_spell": 2000, "name": "Morsure du Bouftou", "type": "strike", "mult": 1.33, "cd": 8},
+    {"id": "contusion", "dofus_spell": 1709, "name": "Contusion", "type": "aoe", "dmg": [22, 34], "radius": 140, "cd": 12, "effects": [{"type": "stun", "dur": 1.0}]}
+   ]},
+  "abraknyde": {"dofus": 47, "gfx": 1001, "name": "Abraknyde", "title": "L'arbre qui marche", "unlock_after": 0, "scale": 1.15,
+   "hp": 220, "dmg": [33.8, 48.8], "el": "terre", "rate": 0.384, "speed": 90, "res": [20, 25, -4, 25, -4],
+   "desc": "Lent mais increvable : il écrase, se reconstitue et appelle des Araknes à l'aide.",
+   "special": {"id": "seve", "dofus_spell": 585, "name": "Sève Paralysante", "type": "nova", "dmg": [30, 44], "radius": 320, "cd": 50, "anim": "anim0", "color": "8ee07f", "effects": [{"type": "stun", "dur": 3.0}, {"type": "dot", "dmg": 10, "dur": 5}], "desc": "Sa sève fige les monstres 3 s dans une large zone et les empoisonne."},
+   "spells": [
+    {"id": "ecrasement", "dofus_spell": 206, "name": "Ecrasement", "type": "strike", "mult": 1.49, "cd": 9, "effects": [{"type": "stun", "dur": 0.8}]},
+    {"id": "reconstitution", "dofus_spell": 241, "name": "Reconstitution", "type": "heal_self", "pct": 25, "cd": 14},
+    {"id": "araknes", "dofus_spell": 214, "name": "Invocation d'Arakne", "type": "summon", "creature": "tofu", "count": 2, "cd": 20}
+   ]},
+  "bwork_archer": {"dofus": 74, "gfx": 1004, "name": "Bwork Archer", "title": "Tireur des cavernes", "unlock_after": 1, "scale": 1.4,
+   "hp": 130, "dmg": [30, 45], "el": "air", "rate": 0.528, "speed": 130, "ranged": 330, "res": [10, 0, 0, 0, 10],
+   "desc": "Tire de loin et harcèle les monstres les plus avancés.",
+   "special": {"id": "trouveuse", "dofus_spell": 312, "name": "Flèche Trouveuse", "type": "volley", "mult": 2.13, "count": 8, "cd": 40, "anim": "anim1", "color": "8ee07f", "desc": "Une volée qui trouve les 8 monstres les plus avancés, où qu'ils soient."},
+   "spells": [
+    {"id": "tir_puissant", "dofus_spell": 166, "name": "Tir Puissant", "type": "bolt", "mult": 1.6, "cd": 7},
+    {"id": "fleche_harcelante", "dofus_spell": 173, "name": "Flèche Harcelante", "type": "aoe_target", "dmg": [20, 30], "radius": 110, "cd": 10, "effects": [{"type": "slow", "pct": 35, "dur": 2}]}
+   ]},
+  "kwak_flamme": {"dofus": 83, "gfx": 1042, "name": "Kwak de Flamme", "title": "Oiseau de braise", "unlock_after": 2, "scale": 1.4,
+   "hp": 150, "dmg": [33.8, 52.5], "el": "feu", "rate": 0.48, "speed": 140, "ranged": 300, "res": [10, 0, 40, -20, 10],
+   "desc": "Crache le feu sur les groupes ; ses flammes brûlent longtemps.",
+   "special": {"id": "braises", "icon_spell": 184, "name": "Pluie de Braises", "type": "nova", "dmg": [60, 84], "radius": 270, "cd": 45, "anim": "anim0", "color": "ff7a3a", "effects": [{"type": "dot", "dmg": 16, "dur": 6}], "desc": "Embrase toute la zone : gros dégâts de Feu et brûlure de 6 s."},
+   "spells": [
+    {"id": "wakpot", "dofus_spell": 347, "name": "Wakpot", "type": "aoe_target", "dmg": [26, 38], "radius": 120, "cd": 9, "effects": [{"type": "dot", "dmg": 8, "dur": 4}]},
+    {"id": "kwakoukas", "dofus_spell": 346, "name": "Kwakoukas", "type": "bolt", "mult": 1.39, "cd": 7}
+   ]},
+  "bouftou_royal": {"dofus": 147, "gfx": 1574, "name": "Bouftou Royal", "title": "Roi du berceau", "unlock_after": 3, "scale": 1.15,
+   "hp": 370, "dmg": [48.8, 67.5], "el": "neutre", "rate": 0.384, "speed": 100, "res": [34, 18, 18, 23, 6],
+   "desc": "Mur vivant : il charge, écrase tout autour de lui et soigne les invocations.",
+   "special": {"id": "appel", "icon_spell": 35, "name": "Appel du Roi", "type": "rally", "creature": "bouftou", "count": 4, "dur": 18, "pct": 100, "radius": 360, "cd": 55, "anim": "anim1", "color": "ffd34a", "desc": "Quatre Bouftous accourent pour 18 s ; lui et les invocations proches sont entièrement soignés."},
+   "spells": [
+    {"id": "abolissement", "dofus_spell": 251, "name": "Abolissement", "type": "aoe", "dmg": [40, 56], "radius": 170, "cd": 11, "effects": [{"type": "push", "dist": 60}]},
+    {"id": "guerison", "dofus_spell": 252, "name": "Guérison Bouftou", "type": "heal_allies", "pct": 22, "radius": 300, "cd": 13}
+   ]},
+  "kanigrou": {"dofus": 287, "gfx": 1039, "name": "Kanigrou", "title": "Chasseur des plaines", "unlock_after": 4, "scale": 1.3,
+   "hp": 300, "dmg": [56.2, 75], "el": "air", "rate": 0.528, "speed": 170, "res": [10, 10, 10, 10, 20],
+   "desc": "Rapide et sauvage : il bondit sur sa proie et l'éventre.",
+   "special": {"id": "chance", "dofus_spell": 633, "name": "Chance du Kanigrou", "type": "frenzy", "rate": 2.2, "dmg_pct": 60, "dur": 9, "cd": 45, "anim": "anim1", "color": "8ee07f", "desc": "Pendant 9 s il frappe plus de deux fois plus vite et 60 % plus fort."},
+   "spells": [
+    {"id": "eventration", "dofus_spell": 222, "name": "Eventration", "type": "strike", "mult": 1.71, "cd": 8},
+    {"id": "saut", "dofus_spell": 634, "name": "Saut Majestueux", "type": "leap", "dmg": [36, 50], "radius": 130, "range": 420, "cd": 12, "effects": [{"type": "stun", "dur": 0.8}]}
+   ]},
+  "mulou": {"dofus": 102, "gfx": 1069, "name": "Mulou", "title": "Loup des forêts", "unlock_after": 6, "scale": 1.3,
+   "hp": 470, "dmg": [67.5, 90], "el": "terre", "rate": 0.48, "speed": 150, "res": [20, 20, 0, 10, 10],
+   "desc": "Son cri glace le sang des monstres et les ralentit.",
+   "special": {"id": "hurlement", "icon_spell": 254, "name": "Hurlement de la Meute", "type": "nova", "dmg": [40, 60], "radius": 320, "cd": 50, "anim": "anim1", "color": "d6a35a", "effects": [{"type": "push", "dist": 150}, {"type": "slow", "pct": 60, "dur": 5}], "desc": "Son hurlement fait reculer les monstres et les ralentit de 60 % pendant 5 s."},
+   "spells": [
+    {"id": "eventration", "dofus_spell": 222, "name": "Eventration", "type": "strike", "mult": 1.6, "cd": 8},
+    {"id": "cri", "dofus_spell": 254, "name": "Cri du Mulou", "type": "aoe", "dmg": [20, 30], "radius": 220, "cd": 14, "effects": [{"type": "slow", "pct": 50, "dur": 3}]},
+    {"id": "reconstitution", "dofus_spell": 241, "name": "Reconstitution", "type": "heal_self", "pct": 20, "cd": 16}
+   ]},
+  "dragon_cochon": {"dofus": 113, "gfx": 1037, "name": "Dragon Cochon", "title": "Terreur du donjon", "unlock_after": 8, "scale": 1.0,
+   "hp": 630, "dmg": [82.5, 108.8], "el": "feu", "rate": 0.432, "speed": 110, "res": [25, 15, 30, 0, 15],
+   "desc": "Ses coups étourdissent des groupes entiers.",
+   "special": {"id": "immobilisation", "dofus_spell": 244, "name": "Immobilisation", "type": "nova", "dmg": [70, 100], "radius": 280, "cd": 55, "anim": "anim1", "color": "ff7a3a", "effects": [{"type": "stun", "dur": 3.5}, {"type": "vuln", "pct": 25, "dur": 5}], "desc": "Fige les monstres 3,5 s et les rend vulnérables (+25 % de dégâts subis)."},
+   "spells": [
+    {"id": "ecrasement", "dofus_spell": 206, "name": "Ecrasement", "type": "strike", "mult": 1.6, "cd": 8},
+    {"id": "etourderie", "dofus_spell": 228, "name": "Etourderie Mortelle", "type": "aoe", "dmg": [50, 70], "radius": 170, "cd": 14, "effects": [{"type": "stun", "dur": 1.6}]}
+   ]},
+  "tofu_royal": {"dofus": 382, "gfx": 1151, "name": "Tofu Royal", "title": "Souverain des Tofus", "unlock_after": 10, "scale": 1.15,
+   "hp": 600, "dmg": [75, 101.2], "el": "air", "rate": 0.624, "speed": 160, "res": [15, 15, 15, 25, 25],
+   "desc": "Il pique sans relâche et lâche sa nuée de Tofus.",
+   "special": {"id": "dechiquetage", "dofus_spell": 625, "name": "Déchiquetage", "type": "flurry", "mult": 0.8, "hits": 12, "radius": 260, "cd": 40, "anim": "anim1", "color": "8ee07f", "desc": "Douze coups de bec en rafale sur les monstres à sa portée."},
+   "spells": [
+    {"id": "beco", "dofus_spell": 201, "name": "Béco du Tofu", "type": "strike", "mult": 1.39, "cd": 6},
+    {"id": "tofus", "dofus_spell": 34, "name": "Invocation de Tofu", "type": "summon", "creature": "tofu", "count": 3, "cd": 16},
+    {"id": "ecrasement_royal", "dofus_spell": 642, "name": "Ecrasement Royal", "type": "aoe", "dmg": [60, 80], "radius": 150, "cd": 15}
+   ]},
+  "craqueleur_legendaire": {"dofus": 669, "gfx": 1358, "name": "Craqueleur Légendaire", "title": "La montagne en marche", "unlock_after": 12, "scale": 1.0,
+   "hp": 870, "dmg": [93.8, 123.8], "el": "terre", "rate": 0.384, "speed": 90, "res": [40, 40, 10, 10, 10],
+   "desc": "Une peau de granite et des pierres qui assomment.",
+   "special": {"id": "coeur", "dofus_spell": 603, "name": "Cœur de Craqueleur", "type": "bulwark", "pct": 100, "dur": 7, "radius": 240, "cd": 60, "anim": "anim0", "color": "d6a35a", "effects": [{"type": "stun", "dur": 2.0}], "desc": "Entièrement soigné et invulnérable 7 s ; le choc étourdit les monstres voisins 2 s."},
+   "spells": [
+    {"id": "pierre", "dofus_spell": 512, "name": "Pierre étourdissante", "type": "bolt", "mult": 1.71, "cd": 9, "effects": [{"type": "stun", "dur": 1.4}]},
+    {"id": "granite", "dofus_spell": 511, "name": "Peau de Granite", "type": "shield_self", "pct": 40, "dur": 6, "cd": 18}
+   ]},
+  "moon": {"dofus": 226, "gfx": 1129, "name": "Moon", "title": "Le roi des îles", "unlock_after": 14, "scale": 1.0,
+   "hp": 1000, "dmg": [105, 138.8], "el": "eau", "rate": 0.48, "speed": 120, "res": [25, 25, 25, 25, 25],
+   "desc": "Son marteau fend le sol et ses Darkli Moon le secondent.",
+   "special": {"id": "liberation", "dofus_spell": 368, "name": "Libération", "type": "nova", "dmg": [110, 150], "radius": 330, "cd": 50, "anim": "anim3", "color": "63b8ff", "effects": [{"type": "push", "dist": 220}], "desc": "Une onde d'Eau projette au loin tous les monstres autour de lui."},
+   "spells": [
+    {"id": "marteau", "dofus_spell": 293, "name": "Marteau de Moon", "type": "aoe", "dmg": [70, 92], "radius": 160, "cd": 10},
+    {"id": "darkli", "dofus_spell": 302, "name": "Invocation du Darkli Moon", "type": "summon", "creature": "dragonnet", "count": 2, "cd": 20}
+   ]},
+  "minotoror": {"dofus": 121, "gfx": 1088, "name": "Minotoror", "title": "Gardien du labyrinthe", "unlock_after": 16, "scale": 1.0,
+   "hp": 1000, "dmg": [101.2, 131.2], "el": "terre", "rate": 0.432, "speed": 120, "res": [30, 30, 30, 30, 30],
+   "desc": "Le plus puissant : il lance des Tofus, sème des graines et ensevelit les monstres.",
+   "special": {"id": "fureur", "icon_spell": 305, "name": "Fureur du Minotoror", "type": "nova", "dmg": [170, 220], "radius": 340, "cd": 60, "anim": "anim0", "color": "d6a35a", "effects": [{"type": "stun", "dur": 2.5}], "desc": "Le sol se fend : énormes dégâts de Terre et étourdissement de 2,5 s dans une très large zone."},
+   "spells": [
+    {"id": "lancer_tofu", "dofus_spell": 245, "name": "Lancer de tofu", "type": "bolt", "mult": 2.13, "cd": 8},
+    {"id": "croutage", "dofus_spell": 229, "name": "Croutage", "type": "aoe", "dmg": [66, 84], "radius": 170, "cd": 13, "effects": [{"type": "stun", "dur": 1.5}]},
+    {"id": "graines", "dofus_spell": 246, "name": "Graines Magiques", "type": "heal_allies", "pct": 25, "radius": 320, "cd": 15}
+   ]},
+  "vil_smisse": {"dofus": 410, "gfx": 8000, "name": "Vil Smisse", "title": "Le Roublard masqué", "unlock_after": 17, "secret": true, "scale": 0.6,
+   "hp": 780, "dmg": [88, 116], "el": "feu", "rate": 0.5, "speed": 150, "ranged": 240, "res": [15, 15, 30, 15, 15],
+   "desc": "Personnage secret, démasqué à la fin de la campagne. Ce Roublard sème ses bombes sur la route, puis les fait toutes sauter d'un coup.",
+   "special": {"id": "detonateur", "dofus_spell": 9104, "name": "Détonateur", "type": "detonate", "mult": 1.9, "link": 330, "wall_dur": 4, "wall_dot": 36, "radius": 300, "cd": 45, "anim": "anim0", "color": "ff9a3a", "desc": "Une bombe de chaque élément atterrit dans la mêlée, puis toutes ses bombes explosent à la fois, presque deux fois plus fort ; les bombes proches sont reliées par des murs de feu pendant 4 s."},
+   "spells": [
+    {"id": "explobombe", "dofus_spell": 9101, "drawn_icon": true, "name": "Explobombe", "type": "bomb", "el": "feu", "dmg": [70, 94], "radius": 125, "fuse": 2.0, "cd": 6, "effects": [{"type": "dot", "dmg": 14, "dur": 4}]},
+    {"id": "tornabombe", "dofus_spell": 9102, "drawn_icon": true, "name": "Tornabombe", "type": "bomb", "el": "air", "dmg": [52, 70], "radius": 145, "fuse": 2.0, "cd": 9, "effects": [{"type": "push", "dist": 70}]},
+    {"id": "bombe_eau", "dofus_spell": 9103, "drawn_icon": true, "name": "Bombe à Eau", "type": "bomb", "el": "eau", "dmg": [44, 60], "radius": 160, "fuse": 2.2, "cd": 11, "effects": [{"type": "slow", "pct": 45, "dur": 3}]}
+   ]}
+ }
+}

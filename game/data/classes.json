@@ -1,0 +1,1410 @@
+{
+ "_doc": "Tours = classes. Niveaux 0-2 communs, 3-4 par voie (A/B). Distances en pixels à 2560x1440. 'rate' = attaques/s. 'spells' référencent spells.json. 'outfit' référence outfits.json. 'dofus_spell' = id dans spells_fr du client.",
+ "_anims": {
+  "idle": "static",
+  "attack": "anim1",
+  "throw": "anim10",
+  "melee": "anim0",
+  "signature": "anim2",
+  "upgrade": "bonus"
+ },
+ "cra": {
+  "name": "Crâ",
+  "class_id": 9,
+  "gfx": 90,
+  "symbol": 9,
+  "weapon_strikes": true,
+  "role": "Tir longue portée",
+  "tagline": "Archère d'élite : portée immense, monocible.",
+  "strengths": [
+   "Portée",
+   "Cadence régulière"
+  ],
+  "weaknesses": [
+   "Groupes compacts (voie Terre)",
+   "Peu de contrôle"
+  ],
+  "anims": {
+   "attack": "anim2",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 410,
+    "rate": 0.408,
+    "attack": "cra_fleche_magique",
+    "outfit": "cra_0"
+   },
+   {
+    "cost": 110,
+    "range": 430,
+    "rate": 0.456,
+    "attack": "cra_fleche_magique",
+    "dmg_mult": 1.35,
+    "outfit": "cra_1"
+   },
+   {
+    "cost": 160,
+    "range": 450,
+    "rate": 0.504,
+    "attack": "cra_fleche_magique",
+    "dmg_mult": 1.8,
+    "spells": [
+     "cra_tir_critique"
+    ],
+    "outfit": "cra_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Arc Ardent",
+    "element": "feu",
+    "desc": "Flèches de feu : brûlures et explosions qui ravagent les groupes.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 470,
+      "rate": 0.48,
+      "attack": "cra_fleche_enflammee",
+      "spells": [
+       "cra_fleche_explosive"
+      ],
+      "outfit": "cra_3A"
+     },
+     {
+      "cost": 300,
+      "range": 490,
+      "rate": 0.528,
+      "attack": "cra_fleche_enflammee",
+      "dmg_mult": 1.4,
+      "spells": [
+       "cra_fleche_explosive",
+       "cra_pluie_ardente"
+      ],
+      "outfit": "cra_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Arc Punitif",
+    "element": "terre",
+    "desc": "Tirs lourds de Terre qui transpercent les monstres résistants et les boss.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 520,
+      "rate": 0.288,
+      "attack": "cra_fleche_destructrice",
+      "spells": [
+       "cra_fleche_punitive"
+      ],
+      "outfit": "cra_3B"
+     },
+     {
+      "cost": 300,
+      "range": 560,
+      "rate": 0.312,
+      "attack": "cra_fleche_destructrice",
+      "dmg_mult": 1.25,
+      "spells": [
+       "cra_fleche_punitive",
+       "cra_oeil_de_taupe"
+      ],
+      "outfit": "cra_4B"
+     }
+    ]
+   }
+  }
+ },
+ "feca": {
+  "name": "Féca",
+  "class_id": 1,
+  "gfx": 10,
+  "symbol": 1,
+  "role": "Glyphes et protections",
+  "tagline": "Protecteur : glyphes sur le chemin, armures sur les invocations.",
+  "strengths": [
+   "Dégâts de zone sur la durée",
+   "Protège les invocations"
+  ],
+  "weaknesses": [
+   "Dégâts directs modestes"
+  ],
+  "anims": {
+   "attack": "anim10",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 110,
+    "range": 330,
+    "rate": 0.336,
+    "attack": "feca_bulle",
+    "outfit": "feca_0"
+   },
+   {
+    "cost": 110,
+    "range": 350,
+    "rate": 0.36,
+    "attack": "feca_bulle",
+    "dmg_mult": 1.3,
+    "spells": [
+     "feca_armure_aqueuse"
+    ],
+    "outfit": "feca_1"
+   },
+   {
+    "cost": 160,
+    "range": 370,
+    "rate": 0.384,
+    "attack": "feca_attaque_naturelle",
+    "spells": [
+     "feca_armure_aqueuse",
+     "feca_glyphe_aveuglement"
+    ],
+    "outfit": "feca_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Gardien des Glyphes",
+    "element": "feu",
+    "desc": "Pose des glyphes enflammés sur le chemin : les monstres brûlent en les traversant.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 380,
+      "rate": 0.384,
+      "attack": "feca_attaque_nuageuse",
+      "spells": [
+       "feca_glyphe_enflamme",
+       "feca_armure_incandescente"
+      ],
+      "outfit": "feca_3A"
+     },
+     {
+      "cost": 300,
+      "range": 400,
+      "rate": 0.408,
+      "attack": "feca_attaque_nuageuse",
+      "dmg_mult": 1.35,
+      "spells": [
+       "feca_glyphe_enflamme",
+       "feca_glyphe_agressif",
+       "feca_armure_incandescente"
+      ],
+      "outfit": "feca_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Maître du Bâton",
+    "element": "neutre",
+    "desc": "Coups de bâton qui volent la force des monstres et les aveuglent ; boucliers renforcés.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 320,
+      "rate": 0.312,
+      "attack": "feca_retour_baton",
+      "spells": [
+       "feca_aveuglement",
+       "feca_bouclier"
+      ],
+      "outfit": "feca_3B"
+     },
+     {
+      "cost": 300,
+      "range": 340,
+      "rate": 0.336,
+      "attack": "feca_retour_baton",
+      "dmg_mult": 1.4,
+      "spells": [
+       "feca_aveuglement",
+       "feca_bouclier",
+       "feca_treve"
+      ],
+      "outfit": "feca_4B"
+     }
+    ]
+   }
+  }
+ },
+ "osamodas": {
+  "name": "Osamodas",
+  "class_id": 2,
+  "gfx": 20,
+  "symbol": 2,
+  "role": "Invocateur",
+  "tagline": "Dresseur : ses créatures bloquent les monstres sur le chemin.",
+  "strengths": [
+   "Bloque le passage",
+   "Créatures qui se régénèrent"
+  ],
+  "weaknesses": [
+   "Volants ignorent les bloqueurs",
+   "Dégâts faibles"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 90,
+    "range": 280,
+    "rate": 0.24,
+    "attack": "osa_fouet",
+    "summon": {
+     "creature": "tofu",
+     "count": 2
+    },
+    "outfit": "osa_0"
+   },
+   {
+    "cost": 110,
+    "range": 290,
+    "rate": 0.264,
+    "attack": "osa_fouet",
+    "summon": {
+     "creature": "bouftou",
+     "count": 2
+    },
+    "outfit": "osa_1"
+   },
+   {
+    "cost": 160,
+    "range": 300,
+    "rate": 0.288,
+    "attack": "osa_fouet",
+    "summon": {
+     "creature": "prespic",
+     "count": 3
+    },
+    "spells": [
+     "osa_soin_animal"
+    ],
+    "outfit": "osa_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Dresseur",
+    "element": "terre",
+    "desc": "Invocations plus robustes : Craqueleurs qui encaissent, puis Dragonnet Rouge.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 310,
+      "rate": 0.288,
+      "attack": "osa_fouet",
+      "summon": {
+       "creature": "craqueleur",
+       "count": 3
+      },
+      "spells": [
+       "osa_soin_animal",
+       "osa_cri_ours"
+      ],
+      "outfit": "osa_3A"
+     },
+     {
+      "cost": 300,
+      "range": 320,
+      "rate": 0.312,
+      "attack": "osa_fouet",
+      "summon": {
+       "creature": "craqueleur",
+       "count": 3,
+       "extra": "dragonnet"
+      },
+      "spells": [
+       "osa_soin_animal",
+       "osa_cri_ours"
+      ],
+      "outfit": "osa_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Fouet Ardent",
+    "element": "feu",
+    "desc": "Moins de créatures, mais l'Osamodas frappe lui-même avec Corbeau et Griffe Spectrale.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 360,
+      "rate": 0.432,
+      "attack": "osa_griffe_spectrale",
+      "summon": {
+       "creature": "bouftou",
+       "count": 2
+      },
+      "spells": [
+       "osa_corbeau",
+       "osa_soin_animal"
+      ],
+      "outfit": "osa_3B"
+     },
+     {
+      "cost": 300,
+      "range": 380,
+      "rate": 0.48,
+      "attack": "osa_griffe_spectrale",
+      "dmg_mult": 1.4,
+      "summon": {
+       "creature": "bouftou",
+       "count": 2
+      },
+      "spells": [
+       "osa_corbeau",
+       "osa_soin_animal"
+      ],
+      "outfit": "osa_4B"
+     }
+    ]
+   }
+  }
+ },
+ "enutrof": {
+  "name": "Énutrof",
+  "class_id": 3,
+  "gfx": 30,
+  "symbol": 3,
+  "weapon_strikes": true,
+  "role": "Prospection et contrôle",
+  "tagline": "Vieux prospecteur : lance ses pièces et enterre les monstres sous ses remblais.",
+  "strengths": [
+   "Kamas bonus",
+   "Ralentissements de zone (voie Terre)"
+  ],
+  "weaknesses": [
+   "Portée moyenne",
+   "Faible contre les boss"
+  ],
+  "anims": {
+   "attack": "anim10",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 340,
+    "rate": 0.384,
+    "attack": "enu_lancer_pieces",
+    "outfit": "enu_0"
+   },
+   {
+    "cost": 110,
+    "range": 360,
+    "rate": 0.408,
+    "attack": "enu_lancer_pieces",
+    "dmg_mult": 1.3,
+    "spells": [
+     "enu_cupidite"
+    ],
+    "outfit": "enu_1"
+   },
+   {
+    "cost": 160,
+    "range": 380,
+    "rate": 0.432,
+    "attack": "enu_lancer_pieces",
+    "dmg_mult": 1.7,
+    "spells": [
+     "enu_cupidite",
+     "enu_lancer_pelle"
+    ],
+    "outfit": "enu_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Prospecteur",
+    "element": "eau",
+    "desc": "Chance et richesse : Pelle du Jugement et kamas supplémentaires sur chaque monstre vaincu à portée.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 400,
+      "rate": 0.432,
+      "attack": "enu_pelle_jugement",
+      "spells": [
+       "enu_cupidite_2",
+       "enu_lancer_pieces_bonus"
+      ],
+      "outfit": "enu_3A"
+     },
+     {
+      "cost": 300,
+      "range": 420,
+      "rate": 0.48,
+      "attack": "enu_pelle_jugement",
+      "dmg_mult": 1.4,
+      "spells": [
+       "enu_cupidite_2",
+       "enu_pelle_massacrante"
+      ],
+      "outfit": "enu_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Fossoyeur",
+    "element": "terre",
+    "desc": "Sagesse et terre : remblais qui ralentissent des groupes entiers, Pelle Animée qui bloque.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 380,
+      "rate": 0.384,
+      "attack": "enu_lancer_pelle",
+      "spells": [
+       "enu_remblai"
+      ],
+      "outfit": "enu_3B"
+     },
+     {
+      "cost": 300,
+      "range": 400,
+      "rate": 0.408,
+      "attack": "enu_lancer_pelle",
+      "dmg_mult": 1.35,
+      "spells": [
+       "enu_remblai",
+       "enu_maladresse_masse"
+      ],
+      "summon": {
+       "creature": "pelle_animee",
+       "count": 1
+      },
+      "outfit": "enu_4B"
+     }
+    ]
+   }
+  }
+ },
+ "sram": {
+  "name": "Sram",
+  "class_id": 4,
+  "gfx": 40,
+  "symbol": 4,
+  "weapon_strikes": true,
+  "role": "Pièges",
+  "tagline": "Assassin : piège le chemin et frappe les monstres affaiblis.",
+  "strengths": [
+   "Dégâts explosifs sur le chemin",
+   "Poisons"
+  ],
+  "weaknesses": [
+   "Les pièges doivent être déclenchés"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 300,
+    "rate": 0.336,
+    "attack": "sram_sournoiserie",
+    "spells": [
+     "sram_piege_sournois"
+    ],
+    "outfit": "sram_0"
+   },
+   {
+    "cost": 110,
+    "range": 310,
+    "rate": 0.36,
+    "attack": "sram_sournoiserie",
+    "dmg_mult": 1.3,
+    "spells": [
+     "sram_piege_sournois"
+    ],
+    "outfit": "sram_1"
+   },
+   {
+    "cost": 160,
+    "range": 320,
+    "rate": 0.384,
+    "attack": "sram_sournoiserie",
+    "dmg_mult": 1.6,
+    "spells": [
+     "sram_piege_sournois",
+     "sram_poison_insidieux"
+    ],
+    "outfit": "sram_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Piégeur",
+    "element": "terre",
+    "desc": "Pièges plus nombreux et Piège Mortel ; Attaque Mortelle achève les blessés.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 330,
+      "rate": 0.336,
+      "attack": "sram_attaque_mortelle",
+      "spells": [
+       "sram_piege_sournois",
+       "sram_piege_masse"
+      ],
+      "outfit": "sram_3A"
+     },
+     {
+      "cost": 300,
+      "range": 340,
+      "rate": 0.36,
+      "attack": "sram_attaque_mortelle",
+      "dmg_mult": 1.4,
+      "spells": [
+       "sram_piege_sournois",
+       "sram_piege_masse",
+       "sram_piege_mortel"
+      ],
+      "outfit": "sram_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Empoisonneur",
+    "element": "air",
+    "desc": "Poisons d'Air, Arnaque qui vole des kamas, Double qui attire et bloque.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 340,
+      "rate": 0.432,
+      "attack": "sram_poison_insidieux",
+      "spells": [
+       "sram_arnaque"
+      ],
+      "summon": {
+       "creature": "double",
+       "count": 1
+      },
+      "outfit": "sram_3B"
+     },
+     {
+      "cost": 300,
+      "range": 360,
+      "rate": 0.48,
+      "attack": "sram_poison_insidieux",
+      "dmg_mult": 1.4,
+      "spells": [
+       "sram_arnaque",
+       "sram_fourvoiement"
+      ],
+      "summon": {
+       "creature": "double",
+       "count": 1
+      },
+      "outfit": "sram_4B"
+     }
+    ]
+   }
+  }
+ },
+ "xelor": {
+  "name": "Xélor",
+  "class_id": 5,
+  "gfx": 50,
+  "symbol": 5,
+  "role": "Maîtrise du temps",
+  "tagline": "Mage du temps : retire les PA et PM, gèle le rythme des vagues.",
+  "strengths": [
+   "Ralentissements",
+   "Retarde les capacités des monstres"
+  ],
+  "weaknesses": [
+   "Dégâts moyens",
+   "Boss très résistants aux retraits"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 110,
+    "range": 360,
+    "rate": 0.36,
+    "attack": "xel_aiguille",
+    "outfit": "xel_0"
+   },
+   {
+    "cost": 110,
+    "range": 380,
+    "rate": 0.384,
+    "attack": "xel_aiguille",
+    "dmg_mult": 1.3,
+    "spells": [
+     "xel_ralentissement"
+    ],
+    "outfit": "xel_1"
+   },
+   {
+    "cost": 160,
+    "range": 400,
+    "rate": 0.408,
+    "attack": "xel_aiguille",
+    "dmg_mult": 1.6,
+    "spells": [
+     "xel_ralentissement",
+     "xel_gelure"
+    ],
+    "outfit": "xel_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Chronomancien",
+    "element": "feu",
+    "desc": "Rayon Obscur et Sablier de Xélor : dégâts de Feu qui retirent les PA.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 420,
+      "rate": 0.384,
+      "attack": "xel_rayon_obscur",
+      "spells": [
+       "xel_ralentissement",
+       "xel_sablier"
+      ],
+      "outfit": "xel_3A"
+     },
+     {
+      "cost": 300,
+      "range": 440,
+      "rate": 0.408,
+      "attack": "xel_rayon_obscur",
+      "dmg_mult": 1.4,
+      "spells": [
+       "xel_ralentissement",
+       "xel_sablier",
+       "xel_poussiere_temporelle"
+      ],
+      "outfit": "xel_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Horloger",
+    "element": "terre",
+    "desc": "Frappe de Xélor et Momification : gros coups et gel temporaire.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 360,
+      "rate": 0.264,
+      "attack": "xel_frappe",
+      "spells": [
+       "xel_ralentissement",
+       "xel_momification"
+      ],
+      "outfit": "xel_3B"
+     },
+     {
+      "cost": 300,
+      "range": 380,
+      "rate": 0.288,
+      "attack": "xel_frappe",
+      "dmg_mult": 1.45,
+      "spells": [
+       "xel_ralentissement",
+       "xel_momification",
+       "xel_horloge"
+      ],
+      "outfit": "xel_4B"
+     }
+    ]
+   }
+  }
+ },
+ "ecaflip": {
+  "name": "Écaflip",
+  "class_id": 6,
+  "gfx": 60,
+  "symbol": 6,
+  "weapon_strikes": true,
+  "role": "Dégâts aléatoires",
+  "tagline": "Joueur : des coups imprévisibles, mais jamais ridicules.",
+  "strengths": [
+   "Critiques énormes",
+   "Bonus aléatoires aux voisins (Bluff)"
+  ],
+  "weaknesses": [
+   "Dégâts irréguliers"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 320,
+    "rate": 0.408,
+    "attack": "eca_pile_face",
+    "outfit": "eca_0"
+   },
+   {
+    "cost": 110,
+    "range": 330,
+    "rate": 0.432,
+    "attack": "eca_pile_face",
+    "dmg_mult": 1.3,
+    "outfit": "eca_1"
+   },
+   {
+    "cost": 160,
+    "range": 340,
+    "rate": 0.456,
+    "attack": "eca_pile_face",
+    "dmg_mult": 1.6,
+    "spells": [
+     "eca_trefle"
+    ],
+    "outfit": "eca_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Fortune",
+    "element": "terre",
+    "desc": "Tout ou Rien et Esprit Félin : de très gros coups de Terre à quitte ou double.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 340,
+      "rate": 0.384,
+      "attack": "eca_esprit_felin",
+      "spells": [
+       "eca_tout_ou_rien",
+       "eca_trefle"
+      ],
+      "outfit": "eca_3A"
+     },
+     {
+      "cost": 300,
+      "range": 360,
+      "rate": 0.408,
+      "attack": "eca_esprit_felin",
+      "dmg_mult": 1.45,
+      "spells": [
+       "eca_tout_ou_rien",
+       "eca_trefle"
+      ],
+      "outfit": "eca_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Bluff",
+    "element": "air",
+    "desc": "Attaques rapides d'Air ; la Roue de la Fortune offre des bonus aléatoires aux tours voisines.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 360,
+      "rate": 0.624,
+      "attack": "eca_bluff",
+      "spells": [
+       "eca_roue_fortune"
+      ],
+      "outfit": "eca_3B"
+     },
+     {
+      "cost": 300,
+      "range": 380,
+      "rate": 0.696,
+      "attack": "eca_bluff",
+      "dmg_mult": 1.35,
+      "spells": [
+       "eca_roue_fortune",
+       "eca_griffe_joueuse"
+      ],
+      "outfit": "eca_4B"
+     }
+    ]
+   }
+  }
+ },
+ "eniripsa": {
+  "name": "Éniripsa",
+  "class_id": 7,
+  "gfx": 70,
+  "symbol": 7,
+  "role": "Soutien",
+  "tagline": "Soigneuse : ses Mots soignent les invocations et stimulent les tours voisines.",
+  "strengths": [
+   "Soins",
+   "Cadence des tours voisines"
+  ],
+  "weaknesses": [
+   "Dégâts faibles (voie Soins)"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 320,
+    "rate": 0.336,
+    "attack": "eni_mot_interdit",
+    "spells": [
+     "eni_mot_soignant"
+    ],
+    "outfit": "eni_0"
+   },
+   {
+    "cost": 110,
+    "range": 330,
+    "rate": 0.36,
+    "attack": "eni_mot_interdit",
+    "dmg_mult": 1.3,
+    "spells": [
+     "eni_mot_soignant"
+    ],
+    "outfit": "eni_1"
+   },
+   {
+    "cost": 160,
+    "range": 340,
+    "rate": 0.384,
+    "attack": "eni_mot_interdit",
+    "dmg_mult": 1.6,
+    "spells": [
+     "eni_mot_soignant",
+     "eni_mot_stimulant"
+    ],
+    "outfit": "eni_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Mots de Soin",
+    "element": "feu",
+    "desc": "Soins de zone puissants et Mot Stimulant renforcé.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 360,
+      "rate": 0.384,
+      "attack": "eni_mot_interdit",
+      "spells": [
+       "eni_mot_revitalisant",
+       "eni_mot_stimulant_2"
+      ],
+      "outfit": "eni_3A"
+     },
+     {
+      "cost": 300,
+      "range": 380,
+      "rate": 0.408,
+      "attack": "eni_mot_interdit",
+      "dmg_mult": 1.35,
+      "spells": [
+       "eni_mot_revitalisant",
+       "eni_mot_stimulant_2",
+       "eni_mot_reconstitution"
+      ],
+      "outfit": "eni_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Mots Offensifs",
+    "element": "eau",
+    "desc": "Mot Vampirique et Mot Blessant ; Mot de Silence coupe les capacités des monstres.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 360,
+      "rate": 0.48,
+      "attack": "eni_mot_vampirique",
+      "spells": [
+       "eni_mot_blessant"
+      ],
+      "outfit": "eni_3B"
+     },
+     {
+      "cost": 300,
+      "range": 380,
+      "rate": 0.528,
+      "attack": "eni_mot_vampirique",
+      "dmg_mult": 1.4,
+      "spells": [
+       "eni_mot_blessant",
+       "eni_mot_silence"
+      ],
+      "outfit": "eni_4B"
+     }
+    ]
+   }
+  }
+ },
+ "iop": {
+  "name": "Iop",
+  "class_id": 8,
+  "gfx": 80,
+  "symbol": 8,
+  "weapon_strikes": true,
+  "role": "Frappe lourde",
+  "tagline": "Guerrier : peu de coups, mais chacun compte.",
+  "strengths": [
+   "Énormes dégâts monocibles",
+   "Anti-élite"
+  ],
+  "weaknesses": [
+   "Portée courte",
+   "Lent"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 110,
+    "range": 260,
+    "rate": 0.24,
+    "attack": "iop_pression",
+    "outfit": "iop_0"
+   },
+   {
+    "cost": 110,
+    "range": 270,
+    "rate": 0.264,
+    "attack": "iop_pression",
+    "dmg_mult": 1.35,
+    "outfit": "iop_1"
+   },
+   {
+    "cost": 160,
+    "range": 280,
+    "rate": 0.288,
+    "attack": "iop_pression",
+    "dmg_mult": 1.75,
+    "spells": [
+     "iop_intimidation"
+    ],
+    "outfit": "iop_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Colère",
+    "element": "terre",
+    "desc": "Concentration et Colère de Iop : une charge qui pulvérise ce qui se trouve en face.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 280,
+      "rate": 0.264,
+      "attack": "iop_concentration",
+      "spells": [
+       "iop_colere"
+      ],
+      "outfit": "iop_3A"
+     },
+     {
+      "cost": 300,
+      "range": 300,
+      "rate": 0.288,
+      "attack": "iop_concentration",
+      "dmg_mult": 1.45,
+      "spells": [
+       "iop_colere",
+       "iop_puissance"
+      ],
+      "outfit": "iop_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Épées",
+    "element": "feu",
+    "desc": "Épée du Destin, Couper et Épée Céleste : la lame frappe en ligne et en cercle.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 300,
+      "rate": 0.288,
+      "attack": "iop_epee_destin",
+      "spells": [
+       "iop_couper"
+      ],
+      "outfit": "iop_3B"
+     },
+     {
+      "cost": 300,
+      "range": 320,
+      "rate": 0.312,
+      "attack": "iop_epee_destin",
+      "dmg_mult": 1.4,
+      "spells": [
+       "iop_couper",
+       "iop_epee_celeste"
+      ],
+      "outfit": "iop_4B"
+     }
+    ]
+   }
+  }
+ },
+ "sadida": {
+  "name": "Sadida",
+  "class_id": 10,
+  "gfx": 100,
+  "symbol": 10,
+  "role": "Contrôle végétal",
+  "tagline": "Gardien de la forêt : ronces, poisons et poupées.",
+  "strengths": [
+   "Dégâts de zone Terre",
+   "Poupées bloqueuses"
+  ],
+  "weaknesses": [
+   "Monstres résistants à la Terre"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 320,
+    "rate": 0.336,
+    "attack": "sad_ronce",
+    "outfit": "sad_0"
+   },
+   {
+    "cost": 110,
+    "range": 330,
+    "rate": 0.36,
+    "attack": "sad_ronce",
+    "dmg_mult": 1.3,
+    "outfit": "sad_1"
+   },
+   {
+    "cost": 160,
+    "range": 340,
+    "rate": 0.384,
+    "attack": "sad_ronce",
+    "dmg_mult": 1.6,
+    "spells": [
+     "sad_ronces_multiples"
+    ],
+    "outfit": "sad_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Ronces",
+    "element": "terre",
+    "desc": "Ronces Multiples et Ronces Agressives : la terre elle-même attaque.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 360,
+      "rate": 0.384,
+      "attack": "sad_ronces_agressives",
+      "spells": [
+       "sad_ronces_multiples"
+      ],
+      "outfit": "sad_3A"
+     },
+     {
+      "cost": 300,
+      "range": 380,
+      "rate": 0.408,
+      "attack": "sad_ronces_agressives",
+      "dmg_mult": 1.4,
+      "spells": [
+       "sad_ronces_multiples",
+       "sad_tremblement"
+      ],
+      "outfit": "sad_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Poupées & Poisons",
+    "element": "neutre",
+    "desc": "Vent Empoisonné sur la durée, La Bloqueuse qui barre le chemin.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 340,
+      "rate": 0.336,
+      "attack": "sad_ronce",
+      "spells": [
+       "sad_vent_empoisonne"
+      ],
+      "summon": {
+       "creature": "bloqueuse",
+       "count": 1
+      },
+      "outfit": "sad_3B"
+     },
+     {
+      "cost": 300,
+      "range": 360,
+      "rate": 0.36,
+      "attack": "sad_ronce",
+      "dmg_mult": 1.3,
+      "spells": [
+       "sad_vent_empoisonne",
+       "sad_poison_paralysant"
+      ],
+      "summon": {
+       "creature": "bloqueuse",
+       "count": 2
+      },
+      "outfit": "sad_4B"
+     }
+    ]
+   }
+  }
+ },
+ "sacrieur": {
+  "name": "Sacrieur",
+  "class_id": 11,
+  "gfx": 110,
+  "symbol": 11,
+  "weapon_strikes": true,
+  "role": "Corps à corps sanguinaire",
+  "tagline": "Berserker : plus le carnage est grand, plus il frappe fort.",
+  "strengths": [
+   "Dégâts de zone rapprochés",
+   "Monte en puissance"
+  ],
+  "weaknesses": [
+   "Portée très courte"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 240,
+    "rate": 0.432,
+    "attack": "sac_pied",
+    "passive": "chatiment",
+    "outfit": "sac_0"
+   },
+   {
+    "cost": 110,
+    "range": 250,
+    "rate": 0.456,
+    "attack": "sac_pied",
+    "dmg_mult": 1.3,
+    "passive": "chatiment",
+    "outfit": "sac_1"
+   },
+   {
+    "cost": 160,
+    "range": 260,
+    "rate": 0.48,
+    "attack": "sac_pied",
+    "dmg_mult": 1.6,
+    "passive": "chatiment",
+    "spells": [
+     "sac_attirance"
+    ],
+    "outfit": "sac_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Sang Bouillonnant",
+    "element": "eau",
+    "desc": "Dissolution autour de lui et vol de vie qui soigne les invocations proches.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 260,
+      "rate": 0.432,
+      "attack": "sac_dissolution",
+      "passive": "chatiment",
+      "spells": [
+       "sac_attirance"
+      ],
+      "outfit": "sac_3A"
+     },
+     {
+      "cost": 300,
+      "range": 270,
+      "rate": 0.456,
+      "attack": "sac_dissolution",
+      "dmg_mult": 1.4,
+      "passive": "chatiment",
+      "spells": [
+       "sac_attirance",
+       "sac_furie"
+      ],
+      "outfit": "sac_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Châtiment Agile",
+    "element": "air",
+    "desc": "Assaut à grande cadence ; Attirance ramène les fuyards en arrière.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 280,
+      "rate": 0.768,
+      "attack": "sac_assaut",
+      "passive": "chatiment",
+      "spells": [
+       "sac_attirance_2"
+      ],
+      "outfit": "sac_3B"
+     },
+     {
+      "cost": 300,
+      "range": 290,
+      "rate": 0.864,
+      "attack": "sac_assaut",
+      "dmg_mult": 1.35,
+      "passive": "chatiment",
+      "spells": [
+       "sac_attirance_2",
+       "sac_folie_sanguinaire"
+      ],
+      "outfit": "sac_4B"
+     }
+    ]
+   }
+  }
+ },
+ "pandawa": {
+  "name": "Pandawa",
+  "class_id": 12,
+  "gfx": 120,
+  "render_hide": [
+   182
+  ],
+  "render_hide_note": "sprite 182 : repère de la créature portée dans static_C/walk_C (sous le point d'attache mcFix, que le client recouvre avec la cible) ; le jeu dessine la vraie cible à cet endroit (Karcham)",
+  "symbol": 12,
+  "role": "Vulnérabilités et placement",
+  "tagline": "Maître brasseur : affaiblit les résistances et renvoie les monstres en arrière.",
+  "strengths": [
+   "Synergies élémentaires",
+   "Recul des monstres"
+  ],
+  "weaknesses": [
+   "Peu de dégâts seul (voie Brasseur)"
+  ],
+  "anims": {
+   "attack": "anim1",
+   "cast": "anim1"
+  },
+  "levels": [
+   {
+    "cost": 100,
+    "range": 300,
+    "rate": 0.336,
+    "attack": "pan_gueule_de_bois",
+    "outfit": "pan_0"
+   },
+   {
+    "cost": 110,
+    "range": 310,
+    "rate": 0.36,
+    "attack": "pan_gueule_de_bois",
+    "dmg_mult": 1.3,
+    "spells": [
+     "pan_vulnerabilite"
+    ],
+    "outfit": "pan_1"
+   },
+   {
+    "cost": 160,
+    "range": 320,
+    "rate": 0.384,
+    "attack": "pan_gueule_de_bois",
+    "dmg_mult": 1.6,
+    "spells": [
+     "pan_vulnerabilite",
+     "pan_karcham"
+    ],
+    "outfit": "pan_2"
+   }
+  ],
+  "branches": {
+   "A": {
+    "name": "Maître Brasseur",
+    "element": "neutre",
+    "desc": "Vulnérabilités de zone sur les quatre éléments et projections répétées.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 360,
+      "rate": 0.336,
+      "attack": "pan_souffle_alcoolise",
+      "spells": [
+       "pan_vulnerabilite_zone",
+       "pan_karcham"
+      ],
+      "outfit": "pan_3A"
+     },
+     {
+      "cost": 300,
+      "range": 380,
+      "rate": 0.36,
+      "attack": "pan_souffle_alcoolise",
+      "dmg_mult": 1.3,
+      "spells": [
+       "pan_vulnerabilite_zone",
+       "pan_chamrak",
+       "pan_lait_bambou"
+      ],
+      "outfit": "pan_4A"
+     }
+    ]
+   },
+   "B": {
+    "name": "Bagarreur",
+    "element": "eau",
+    "desc": "Vague à Lame et Pandatak : coups de zone en ligne.",
+    "levels": [
+     {
+      "cost": 230,
+      "range": 300,
+      "rate": 0.384,
+      "attack": "pan_vague_a_lame",
+      "spells": [
+       "pan_pandatak"
+      ],
+      "outfit": "pan_3B"
+     },
+     {
+      "cost": 300,
+      "range": 320,
+      "rate": 0.408,
+      "attack": "pan_vague_a_lame",
+      "dmg_mult": 1.4,
+      "spells": [
+       "pan_pandatak",
+       "pan_flasque_explosive"
+      ],
+      "outfit": "pan_4B"
+     }
+    ]
+   }
+  }
+ }
+}

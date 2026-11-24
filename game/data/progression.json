@@ -1,0 +1,43 @@
+{
+ "_doc": "Progression (EX-169). upgrades : arbre d'étoiles (rangs achetés avec les étoiles gagnées ; cost = coût de chaque rang ; per_rank = effet par rang, en %). challenges : défis débloqués après une victoire sur une carte (1 étoile chacun). achievements : succès avec récompense cosmétique (titre affiché au menu).",
+ "upgrades": [
+  {"id": "arsenal", "name": "Arsenal d'Astrub", "desc": "+%d %% de dégâts pour toutes les tours", "stat": "damage", "per_rank": 5, "cost": [1, 1, 2, 2, 3], "icon": "SimpleSword"},
+  {"id": "longue_vue", "name": "Longue-vue de Crâ", "desc": "+%d %% de portée", "stat": "range", "per_rank": 4, "cost": [1, 2, 2, 3], "icon": "Star"},
+  {"id": "sablier", "name": "Sablier de Xélor", "desc": "−%d %% de recharge des sorts des tours", "stat": "cooldown", "per_rank": 6, "cost": [1, 2, 2, 3], "icon": "Star"},
+  {"id": "fourrure", "name": "Fourrure de Bouftou", "desc": "+%d %% de PV des invocations", "stat": "summon_hp", "per_rank": 10, "cost": [1, 1, 2, 2], "icon": "Heart"},
+  {"id": "bourse", "name": "Bourse d'Enutrof", "desc": "+%d kamas au début de chaque carte", "stat": "start_kamas", "per_rank": 40, "cost": [1, 1, 2, 3], "icon": "KamaSymbol"},
+  {"id": "zaap", "name": "Zaap renforcé", "desc": "+%d vies au début de chaque carte", "stat": "lives", "per_rank": 2, "cost": [2, 2, 3], "icon": "Heart"},
+  {"id": "pandawa", "name": "Bénédiction de Pandawa", "desc": "−%d %% de recharge de Dopeuls et Colère céleste", "stat": "spell", "per_rank": 10, "cost": [1, 2, 3], "icon": "Star"}
+ ],
+ "challenges": {
+  "heroique": {"name": "Héroïque", "desc": "Monstres 40 % plus résistants, une seule vie.", "hp_mult": 1.4, "lives": 1},
+  "fer": {"name": "Dément", "desc": "Seulement 2 classes, sans Dopeuls ni Foudroiement, monstres 50 % plus résistants.", "team_size": 2, "no_player_spells": true, "res_mult": 1.5}
+ },
+ "achievements": [
+  {"id": "premiere_victoire", "name": "Premier sang", "desc": "Gagner une carte.", "title": "Aventurier"},
+  {"id": "sans_fuite", "name": "Rien ne passe", "desc": "Gagner une carte sans perdre de vie.", "title": "Gardien d'Astrub"},
+  {"id": "combo_10", "name": "Carnage", "desc": "Réussir un combo de 10 éliminations.", "title": "Boucher des Bouftous"},
+  {"id": "objets_5", "name": "Collectionneur", "desc": "Équiper 5 objets dans une même partie.", "title": "Brocanteur"},
+  {"id": "heros_10", "name": "Légende", "desc": "Monter un héros au niveau 10.", "title": "Dompteur de légendes"},
+  {"id": "maitrise", "name": "Maître d'armes", "desc": "Monter une compétence de niveau 5 au rang 3.", "title": "Maître d'armes"},
+  {"id": "etoiles_15", "name": "Étoilé", "desc": "Gagner 15 étoiles.", "title": "Étoile montante"},
+  {"id": "heroique_1", "name": "Héroïque", "desc": "Réussir un défi Héroïque.", "title": "Héros des Douze"},
+  {"id": "fer_1", "name": "Démence", "desc": "Réussir un défi Dément.", "title": "Dément"},
+  {"id": "recolte", "name": "Paysan", "desc": "Récolter un champ des Scarafeuilles.", "title": "Paysan"},
+  {"id": "campagne_finie", "name": "Sauveur du Monde des Douze", "desc": "Gagner les 18 cartes de la campagne.", "title": "Sauveur des Douze"},
+  {"id": "etoiles_30", "name": "Constellation", "desc": "Gagner 30 étoiles.", "title": "Astre d'Astrub"},
+  {"id": "etoiles_max", "name": "Firmament", "desc": "Obtenir 3 étoiles sur toutes les cartes de la campagne.", "title": "Maître du Firmament"},
+  {"id": "combo_25", "name": "Hécatombe", "desc": "Réussir un combo de 25 éliminations.", "title": "Fléau des Bouftous"},
+  {"id": "boss_1", "name": "Tueur de boss", "desc": "Vaincre un boss.", "title": "Pourfendeur"},
+  {"id": "boss_10", "name": "Chasseur de boss", "desc": "Vaincre 10 boss.", "title": "Chasseur de boss"},
+  {"id": "objets_25", "name": "Antiquaire", "desc": "Trouver 25 objets différents.", "title": "Antiquaire"},
+  {"id": "bestiaire_100", "name": "Zoologue", "desc": "Rencontrer 100 monstres différents.", "title": "Zoologue"},
+  {"id": "tour_niveau_5", "name": "Bâtisseur", "desc": "Monter une tour au niveau 5.", "title": "Maître bâtisseur"},
+  {"id": "appels_5", "name": "Impatient", "desc": "Appeler 5 vagues en avance dans une même partie.", "title": "Impatient"},
+  {"id": "kamas_2000", "name": "Riche comme un Enutrof", "desc": "Avoir 2 000 kamas en même temps en combat.", "title": "Rentier"},
+  {"id": "pause_tactique", "name": "Stratège", "desc": "Construire une tour pendant la pause tactique.", "title": "Stratège"},
+  {"id": "toutes_classes", "name": "Ami des Douze", "desc": "Gagner au moins une carte avec chacune des douze classes dans l'équipe.", "title": "Ami des Douze"},
+  {"id": "ultime_10", "name": "Voyageur de l'Infini", "desc": "Atteindre l'étape 10 du Mode Ultime.", "title": "Voyageur de l'Infini"},
+  {"id": "dofus_6", "name": "Chasseur de Dofus", "desc": "Posséder 6 Dofus dans une même course du Mode Ultime.", "title": "Chasseur de Dofus"}
+ ]
+}

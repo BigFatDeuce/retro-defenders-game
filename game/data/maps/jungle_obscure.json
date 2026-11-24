@@ -1,0 +1,5681 @@
+{
+ "id": "jungle_obscure",
+ "name": "Jungle Obscure",
+ "region": "Île d'Otomaï",
+ "subarea": 455,
+ "desc": "Le cœur noir de l'île d'Otomaï : arbres tordus, palmiers, souches à champignons, lianes et fleurs grimpantes. Chiendents, Nerbes, Broutures, Floribondes, Fécorces et Bitoufs Sombres gardent les sentiers ; l'Abrakleur Sombre règne sur la jungle.",
+ "music": "otomai",
+ "music_boss": "otomai_boss",
+ "background": "res://assets/gen/maps/jungle_obscure.png",
+ "background_density": 1.5,
+ "start_kamas": 1050,
+ "lives": 20,
+ "hp_mult": 1.475,
+ "classes": [
+  "cra",
+  "feca",
+  "osamodas",
+  "enutrof",
+  "iop",
+  "sram",
+  "xelor",
+  "ecaflip",
+  "eniripsa",
+  "sadida",
+  "sacrieur",
+  "pandawa"
+ ],
+ "paths": [
+  {
+   "id": "sentier",
+   "width": 70,
+   "points": [
+    [
+     -123,
+     540
+    ],
+    [
+     799,
+     1001
+    ],
+    [
+     1336,
+     732
+    ],
+    [
+     2565,
+     1346
+    ],
+    [
+     2066,
+     1596
+    ],
+    [
+     2527,
+     1826
+    ],
+    [
+     3960,
+     1110
+    ]
+   ]
+  },
+  {
+   "id": "marais",
+   "width": 70,
+   "points": [
+    [
+     698,
+     2280
+    ],
+    [
+     2066,
+     1596
+    ],
+    [
+     2527,
+     1826
+    ],
+    [
+     3960,
+     1110
+    ]
+   ]
+  }
+ ],
+ "slots": [
+  [
+   212,
+   571
+  ],
+  [
+   301,
+   901
+  ],
+  [
+   749,
+   780
+  ],
+  [
+   601,
+   1054
+  ],
+  [
+   924,
+   770
+  ],
+  [
+   1104,
+   679
+  ],
+  [
+   1405,
+   596
+  ],
+  [
+   1568,
+   679
+  ],
+  [
+   1888,
+   842
+  ],
+  [
+   1849,
+   1106
+  ],
+  [
+   2183,
+   992
+  ],
+  [
+   2085,
+   1228
+  ],
+  [
+   2490,
+   1149
+  ],
+  [
+   2397,
+   1600
+  ],
+  [
+   2230,
+   1336
+  ],
+  [
+   2236,
+   1823
+  ],
+  [
+   2749,
+   1874
+  ],
+  [
+   2861,
+   1468
+  ],
+  [
+   2672,
+   1565
+  ],
+  [
+   3130,
+   1332
+  ],
+  [
+   3436,
+   1175
+  ],
+  [
+   3712,
+   1384
+  ],
+  [
+   1127,
+   1899
+  ],
+  [
+   1303,
+   1808
+  ],
+  [
+   1568,
+   1673
+  ],
+  [
+   1747,
+   1931
+  ],
+  [
+   1827,
+   1542
+  ]
+ ],
+ "waves": [
+  {
+   "groups": [
+    {
+     "monster": "chiendent",
+     "count": 2,
+     "interval": 0.55,
+     "delay": 0.0,
+     "path": "marais"
+    },
+    {
+     "monster": "nerbe",
+     "count": 1,
+     "interval": 1.5,
+     "delay": 4.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 16
+  },
+  {
+   "groups": [
+    {
+     "monster": "chiendent",
+     "count": 2,
+     "interval": 0.54,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 1,
+     "interval": 1.48,
+     "delay": 4.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 17
+  },
+  {
+   "groups": [
+    {
+     "monster": "brouture",
+     "count": 1,
+     "interval": 1.75,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 1,
+     "interval": 1.46,
+     "delay": 4.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 17
+  },
+  {
+   "groups": [
+    {
+     "monster": "chiendent",
+     "count": 3,
+     "interval": 0.53,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 1,
+     "interval": 1.44,
+     "delay": 4.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 18
+  },
+  {
+   "groups": [
+    {
+     "monster": "brouture",
+     "count": 1,
+     "interval": 1.71,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 3,
+     "interval": 0.52,
+     "delay": 4.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 18
+  },
+  {
+   "groups": [
+    {
+     "monster": "floribonde",
+     "count": 2,
+     "interval": 1.4,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 2,
+     "interval": 1.4,
+     "delay": 4.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 19
+  },
+  {
+   "groups": [
+    {
+     "monster": "brouture",
+     "count": 1,
+     "interval": 1.66,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 3,
+     "interval": 0.51,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "floribonde",
+     "count": 1,
+     "interval": 1.38,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 20
+  },
+  {
+   "groups": [
+    {
+     "monster": "bitouf_sombre",
+     "count": 2,
+     "interval": 2.54,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 1,
+     "interval": 1.36,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "floribonde",
+     "count": 1,
+     "interval": 1.36,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 20
+  },
+  {
+   "groups": [
+    {
+     "monster": "chiendent",
+     "count": 4,
+     "interval": 0.49,
+     "delay": 0.0,
+     "path": "marais"
+    },
+    {
+     "monster": "brouture",
+     "count": 1,
+     "interval": 1.61,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "floribonde",
+     "count": 2,
+     "interval": 1.34,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 21
+  },
+  {
+   "groups": [
+    {
+     "monster": "nerbe",
+     "count": 2,
+     "interval": 1.32,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "bitouf_sombre",
+     "count": 2,
+     "interval": 2.47,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 4,
+     "interval": 0.48,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 21
+  },
+  {
+   "groups": [
+    {
+     "monster": "brouture",
+     "count": 2,
+     "interval": 1.56,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "floribonde",
+     "count": 2,
+     "interval": 1.3,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "fecorce",
+     "count": 2,
+     "interval": 1.74,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 22
+  },
+  {
+   "groups": [
+    {
+     "monster": "nerbe",
+     "count": 3,
+     "interval": 1.28,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "bitouf_sombre",
+     "count": 2,
+     "interval": 2.39,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 6,
+     "interval": 0.47,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 23
+  },
+  {
+   "groups": [
+    {
+     "monster": "floribonde",
+     "count": 3,
+     "interval": 1.26,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "fecorce",
+     "count": 2,
+     "interval": 1.68,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "brouture",
+     "count": 2,
+     "interval": 1.52,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 23
+  },
+  {
+   "groups": [
+    {
+     "monster": "nerbe",
+     "count": 3,
+     "interval": 1.24,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 8,
+     "interval": 0.46,
+     "delay": 4.0,
+     "path": "marais"
+    },
+    {
+     "monster": "bitouf_sombre",
+     "count": 2,
+     "interval": 2.32,
+     "delay": 8.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 24
+  },
+  {
+   "groups": [
+    {
+     "monster": "floribonde",
+     "count": 3,
+     "interval": 1.22,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "brouture",
+     "count": 2,
+     "interval": 1.47,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "fecorce",
+     "count": 2,
+     "interval": 1.63,
+     "delay": 8.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 3,
+     "interval": 1.22,
+     "delay": 12.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 24
+  },
+  {
+   "groups": [
+    {
+     "monster": "bitouf_sombre",
+     "count": 2,
+     "interval": 2.25,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 6,
+     "interval": 0.44,
+     "delay": 4.0,
+     "path": "marais"
+    },
+    {
+     "monster": "nerbe",
+     "count": 3,
+     "interval": 1.2,
+     "delay": 8.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "floribonde",
+     "count": 3,
+     "interval": 1.2,
+     "delay": 12.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 25
+  },
+  {
+   "groups": [
+    {
+     "monster": "brouture",
+     "count": 2,
+     "interval": 1.42,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "fecorce",
+     "count": 2,
+     "interval": 1.58,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 6,
+     "interval": 0.43,
+     "delay": 8.0,
+     "path": "marais"
+    },
+    {
+     "monster": "nerbe",
+     "count": 3,
+     "interval": 1.18,
+     "delay": 12.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 26
+  },
+  {
+   "groups": [
+    {
+     "monster": "floribonde",
+     "count": 3,
+     "interval": 1.16,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "bitouf_sombre",
+     "count": 2,
+     "interval": 2.17,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 3,
+     "interval": 1.16,
+     "delay": 8.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 8,
+     "interval": 0.43,
+     "delay": 12.0,
+     "path": "marais"
+    }
+   ],
+   "next_after": 26
+  },
+  {
+   "groups": [
+    {
+     "monster": "brouture",
+     "count": 3,
+     "interval": 1.37,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "fecorce",
+     "count": 3,
+     "interval": 1.53,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 8,
+     "interval": 0.42,
+     "delay": 8.0,
+     "path": "marais"
+    },
+    {
+     "monster": "nerbe",
+     "count": 3,
+     "interval": 1.14,
+     "delay": 12.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 27
+  },
+  {
+   "groups": [
+    {
+     "monster": "bitouf_sombre",
+     "count": 2,
+     "interval": 2.1,
+     "delay": 0.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "floribonde",
+     "count": 4,
+     "interval": 1.12,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 10,
+     "interval": 0.41,
+     "delay": 8.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "brouture",
+     "count": 3,
+     "interval": 1.35,
+     "delay": 12.0,
+     "path": "sentier"
+    }
+   ],
+   "next_after": 27
+  },
+  {
+   "groups": [
+    {
+     "monster": "abrakleur_sombre",
+     "count": 1,
+     "interval": 1,
+     "delay": 0,
+     "path": "sentier"
+    },
+    {
+     "monster": "nerbe",
+     "count": 4,
+     "interval": 1.2,
+     "delay": 4.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "chiendent",
+     "count": 8,
+     "interval": 0.44,
+     "delay": 8.5,
+     "path": "marais"
+    },
+    {
+     "monster": "fecorce",
+     "count": 3,
+     "interval": 1.6,
+     "delay": 13.0,
+     "path": "sentier"
+    },
+    {
+     "monster": "floribonde",
+     "count": 4,
+     "interval": 1.2,
+     "delay": 17.5,
+     "path": "sentier"
+    }
+   ],
+   "boss": true
+  }
+ ],
+ "critters": {
+  "pool": [
+   "piou_bleu",
+   "piou_jaune"
+  ],
+  "max": 2,
+  "every": [
+   20,
+   38
+  ]
+ },
+ "ambient": {
+  "pollen": 50,
+  "leaves": 3.0,
+  "butterflies": 5
+ },
+ "interactives": [
+  {
+   "id": "lianes",
+   "type": "slow_zone",
+   "name": "Lianes étrangleuses",
+   "glyph": "≈",
+   "decor": "o10_4225",
+   "radius": 290,
+   "pct": 60,
+   "dur": 5,
+   "cd": 45,
+   "color": "7fc96a",
+   "sound": "interact_roots",
+   "desc": "Réveiller les lianes : elles s'enroulent autour des monstres de la zone, ralentis 5 s.",
+   "x": 1383,
+   "y": 962
+  }
+ ],
+ "compose": {
+  "seed": 1313,
+  "path": [
+   "g1_99",
+   "g1_101",
+   "g1_102"
+  ],
+  "scatter": {
+   "trees": [
+    "o10_4221",
+    "o10_4222",
+    "o10_4226",
+    "o9_3935",
+    "o9_3936",
+    "o9_3937",
+    "o9_3938",
+    "o8_4209",
+    "o8_4212"
+   ],
+   "bushes": [
+    "o11_4772",
+    "o11_4773",
+    "o11_4774",
+    "o11_4775",
+    "o11_4706",
+    "o11_4707"
+   ],
+   "rocks": [
+    "o10_4245",
+    "o10_4246",
+    "o11_4757",
+    "o11_4759",
+    "o11_4761"
+   ],
+   "props": []
+  },
+  "decor": [
+   {
+    "t": "o10_4532",
+    "x": 3020,
+    "y": 420,
+    "flip": false,
+    "scale": 0.413
+   },
+   {
+    "t": "o11_4807",
+    "x": 2770,
+    "y": 550,
+    "flip": false,
+    "scale": 0.522
+   },
+   {
+    "t": "o11_4811",
+    "x": 3260,
+    "y": 570,
+    "flip": false,
+    "scale": 0.435
+   },
+   {
+    "t": "o10_4225",
+    "x": 3020,
+    "y": 650,
+    "flip": false
+   },
+   {
+    "t": "o11_4801",
+    "x": 2319,
+    "y": 696,
+    "flip": false,
+    "scale": 0.803
+   },
+   {
+    "t": "o11_4811",
+    "x": 694,
+    "y": 1823,
+    "flip": true,
+    "scale": 0.36
+   },
+   {
+    "t": "o11_4799",
+    "x": 3477,
+    "y": 1840,
+    "flip": true,
+    "scale": 0.697
+   },
+   {
+    "t": "o11_4811",
+    "x": 2996,
+    "y": 1054,
+    "flip": false,
+    "scale": 0.462
+   },
+   {
+    "t": "o11_4801",
+    "x": 418,
+    "y": 1321,
+    "flip": false,
+    "scale": 0.815
+   },
+   {
+    "t": "o11_4807",
+    "x": 1399,
+    "y": 1365,
+    "flip": true,
+    "scale": 0.537
+   },
+   {
+    "t": "o11_4799",
+    "x": 1140,
+    "y": 1214,
+    "flip": false,
+    "scale": 0.634
+   },
+   {
+    "t": "o11_4801",
+    "x": 1054,
+    "y": 1709,
+    "flip": true,
+    "scale": 0.797
+   },
+   {
+    "t": "o11_4797",
+    "x": 1215,
+    "y": 405,
+    "flip": true,
+    "scale": 0.563
+   },
+   {
+    "t": "o11_4811",
+    "x": 393,
+    "y": 246,
+    "flip": true,
+    "scale": 0.416
+   },
+   {
+    "t": "o11_4811",
+    "x": 3276,
+    "y": 1989,
+    "flip": true,
+    "scale": 0.39
+   },
+   {
+    "t": "o11_4799",
+    "x": 3444,
+    "y": 892,
+    "flip": false,
+    "scale": 0.647
+   },
+   {
+    "t": "o11_4797",
+    "x": 286,
+    "y": 1985,
+    "flip": true,
+    "scale": 0.644
+   },
+   {
+    "t": "o11_4811",
+    "x": 653,
+    "y": 463,
+    "flip": false,
+    "scale": 0.421
+   },
+   {
+    "t": "o11_4799",
+    "x": 3678,
+    "y": 674,
+    "flip": false,
+    "scale": 0.644
+   },
+   {
+    "t": "o11_4799",
+    "x": 655,
+    "y": 1533,
+    "flip": false,
+    "scale": 0.717
+   },
+   {
+    "t": "o11_4801",
+    "x": 937,
+    "y": 323,
+    "flip": false,
+    "scale": 0.66
+   },
+   {
+    "t": "o11_4801",
+    "x": 1631,
+    "y": 246,
+    "flip": true,
+    "scale": 0.751
+   },
+   {
+    "t": "o10_4224",
+    "x": -87,
+    "y": 1352,
+    "flip": true
+   },
+   {
+    "t": "o10_4226",
+    "x": 2326,
+    "y": 2265,
+    "flip": false,
+    "scale": 0.915
+   },
+   {
+    "t": "o10_4223",
+    "x": 2963,
+    "y": 2198,
+    "flip": false,
+    "scale": 0.727
+   },
+   {
+    "t": "o10_4226",
+    "x": 4060,
+    "y": 462,
+    "flip": true,
+    "scale": 1.044
+   },
+   {
+    "t": "o10_4224",
+    "x": 2152,
+    "y": 352,
+    "flip": false
+   },
+   {
+    "t": "o10_4226",
+    "x": 3885,
+    "y": 1658,
+    "flip": true,
+    "scale": 0.854
+   },
+   {
+    "t": "o10_4224",
+    "x": 3997,
+    "y": 1978,
+    "flip": false,
+    "scale": 0.882
+   },
+   {
+    "t": "o10_4224",
+    "x": 2734,
+    "y": 840,
+    "flip": false
+   },
+   {
+    "t": "o10_4224",
+    "x": 255,
+    "y": 1635,
+    "flip": false,
+    "scale": 0.865
+   },
+   {
+    "t": "o10_4226",
+    "x": 1844,
+    "y": 2255,
+    "flip": true,
+    "scale": 0.969
+   },
+   {
+    "t": "o10_4309",
+    "x": 1779,
+    "y": 567,
+    "flip": false,
+    "scale": 0.938
+   },
+   {
+    "t": "o10_4310",
+    "x": 150,
+    "y": 1077,
+    "flip": true,
+    "scale": 0.679
+   },
+   {
+    "t": "o10_4312",
+    "x": 926,
+    "y": 1344,
+    "flip": false,
+    "scale": 0.942
+   },
+   {
+    "t": "o10_4316",
+    "x": 944,
+    "y": 553,
+    "flip": false,
+    "scale": 1.331
+   },
+   {
+    "t": "o10_4313",
+    "x": 1213,
+    "y": 1539,
+    "flip": false,
+    "scale": 0.602
+   },
+   {
+    "t": "o10_4313",
+    "x": 1963,
+    "y": 2001,
+    "flip": false,
+    "scale": 0.532
+   },
+   {
+    "t": "o10_4314",
+    "x": 1658,
+    "y": 1316,
+    "flip": false,
+    "scale": 0.596
+   },
+   {
+    "t": "o10_4316",
+    "x": 145,
+    "y": 310,
+    "flip": true,
+    "scale": 1.374
+   },
+   {
+    "t": "o10_4316",
+    "x": 1491,
+    "y": 438,
+    "flip": true,
+    "scale": 1.192
+   },
+   {
+    "t": "o10_4313",
+    "x": 2465,
+    "y": 937,
+    "flip": false,
+    "scale": 0.606
+   },
+   {
+    "t": "o10_4316",
+    "x": 2936,
+    "y": 1981,
+    "flip": true,
+    "scale": 1.369
+   },
+   {
+    "t": "o10_4317",
+    "x": 3294,
+    "y": 1035,
+    "flip": false,
+    "scale": 0.718
+   },
+   {
+    "t": "o10_4312",
+    "x": 2895,
+    "y": 1271,
+    "flip": false,
+    "scale": 0.916
+   },
+   {
+    "t": "o10_4313",
+    "x": 2050,
+    "y": 570,
+    "flip": true,
+    "scale": 0.587
+   },
+   {
+    "t": "o10_4312",
+    "x": 392,
+    "y": 436,
+    "flip": true,
+    "scale": 0.894
+   },
+   {
+    "t": "o10_4318",
+    "x": 1352,
+    "y": 1098,
+    "flip": true,
+    "scale": 0.843
+   },
+   {
+    "t": "o10_4313",
+    "x": 1802,
+    "y": 392,
+    "flip": false,
+    "scale": 0.568
+   },
+   {
+    "t": "o10_4314",
+    "x": 3563,
+    "y": 1666,
+    "flip": false,
+    "scale": 0.631
+   },
+   {
+    "t": "o10_4317",
+    "x": 564,
+    "y": 1983,
+    "flip": false,
+    "scale": 0.789
+   },
+   {
+    "t": "o10_4227",
+    "x": 689,
+    "y": 1305,
+    "flip": true,
+    "scale": 0.768
+   },
+   {
+    "t": "o11_4803",
+    "x": 1507,
+    "y": 1550,
+    "flip": false,
+    "scale": 0.595
+   },
+   {
+    "t": "o11_4803",
+    "x": 967,
+    "y": 1517,
+    "flip": false,
+    "scale": 0.631
+   },
+   {
+    "t": "o10_4229",
+    "x": 3127,
+    "y": 1860,
+    "flip": false,
+    "scale": 1.252
+   },
+   {
+    "t": "o10_4227",
+    "x": 2729,
+    "y": 1060,
+    "flip": true,
+    "scale": 0.953
+   },
+   {
+    "t": "o10_4228",
+    "x": 1388,
+    "y": 246,
+    "flip": false,
+    "scale": 1.288
+   },
+   {
+    "t": "o10_4227",
+    "x": 712,
+    "y": 632,
+    "flip": false,
+    "scale": 0.768
+   },
+   {
+    "t": "o11_4805",
+    "x": 624,
+    "y": 295,
+    "flip": true,
+    "scale": 0.556
+   },
+   {
+    "t": "o11_4803",
+    "x": 398,
+    "y": 1147,
+    "flip": true,
+    "scale": 0.565
+   },
+   {
+    "t": "o10_4228",
+    "x": 2236,
+    "y": 862,
+    "flip": false,
+    "scale": 1.156
+   },
+   {
+    "t": "o10_4228",
+    "x": 1911,
+    "y": 1342,
+    "flip": false,
+    "scale": 1.084
+   },
+   {
+    "t": "o11_4805",
+    "x": 429,
+    "y": 1812,
+    "flip": false,
+    "scale": 0.647
+   },
+   {
+    "t": "o11_4803",
+    "x": 146,
+    "y": 1244,
+    "flip": false,
+    "scale": 0.716
+   }
+  ],
+  "auto_slots": true,
+  "background": "g1_222",
+  "fringe": {
+   "upper": "o1_87",
+   "lower": "o1_86"
+  },
+  "splotches": [],
+  "tufts": [],
+  "details": [
+   "o11_4704",
+   "o11_4705",
+   "o11_4736",
+   "o11_4737",
+   "o10_4680",
+   "o11_4806"
+  ],
+  "meadow_details": 130,
+  "road_half": 70,
+  "road_fill": "g1_253",
+  "splotch_rate": 0.0,
+  "budgets": {
+   "trees": [
+    34,
+    230,
+    110
+   ],
+   "bushes": [
+    60,
+    140,
+    55
+   ],
+   "rocks": [
+    22,
+    170,
+    75
+   ],
+   "props": [
+    0,
+    200,
+    80
+   ]
+  },
+  "ground_texture": true,
+  "slot_spacing": 230,
+  "_note": "Jungle Obscure (sous-zone 455, type « forêt », teintes a37e2b / 7a5919 / 3f601e / 5e6938). Décor du client pour la jungle d'Otomaï (o10, o11) : arbres tordus (o10_4221–4226), palmiers et arbres d'Otomaï (o9_3935–3938, o8_4209, o8_4212), souches à champignons claires (o11_4757, 4759, 4761, 4797, 4799, 4801, 4807, 4811), lianes turquoise (o10_4312–4318), fleurs grimpantes (o11_4739–4743), amas visqueux (o10_4308–4311), hutte de feuilles (o10_4532).",
+  "grass_tint": [
+   0.5,
+   0.7,
+   0.42
+  ]
+ },
+ "field": [
+  3840,
+  2160
+ ],
+ "background_origin": [
+  -320,
+  -160
+ ],
+ "occluders": [
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": -161.9,
+   "y": 787.4,
+   "flip": true,
+   "o": [
+    193.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o9_3936",
+   "frame": 0,
+   "x": -315.5,
+   "y": 801.6,
+   "flip": false,
+   "o": [
+    131.0,
+    389.0
+   ],
+   "size": [
+    333,
+    444
+   ]
+  },
+  {
+   "t": "o10_4226",
+   "frame": 0,
+   "x": -22.2,
+   "y": 853.8,
+   "flip": false,
+   "o": [
+    150.0,
+    303.0
+   ],
+   "size": [
+    294,
+    367
+   ]
+  },
+  {
+   "t": "o11_4757",
+   "frame": 0,
+   "x": 116.1,
+   "y": 863.4,
+   "flip": true,
+   "o": [
+    105.0,
+    143.0
+   ],
+   "size": [
+    221,
+    200
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": -172.7,
+   "y": 923.6,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 132.4,
+   "y": 939.0,
+   "flip": false,
+   "o": [
+    68.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 1489.8,
+   "y": 974.1,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o10_4221",
+   "frame": 0,
+   "x": -49.2,
+   "y": 974.2,
+   "flip": false,
+   "o": [
+    126.0,
+    672.0
+   ],
+   "size": [
+    253,
+    731
+   ]
+  },
+  {
+   "t": "o10_4226",
+   "frame": 0,
+   "x": -276.0,
+   "y": 974.4,
+   "flip": false,
+   "o": [
+    150.0,
+    303.0
+   ],
+   "size": [
+    294,
+    367
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": 1583.0,
+   "y": 1032.2,
+   "flip": true,
+   "o": [
+    126.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o10_4246",
+   "frame": 0,
+   "x": -153.8,
+   "y": 1069.9,
+   "flip": true,
+   "o": [
+    143.0,
+    198.0
+   ],
+   "size": [
+    300,
+    253
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": -38.8,
+   "y": 1097.5,
+   "flip": true,
+   "o": [
+    126.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o10_4318",
+   "frame": 0,
+   "x": 1352,
+   "y": 1098,
+   "flip": true,
+   "o": [
+    129.73,
+    225.92
+   ],
+   "size": [
+    182,
+    251
+   ],
+   "file": "res://assets/gen/decor/o10_4318@0_s84.png"
+  },
+  {
+   "t": "o10_4222",
+   "frame": 0,
+   "x": 119.3,
+   "y": 1098.4,
+   "flip": false,
+   "o": [
+    193.0,
+    406.0
+   ],
+   "size": [
+    309,
+    455
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 943.5,
+   "y": 1112.7,
+   "flip": true,
+   "o": [
+    162.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4772",
+   "frame": 0,
+   "x": 1000.4,
+   "y": 1121.0,
+   "flip": false,
+   "o": [
+    114.0,
+    165.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": -242.8,
+   "y": 1121.2,
+   "flip": false,
+   "o": [
+    138.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 888.4,
+   "y": 1129.7,
+   "flip": false,
+   "o": [
+    68.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o11_4772",
+   "frame": 0,
+   "x": -352.6,
+   "y": 1138.7,
+   "flip": false,
+   "o": [
+    114.0,
+    165.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": 4184.8,
+   "y": 1160.9,
+   "flip": true,
+   "o": [
+    126.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 957.4,
+   "y": 1168.0,
+   "flip": false,
+   "o": [
+    68.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": -172.8,
+   "y": 1188.8,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o8_4212",
+   "frame": 0,
+   "x": -280.6,
+   "y": 1237.5,
+   "flip": true,
+   "o": [
+    369.0,
+    598.0
+   ],
+   "size": [
+    713,
+    665
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 4158.6,
+   "y": 1244.9,
+   "flip": false,
+   "o": [
+    169.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 4072.0,
+   "y": 1279.2,
+   "flip": true,
+   "o": [
+    162.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 3948.3,
+   "y": 1296.5,
+   "flip": false,
+   "o": [
+    169.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o10_4246",
+   "frame": 0,
+   "x": -343.7,
+   "y": 1328.5,
+   "flip": false,
+   "o": [
+    157.0,
+    198.0
+   ],
+   "size": [
+    300,
+    253
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 4153.3,
+   "y": 1328.8,
+   "flip": true,
+   "o": [
+    162.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o10_4312",
+   "frame": 0,
+   "x": 926,
+   "y": 1344,
+   "flip": false,
+   "o": [
+    142.24,
+    271.3
+   ],
+   "size": [
+    203,
+    298
+   ],
+   "file": "res://assets/gen/decor/o10_4312@0_s94.png"
+  },
+  {
+   "t": "o10_4224",
+   "frame": 0,
+   "x": -87,
+   "y": 1352,
+   "flip": true,
+   "o": [
+    100.0,
+    373.0
+   ],
+   "size": [
+    171,
+    423
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 3947.8,
+   "y": 1359.8,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 3891.0,
+   "y": 1364.1,
+   "flip": false,
+   "o": [
+    68.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o9_3937",
+   "frame": 0,
+   "x": 4066.9,
+   "y": 1404.9,
+   "flip": true,
+   "o": [
+    141.0,
+    384.0
+   ],
+   "size": [
+    310,
+    444
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 3933.2,
+   "y": 1439.4,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o9_3935",
+   "frame": 0,
+   "x": -297.7,
+   "y": 1449.1,
+   "flip": false,
+   "o": [
+    187.0,
+    399.0
+   ],
+   "size": [
+    330,
+    444
+   ]
+  },
+  {
+   "t": "o10_4246",
+   "frame": 0,
+   "x": -9.7,
+   "y": 1495.3,
+   "flip": true,
+   "o": [
+    143.0,
+    198.0
+   ],
+   "size": [
+    300,
+    253
+   ]
+  },
+  {
+   "t": "o11_4707",
+   "frame": 0,
+   "x": 101.0,
+   "y": 1506.0,
+   "flip": false,
+   "o": [
+    71.0,
+    114.0
+   ],
+   "size": [
+    149,
+    172
+   ]
+  },
+  {
+   "t": "o8_4212",
+   "frame": 0,
+   "x": 4138.2,
+   "y": 1524.8,
+   "flip": true,
+   "o": [
+    369.0,
+    598.0
+   ],
+   "size": [
+    713,
+    665
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 4024.6,
+   "y": 1538.9,
+   "flip": false,
+   "o": [
+    68.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o10_4226",
+   "frame": 0,
+   "x": -104.1,
+   "y": 1555.8,
+   "flip": false,
+   "o": [
+    150.0,
+    303.0
+   ],
+   "size": [
+    294,
+    367
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": -238.4,
+   "y": 1564.5,
+   "flip": false,
+   "o": [
+    138.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": 3366.6,
+   "y": 1565.0,
+   "flip": true,
+   "o": [
+    126.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o9_3935",
+   "frame": 0,
+   "x": -355.6,
+   "y": 1580.3,
+   "flip": false,
+   "o": [
+    187.0,
+    399.0
+   ],
+   "size": [
+    330,
+    444
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": -244.2,
+   "y": 1625.2,
+   "flip": false,
+   "o": [
+    113.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 3358.9,
+   "y": 1629.6,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o9_3935",
+   "frame": 0,
+   "x": 4076.5,
+   "y": 1646.6,
+   "flip": false,
+   "o": [
+    187.0,
+    399.0
+   ],
+   "size": [
+    330,
+    444
+   ]
+  },
+  {
+   "t": "o8_4212",
+   "frame": 0,
+   "x": 55.5,
+   "y": 1653.2,
+   "flip": false,
+   "o": [
+    344.0,
+    598.0
+   ],
+   "size": [
+    713,
+    665
+   ]
+  },
+  {
+   "t": "o10_4226",
+   "frame": 0,
+   "x": 3885,
+   "y": 1658,
+   "flip": true,
+   "o": [
+    122.9,
+    258.76
+   ],
+   "size": [
+    251,
+    313
+   ],
+   "file": "res://assets/gen/decor/o10_4226@0_s85.png"
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": 3269.8,
+   "y": 1659.5,
+   "flip": true,
+   "o": [
+    126.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o11_4772",
+   "frame": 0,
+   "x": -344.4,
+   "y": 1708.1,
+   "flip": true,
+   "o": [
+    125.0,
+    165.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o10_4221",
+   "frame": 0,
+   "x": 4197.1,
+   "y": 1709.6,
+   "flip": false,
+   "o": [
+    126.0,
+    672.0
+   ],
+   "size": [
+    253,
+    731
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 3244.8,
+   "y": 1709.7,
+   "flip": false,
+   "o": [
+    138.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": -273.2,
+   "y": 1710.1,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4707",
+   "frame": 0,
+   "x": -175.8,
+   "y": 1726.1,
+   "flip": false,
+   "o": [
+    71.0,
+    114.0
+   ],
+   "size": [
+    149,
+    172
+   ]
+  },
+  {
+   "t": "o11_4759",
+   "frame": 0,
+   "x": -78.5,
+   "y": 1732.7,
+   "flip": false,
+   "o": [
+    101.0,
+    149.0
+   ],
+   "size": [
+    213,
+    208
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": -223.9,
+   "y": 1754.9,
+   "flip": true,
+   "o": [
+    75.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o9_3937",
+   "frame": 0,
+   "x": 217.3,
+   "y": 1776.4,
+   "flip": false,
+   "o": [
+    169.0,
+    384.0
+   ],
+   "size": [
+    310,
+    444
+   ]
+  },
+  {
+   "t": "o11_4772",
+   "frame": 0,
+   "x": -151.6,
+   "y": 1783.1,
+   "flip": false,
+   "o": [
+    114.0,
+    165.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 76.8,
+   "y": 1799.6,
+   "flip": true,
+   "o": [
+    75.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": -344.8,
+   "y": 1859.3,
+   "flip": true,
+   "o": [
+    193.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o8_4209",
+   "frame": 0,
+   "x": -52.2,
+   "y": 1866.6,
+   "flip": false,
+   "o": [
+    368.0,
+    611.0
+   ],
+   "size": [
+    728,
+    678
+   ]
+  },
+  {
+   "t": "o10_4246",
+   "frame": 0,
+   "x": 142.0,
+   "y": 1873.5,
+   "flip": false,
+   "o": [
+    157.0,
+    198.0
+   ],
+   "size": [
+    300,
+    253
+   ]
+  },
+  {
+   "t": "o10_4246",
+   "frame": 0,
+   "x": 61.9,
+   "y": 1880.1,
+   "flip": false,
+   "o": [
+    157.0,
+    198.0
+   ],
+   "size": [
+    300,
+    253
+   ]
+  },
+  {
+   "t": "o9_3935",
+   "frame": 0,
+   "x": 4185.1,
+   "y": 1880.6,
+   "flip": true,
+   "o": [
+    143.0,
+    399.0
+   ],
+   "size": [
+    330,
+    444
+   ]
+  },
+  {
+   "t": "o9_3936",
+   "frame": 0,
+   "x": -183.3,
+   "y": 1945.2,
+   "flip": false,
+   "o": [
+    131.0,
+    389.0
+   ],
+   "size": [
+    333,
+    444
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 143.7,
+   "y": 1952.2,
+   "flip": true,
+   "o": [
+    75.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 41.8,
+   "y": 1955.6,
+   "flip": true,
+   "o": [
+    75.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o9_3936",
+   "frame": 0,
+   "x": -324.7,
+   "y": 1998.9,
+   "flip": false,
+   "o": [
+    131.0,
+    389.0
+   ],
+   "size": [
+    333,
+    444
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": -24.2,
+   "y": 2002.1,
+   "flip": false,
+   "o": [
+    169.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": -75.6,
+   "y": 2029.7,
+   "flip": false,
+   "o": [
+    113.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o10_4221",
+   "frame": 0,
+   "x": 77.2,
+   "y": 2068.6,
+   "flip": false,
+   "o": [
+    126.0,
+    672.0
+   ],
+   "size": [
+    253,
+    731
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": -179.2,
+   "y": 2081.6,
+   "flip": false,
+   "o": [
+    145.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o10_4222",
+   "frame": 0,
+   "x": 4165.4,
+   "y": 2116.0,
+   "flip": false,
+   "o": [
+    193.0,
+    406.0
+   ],
+   "size": [
+    309,
+    455
+   ]
+  },
+  {
+   "t": "o8_4212",
+   "frame": 0,
+   "x": 347.1,
+   "y": 2117.3,
+   "flip": true,
+   "o": [
+    369.0,
+    598.0
+   ],
+   "size": [
+    713,
+    665
+   ]
+  },
+  {
+   "t": "o9_3936",
+   "frame": 0,
+   "x": -336.9,
+   "y": 2118.5,
+   "flip": false,
+   "o": [
+    131.0,
+    389.0
+   ],
+   "size": [
+    333,
+    444
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 4039.3,
+   "y": 2119.4,
+   "flip": false,
+   "o": [
+    138.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 614.7,
+   "y": 2142.8,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": 175.9,
+   "y": 2144.9,
+   "flip": true,
+   "o": [
+    193.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": -74.9,
+   "y": 2157.9,
+   "flip": true,
+   "o": [
+    193.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": 3931.5,
+   "y": 2161.3,
+   "flip": true,
+   "o": [
+    193.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": 489.1,
+   "y": 2187.1,
+   "flip": true,
+   "o": [
+    75.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o11_4772",
+   "frame": 0,
+   "x": 1286.3,
+   "y": 2189.3,
+   "flip": true,
+   "o": [
+    125.0,
+    165.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o10_4226",
+   "frame": 0,
+   "x": 1426.5,
+   "y": 2195.2,
+   "flip": true,
+   "o": [
+    144.0,
+    303.0
+   ],
+   "size": [
+    294,
+    367
+   ]
+  },
+  {
+   "t": "o11_4757",
+   "frame": 0,
+   "x": 285.9,
+   "y": 2213.9,
+   "flip": false,
+   "o": [
+    116.0,
+    143.0
+   ],
+   "size": [
+    221,
+    200
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 400.4,
+   "y": 2217.7,
+   "flip": true,
+   "o": [
+    162.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o10_4226",
+   "frame": 0,
+   "x": 4124.4,
+   "y": 2227.5,
+   "flip": false,
+   "o": [
+    150.0,
+    303.0
+   ],
+   "size": [
+    294,
+    367
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": -243.1,
+   "y": 2235.2,
+   "flip": true,
+   "o": [
+    193.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": 85.8,
+   "y": 2239.2,
+   "flip": false,
+   "o": [
+    145.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o9_3938",
+   "frame": 0,
+   "x": 3738.8,
+   "y": 2256.5,
+   "flip": false,
+   "o": [
+    145.0,
+    383.0
+   ],
+   "size": [
+    338,
+    443
+   ]
+  },
+  {
+   "t": "o11_4761",
+   "frame": 0,
+   "x": 220.8,
+   "y": 2258.9,
+   "flip": true,
+   "o": [
+    106.0,
+    130.0
+   ],
+   "size": [
+    212,
+    183
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 1542.2,
+   "y": 2260.4,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": 1627.8,
+   "y": 2264.0,
+   "flip": true,
+   "o": [
+    126.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o11_4707",
+   "frame": 0,
+   "x": 358.0,
+   "y": 2269.1,
+   "flip": false,
+   "o": [
+    71.0,
+    114.0
+   ],
+   "size": [
+    149,
+    172
+   ]
+  },
+  {
+   "t": "o11_4707",
+   "frame": 0,
+   "x": 1014.7,
+   "y": 2280.2,
+   "flip": false,
+   "o": [
+    71.0,
+    114.0
+   ],
+   "size": [
+    149,
+    172
+   ]
+  },
+  {
+   "t": "o8_4212",
+   "frame": 0,
+   "x": 3886.2,
+   "y": 2280.5,
+   "flip": true,
+   "o": [
+    369.0,
+    598.0
+   ],
+   "size": [
+    713,
+    665
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": -353.8,
+   "y": 2302.7,
+   "flip": true,
+   "o": [
+    162.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o9_3936",
+   "frame": 0,
+   "x": 1259.6,
+   "y": 2311.5,
+   "flip": false,
+   "o": [
+    131.0,
+    389.0
+   ],
+   "size": [
+    333,
+    444
+   ]
+  },
+  {
+   "t": "o11_4773",
+   "frame": 0,
+   "x": 1109.5,
+   "y": 2312.6,
+   "flip": true,
+   "o": [
+    126.0,
+    164.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o9_3935",
+   "frame": 0,
+   "x": -67.6,
+   "y": 2313.9,
+   "flip": true,
+   "o": [
+    143.0,
+    399.0
+   ],
+   "size": [
+    330,
+    444
+   ]
+  },
+  {
+   "t": "o8_4209",
+   "frame": 0,
+   "x": 4001.2,
+   "y": 2333.6,
+   "flip": true,
+   "o": [
+    360.0,
+    611.0
+   ],
+   "size": [
+    728,
+    678
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 269.3,
+   "y": 2333.8,
+   "flip": false,
+   "o": [
+    169.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4772",
+   "frame": 0,
+   "x": 4195.5,
+   "y": 2335.6,
+   "flip": true,
+   "o": [
+    125.0,
+    165.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  },
+  {
+   "t": "o10_4246",
+   "frame": 0,
+   "x": 184.6,
+   "y": 2340.3,
+   "flip": false,
+   "o": [
+    157.0,
+    198.0
+   ],
+   "size": [
+    300,
+    253
+   ]
+  },
+  {
+   "t": "o10_4246",
+   "frame": 0,
+   "x": 1629.8,
+   "y": 2359.7,
+   "flip": true,
+   "o": [
+    143.0,
+    198.0
+   ],
+   "size": [
+    300,
+    253
+   ]
+  },
+  {
+   "t": "o9_3936",
+   "frame": 0,
+   "x": 3600.4,
+   "y": 2360.4,
+   "flip": true,
+   "o": [
+    202.0,
+    389.0
+   ],
+   "size": [
+    333,
+    444
+   ]
+  },
+  {
+   "t": "o11_4706",
+   "frame": 0,
+   "x": -328.7,
+   "y": 2362.0,
+   "flip": true,
+   "o": [
+    75.0,
+    120.0
+   ],
+   "size": [
+    143,
+    157
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 41.5,
+   "y": 2362.3,
+   "flip": true,
+   "o": [
+    130.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4707",
+   "frame": 0,
+   "x": 1538.3,
+   "y": 2366.6,
+   "flip": false,
+   "o": [
+    71.0,
+    114.0
+   ],
+   "size": [
+    149,
+    172
+   ]
+  },
+  {
+   "t": "o10_4222",
+   "frame": 0,
+   "x": 1387.1,
+   "y": 2367.3,
+   "flip": false,
+   "o": [
+    193.0,
+    406.0
+   ],
+   "size": [
+    309,
+    455
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 927.3,
+   "y": 2367.7,
+   "flip": true,
+   "o": [
+    162.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4774",
+   "frame": 0,
+   "x": 1132.5,
+   "y": 2368.8,
+   "flip": false,
+   "o": [
+    138.0,
+    162.0
+   ],
+   "size": [
+    300,
+    243
+   ]
+  },
+  {
+   "t": "o11_4775",
+   "frame": 0,
+   "x": 1716.6,
+   "y": 2375.1,
+   "flip": false,
+   "o": [
+    169.0,
+    165.0
+   ],
+   "size": [
+    299,
+    242
+   ]
+  },
+  {
+   "t": "o11_4772",
+   "frame": 0,
+   "x": 3757.8,
+   "y": 2376.0,
+   "flip": false,
+   "o": [
+    114.0,
+    165.0
+   ],
+   "size": [
+    239,
+    228
+   ]
+  }
+ ],
+ "obstacles": [
+  [
+   2646,
+   -199,
+   2741,
+   -95,
+   -119
+  ],
+  [
+   1500,
+   -217,
+   1642,
+   -79,
+   -118
+  ],
+  [
+   149,
+   -225,
+   308,
+   -73,
+   -116
+  ],
+  [
+   1055,
+   -366,
+   1281,
+   -71,
+   -111
+  ],
+  [
+   1944,
+   -243,
+   2144,
+   -74,
+   -111
+  ],
+  [
+   3963,
+   -219,
+   4163,
+   -57,
+   -111
+  ],
+  [
+   508,
+   -500,
+   983,
+   -57,
+   -102
+  ],
+  [
+   -121,
+   -207,
+   38,
+   -55,
+   -97
+  ],
+  [
+   3793,
+   -229,
+   3993,
+   -61,
+   -97
+  ],
+  [
+   2671,
+   -205,
+   2831,
+   -53,
+   -96
+  ],
+  [
+   3126,
+   -493,
+   3601,
+   -49,
+   -94
+  ],
+  [
+   247,
+   -295,
+   443,
+   -50,
+   -93
+  ],
+  [
+   2130,
+   -196,
+   2330,
+   -34,
+   -88
+  ],
+  [
+   5,
+   -283,
+   201,
+   -39,
+   -81
+  ],
+  [
+   1676,
+   -489,
+   2161,
+   -37,
+   -81
+  ],
+  [
+   874,
+   -283,
+   1070,
+   -38,
+   -81
+  ],
+  [
+   454,
+   -160,
+   549,
+   -55,
+   -80
+  ],
+  [
+   1334,
+   -345,
+   1554,
+   -49,
+   -79
+  ],
+  [
+   1561,
+   -344,
+   1781,
+   -48,
+   -78
+  ],
+  [
+   2289,
+   -187,
+   2448,
+   -35,
+   -78
+  ],
+  [
+   2397,
+   -277,
+   2593,
+   -33,
+   -76
+  ],
+  [
+   4087,
+   -331,
+   4294,
+   -35,
+   -75
+  ],
+  [
+   3423,
+   -342,
+   3629,
+   -39,
+   -71
+  ],
+  [
+   1713,
+   -175,
+   1913,
+   -13,
+   -67
+  ],
+  [
+   3623,
+   -512,
+   3791,
+   -25,
+   -64
+  ],
+  [
+   -381,
+   -135,
+   -282,
+   -20,
+   -59
+  ],
+  [
+   539,
+   -503,
+   708,
+   -16,
+   -55
+  ],
+  [
+   -287,
+   -257,
+   -91,
+   -12,
+   -55
+  ],
+  [
+   2529,
+   -159,
+   2689,
+   -7,
+   -49
+  ],
+  [
+   3955,
+   -155,
+   4114,
+   -3,
+   -46
+  ],
+  [
+   1161,
+   -153,
+   1320,
+   -1,
+   -43
+  ],
+  [
+   2037,
+   -298,
+   2243,
+   5,
+   -27
+  ],
+  [
+   3741,
+   -107,
+   3882,
+   15,
+   -21
+  ],
+  [
+   4009,
+   -113,
+   4168,
+   39,
+   -2
+  ],
+  [
+   675,
+   -246,
+   900,
+   49,
+   10
+  ],
+  [
+   1078,
+   -96,
+   1277,
+   65,
+   14
+  ],
+  [
+   2602,
+   -237,
+   2827,
+   59,
+   18
+  ],
+  [
+   5,
+   -57,
+   101,
+   48,
+   23
+  ],
+  [
+   1467,
+   -231,
+   1674,
+   65,
+   24
+  ],
+  [
+   3506,
+   -83,
+   3665,
+   69,
+   27
+  ],
+  [
+   3683,
+   -371,
+   4159,
+   72,
+   27
+  ],
+  [
+   -115,
+   -77,
+   85,
+   85,
+   34
+  ],
+  [
+   1179,
+   -371,
+   1665,
+   81,
+   36
+  ],
+  [
+   -380,
+   -217,
+   -155,
+   79,
+   39
+  ],
+  [
+   2211,
+   -406,
+   2380,
+   81,
+   42
+  ],
+  [
+   3360,
+   -63,
+   3519,
+   89,
+   47
+  ],
+  [
+   861,
+   -210,
+   1083,
+   86,
+   49
+  ],
+  [
+   1617,
+   -47,
+   1777,
+   105,
+   62
+  ],
+  [
+   1695,
+   -187,
+   1921,
+   108,
+   68
+  ],
+  [
+   1999,
+   -11,
+   2094,
+   94,
+   69
+  ],
+  [
+   3906,
+   -32,
+   4106,
+   130,
+   76
+  ],
+  [
+   1058,
+   -327,
+   1543,
+   125,
+   80
+  ],
+  [
+   3557,
+   -3,
+   3699,
+   135,
+   96
+  ],
+  [
+   -424,
+   11,
+   -283,
+   133,
+   98
+  ],
+  [
+   3681,
+   -169,
+   3887,
+   134,
+   102
+  ],
+  [
+   1121,
+   7,
+   1269,
+   141,
+   103
+  ],
+  [
+   -201,
+   -343,
+   -33,
+   144,
+   105
+  ],
+  [
+   3413,
+   25,
+   3509,
+   130,
+   105
+  ],
+  [
+   1803,
+   -148,
+   2028,
+   147,
+   107
+  ],
+  [
+   2062,
+   28,
+   2157,
+   133,
+   108
+  ],
+  [
+   2315,
+   -150,
+   2537,
+   146,
+   109
+  ],
+  [
+   2506,
+   -138,
+   2726,
+   158,
+   128
+  ],
+  [
+   3985,
+   -137,
+   4191,
+   166,
+   133
+  ],
+  [
+   699,
+   -311,
+   868,
+   176,
+   137
+  ],
+  [
+   3823,
+   -131,
+   4029,
+   172,
+   139
+  ],
+  [
+   847,
+   39,
+   1047,
+   201,
+   146
+  ],
+  [
+   1957,
+   79,
+   2157,
+   241,
+   188
+  ],
+  [
+   -322,
+   -11,
+   -126,
+   234,
+   192
+  ],
+  [
+   3284,
+   -197,
+   3759,
+   247,
+   202
+  ],
+  [
+   891,
+   -193,
+   1366,
+   251,
+   206
+  ],
+  [
+   2277,
+   -48,
+   2483,
+   248,
+   208
+  ],
+  [
+   -446,
+   102,
+   -246,
+   264,
+   210
+  ],
+  [
+   2145,
+   -55,
+   2365,
+   241,
+   211
+  ],
+  [
+   1702,
+   105,
+   1902,
+   267,
+   213
+  ],
+  [
+   3883,
+   -39,
+   4089,
+   265,
+   232
+  ],
+  [
+   -56,
+   143,
+   86,
+   282,
+   242
+  ],
+  [
+   248,
+   108,
+   535,
+   344,
+   246
+  ],
+  [
+   1539,
+   169,
+   1719,
+   315,
+   246
+  ],
+  [
+   1338,
+   185,
+   1446,
+   272,
+   246
+  ],
+  [
+   3649,
+   45,
+   3845,
+   290,
+   247
+  ],
+  [
+   1731,
+   142,
+   1930,
+   303,
+   252
+  ],
+  [
+   4063,
+   146,
+   4263,
+   308,
+   254
+  ],
+  [
+   -218,
+   53,
+   -22,
+   298,
+   255
+  ],
+  [
+   2455,
+   191,
+   2555,
+   306,
+   267
+  ],
+  [
+   1921,
+   207,
+   2021,
+   322,
+   283
+  ],
+  [
+   2361,
+   181,
+   2561,
+   343,
+   292
+  ],
+  [
+   3756,
+   226,
+   3939,
+   330,
+   293
+  ],
+  [
+   551,
+   155,
+   695,
+   320,
+   295
+  ],
+  [
+   -374,
+   189,
+   -174,
+   351,
+   297
+  ],
+  [
+   89,
+   143,
+   225,
+   325,
+   310
+  ],
+  [
+   2271,
+   240,
+   2371,
+   355,
+   316
+  ],
+  [
+   1037,
+   243,
+   1132,
+   347,
+   323
+  ],
+  [
+   859,
+   255,
+   1017,
+   383,
+   323
+  ],
+  [
+   3830,
+   216,
+   4029,
+   377,
+   326
+  ],
+  [
+   4127,
+   241,
+   4268,
+   363,
+   327
+  ],
+  [
+   -285,
+   223,
+   -125,
+   375,
+   333
+  ],
+  [
+   2454,
+   263,
+   2553,
+   378,
+   339
+  ],
+  [
+   2105,
+   103,
+   2219,
+   385,
+   352
+  ],
+  [
+   -75,
+   251,
+   84,
+   403,
+   360
+  ],
+  [
+   3650,
+   122,
+   3857,
+   418,
+   378
+  ],
+  [
+   3569,
+   271,
+   3728,
+   423,
+   380
+  ],
+  [
+   1769,
+   257,
+   1883,
+   405,
+   392
+  ],
+  [
+   1145,
+   328,
+   1301,
+   467,
+   405
+  ],
+  [
+   2241,
+   339,
+   2341,
+   453,
+   415
+  ],
+  [
+   2871,
+   89,
+   3201,
+   501,
+   420
+  ],
+  [
+   968,
+   312,
+   1127,
+   464,
+   422
+  ],
+  [
+   3634,
+   21,
+   4119,
+   473,
+   428
+  ],
+  [
+   1960,
+   355,
+   2059,
+   470,
+   431
+  ],
+  [
+   2317,
+   322,
+   2476,
+   474,
+   432
+  ],
+  [
+   354,
+   265,
+   482,
+   453,
+   436
+  ],
+  [
+   1442,
+   293,
+   1561,
+   451,
+   438
+  ],
+  [
+   -3,
+   369,
+   92,
+   473,
+   449
+  ],
+  [
+   3960,
+   251,
+   4165,
+   507,
+   462
+  ],
+  [
+   509,
+   323,
+   799,
+   563,
+   463
+  ],
+  [
+   3545,
+   374,
+   3704,
+   526,
+   484
+  ],
+  [
+   1548,
+   403,
+   1695,
+   537,
+   498
+  ],
+  [
+   2316,
+   431,
+   2411,
+   535,
+   510
+  ],
+  [
+   1031,
+   452,
+   1214,
+   556,
+   519
+  ],
+  [
+   2366,
+   269,
+   2586,
+   565,
+   535
+  ],
+  [
+   3702,
+   289,
+   3927,
+   585,
+   545
+  ],
+  [
+   2641,
+   336,
+   2881,
+   616,
+   550
+  ],
+  [
+   866,
+   391,
+   998,
+   567,
+   553
+  ],
+  [
+   2120,
+   297,
+   2342,
+   593,
+   556
+  ],
+  [
+   1193,
+   486,
+   1289,
+   591,
+   566
+  ],
+  [
+   1711,
+   478,
+   1862,
+   599,
+   567
+  ],
+  [
+   4094,
+   457,
+   4253,
+   609,
+   567
+  ],
+  [
+   3112,
+   426,
+   3412,
+   673,
+   570
+  ],
+  [
+   1966,
+   431,
+   2083,
+   584,
+   570
+  ],
+  [
+   341,
+   535,
+   437,
+   639,
+   615
+  ],
+  [
+   671,
+   569,
+   758,
+   650,
+   632
+  ],
+  [
+   4084,
+   530,
+   4283,
+   691,
+   640
+  ],
+  [
+   3887,
+   386,
+   4113,
+   681,
+   642
+  ],
+  [
+   2951,
+   577,
+   3105,
+   693,
+   650
+  ],
+  [
+   2407,
+   552,
+   2607,
+   714,
+   660
+  ],
+  [
+   2552,
+   553,
+   2711,
+   705,
+   664
+  ],
+  [
+   -310,
+   559,
+   -151,
+   711,
+   669
+  ],
+  [
+   3604,
+   575,
+   3754,
+   723,
+   674
+  ],
+  [
+   1861,
+   603,
+   1957,
+   708,
+   683
+  ],
+  [
+   -347,
+   608,
+   -248,
+   723,
+   684
+  ],
+  [
+   2225,
+   613,
+   2417,
+   769,
+   696
+  ],
+  [
+   2711,
+   592,
+   2910,
+   753,
+   702
+  ],
+  [
+   2091,
+   629,
+   2250,
+   781,
+   738
+  ],
+  [
+   3683,
+   480,
+   3905,
+   776,
+   739
+  ],
+  [
+   4032,
+   305,
+   4201,
+   793,
+   753
+  ],
+  [
+   2366,
+   526,
+   2573,
+   822,
+   782
+  ],
+  [
+   -291,
+   532,
+   -65,
+   827,
+   787
+  ],
+  [
+   3501,
+   678,
+   3701,
+   839,
+   788
+  ],
+  [
+   2545,
+   717,
+   2640,
+   822,
+   797
+  ],
+  [
+   -403,
+   542,
+   -181,
+   838,
+   802
+  ],
+  [
+   3207,
+   701,
+   3406,
+   863,
+   812
+  ],
+  [
+   2024,
+   713,
+   2166,
+   851,
+   812
+  ],
+  [
+   3900,
+   743,
+   3995,
+   848,
+   824
+  ],
+  [
+   3697,
+   745,
+   3793,
+   850,
+   826
+  ],
+  [
+   3584,
+   749,
+   3725,
+   871,
+   836
+  ],
+  [
+   2687,
+   591,
+   2801,
+   873,
+   840
+  ],
+  [
+   -122,
+   652,
+   74,
+   897,
+   854
+  ],
+  [
+   2191,
+   807,
+   2289,
+   885,
+   862
+  ],
+  [
+   46,
+   768,
+   193,
+   901,
+   863
+  ],
+  [
+   3935,
+   804,
+   4030,
+   909,
+   884
+  ],
+  [
+   3370,
+   793,
+   3521,
+   941,
+   892
+  ],
+  [
+   3753,
+   807,
+   3953,
+   968,
+   917
+  ],
+  [
+   3563,
+   815,
+   3763,
+   977,
+   923
+  ],
+  [
+   -259,
+   813,
+   -60,
+   975,
+   924
+  ],
+  [
+   2430,
+   793,
+   2551,
+   951,
+   937
+  ],
+  [
+   87,
+   859,
+   183,
+   964,
+   939
+  ],
+  [
+   3684,
+   872,
+   3779,
+   977,
+   952
+  ],
+  [
+   3891,
+   881,
+   3991,
+   996,
+   957
+  ],
+  [
+   1403,
+   864,
+   1603,
+   1025,
+   974
+  ],
+  [
+   -133,
+   526,
+   35,
+   1013,
+   974
+  ],
+  [
+   -376,
+   773,
+   -180,
+   1017,
+   974
+  ],
+  [
+   1099,
+   910,
+   1199,
+   1025,
+   986
+  ],
+  [
+   3730,
+   878,
+   3929,
+   1039,
+   988
+  ],
+  [
+   3459,
+   727,
+   3679,
+   1023,
+   993
+  ],
+  [
+   3632,
+   911,
+   3791,
+   1063,
+   1021
+  ],
+  [
+   1499,
+   923,
+   1658,
+   1075,
+   1032
+  ],
+  [
+   3255,
+   905,
+   3363,
+   1051,
+   1035
+  ],
+  [
+   2839,
+   901,
+   3157,
+   1163,
+   1054
+  ],
+  [
+   2672,
+   982,
+   2779,
+   1083,
+   1060
+  ],
+  [
+   -249,
+   938,
+   -49,
+   1107,
+   1070
+  ],
+  [
+   -123,
+   988,
+   37,
+   1140,
+   1097
+  ],
+  [
+   1265,
+   947,
+   1387,
+   1115,
+   1098
+  ],
+  [
+   -9,
+   828,
+   197,
+   1131,
+   1098
+  ],
+  [
+   835,
+   1005,
+   1035,
+   1167,
+   1113
+  ],
+  [
+   925,
+   1011,
+   1084,
+   1163,
+   1121
+  ],
+  [
+   -335,
+   1013,
+   -135,
+   1175,
+   1121
+  ],
+  [
+   843,
+   1050,
+   939,
+   1155,
+   1130
+  ],
+  [
+   -429,
+   1029,
+   -269,
+   1181,
+   1139
+  ],
+  [
+   4101,
+   1051,
+   4260,
+   1203,
+   1161
+  ],
+  [
+   912,
+   1088,
+   1007,
+   1193,
+   1168
+  ],
+  [
+   729,
+   1097,
+   828,
+   1212,
+   1173
+  ],
+  [
+   -259,
+   1079,
+   -60,
+   1240,
+   1189
+  ],
+  [
+   295,
+   1116,
+   391,
+   1221,
+   1196
+  ],
+  [
+   1067,
+   1117,
+   1215,
+   1263,
+   1214
+  ],
+  [
+   3201,
+   1139,
+   3296,
+   1243,
+   1219
+  ],
+  [
+   2650,
+   1100,
+   2850,
+   1269,
+   1232
+  ],
+  [
+   -527,
+   839,
+   -51,
+   1282,
+   1238
+  ],
+  [
+   76,
+   1167,
+   188,
+   1273,
+   1244
+  ],
+  [
+   4046,
+   1135,
+   4245,
+   1296,
+   1245
+  ],
+  [
+   2803,
+   1095,
+   2934,
+   1288,
+   1271
+  ],
+  [
+   3964,
+   1171,
+   4164,
+   1333,
+   1279
+  ],
+  [
+   3836,
+   1187,
+   4035,
+   1348,
+   1296
+  ],
+  [
+   1591,
+   1160,
+   1721,
+   1330,
+   1316
+  ],
+  [
+   323,
+   1237,
+   518,
+   1395,
+   1321
+  ],
+  [
+   623,
+   1248,
+   719,
+   1353,
+   1328
+  ],
+  [
+   -449,
+   1197,
+   -249,
+   1365,
+   1329
+  ],
+  [
+   4045,
+   1221,
+   4245,
+   1383,
+   1329
+  ],
+  [
+   2637,
+   1226,
+   2796,
+   1378,
+   1336
+  ],
+  [
+   831,
+   1163,
+   967,
+   1362,
+   1344
+  ],
+  [
+   -153,
+   1103,
+   -39,
+   1385,
+   1352
+  ],
+  [
+   182,
+   1257,
+   329,
+   1391,
+   1353
+  ],
+  [
+   488,
+   1250,
+   687,
+   1411,
+   1360
+  ],
+  [
+   3861,
+   1250,
+   4061,
+   1411,
+   1360
+  ],
+  [
+   3845,
+   1284,
+   3941,
+   1389,
+   1364
+  ],
+  [
+   1285,
+   1145,
+   1532,
+   1433,
+   1365
+  ],
+  [
+   1087,
+   1297,
+   1183,
+   1402,
+   1377
+  ],
+  [
+   1824,
+   1307,
+   1923,
+   1421,
+   1382
+  ],
+  [
+   653,
+   1273,
+   853,
+   1434,
+   1382
+  ],
+  [
+   3973,
+   1149,
+   4179,
+   1445,
+   1405
+  ],
+  [
+   3847,
+   1329,
+   4046,
+   1491,
+   1439
+  ],
+  [
+   426,
+   1332,
+   625,
+   1493,
+   1442
+  ],
+  [
+   35,
+   1340,
+   235,
+   1502,
+   1448
+  ],
+  [
+   -423,
+   1183,
+   -203,
+   1479,
+   1449
+  ],
+  [
+   272,
+   1374,
+   367,
+   1479,
+   1454
+  ],
+  [
+   143,
+   1377,
+   238,
+   1481,
+   1456
+  ],
+  [
+   -105,
+   1363,
+   95,
+   1532,
+   1495
+  ],
+  [
+   769,
+   1417,
+   865,
+   1522,
+   1497
+  ],
+  [
+   54,
+   1430,
+   153,
+   1545,
+   1506
+  ],
+  [
+   905,
+   1449,
+   1004,
+   1542,
+   1517
+  ],
+  [
+   3457,
+   1423,
+   3605,
+   1556,
+   1518
+  ],
+  [
+   259,
+   1411,
+   459,
+   1573,
+   1519
+  ],
+  [
+   369,
+   1389,
+   569,
+   1557,
+   1521
+  ],
+  [
+   3892,
+   1126,
+   4367,
+   1569,
+   1525
+  ],
+  [
+   573,
+   1423,
+   739,
+   1588,
+   1533
+  ],
+  [
+   3979,
+   1459,
+   4075,
+   1563,
+   1539
+  ],
+  [
+   1179,
+   1396,
+   1299,
+   1553,
+   1539
+  ],
+  [
+   1449,
+   1486,
+   1542,
+   1573,
+   1550
+  ],
+  [
+   -204,
+   1354,
+   -8,
+   1599,
+   1556
+  ],
+  [
+   -331,
+   1457,
+   -131,
+   1619,
+   1564
+  ],
+  [
+   3283,
+   1456,
+   3442,
+   1608,
+   1565
+  ],
+  [
+   -480,
+   1314,
+   -260,
+   1610,
+   1580
+  ],
+  [
+   1303,
+   1521,
+   1403,
+   1635,
+   1597
+  ],
+  [
+   -319,
+   1516,
+   -160,
+   1668,
+   1625
+  ],
+  [
+   3434,
+   1550,
+   3533,
+   1665,
+   1626
+  ],
+  [
+   3272,
+   1519,
+   3471,
+   1681,
+   1630
+  ],
+  [
+   214,
+   1420,
+   313,
+   1664,
+   1635
+  ],
+  [
+   3952,
+   1381,
+   4172,
+   1677,
+   1647
+  ],
+  [
+   -174,
+   1255,
+   301,
+   1698,
+   1653
+  ],
+  [
+   3803,
+   1485,
+   3971,
+   1694,
+   1658
+  ],
+  [
+   3533,
+   1551,
+   3733,
+   1713,
+   1659
+  ],
+  [
+   3186,
+   1550,
+   3345,
+   1702,
+   1660
+  ],
+  [
+   1294,
+   1560,
+   1453,
+   1712,
+   1670
+  ],
+  [
+   3629,
+   1634,
+   3812,
+   1738,
+   1702
+  ],
+  [
+   -428,
+   1598,
+   -269,
+   1750,
+   1708
+  ],
+  [
+   957,
+   1627,
+   1147,
+   1781,
+   1709
+  ],
+  [
+   4113,
+   1261,
+   4282,
+   1749,
+   1710
+  ],
+  [
+   3153,
+   1602,
+   3353,
+   1764,
+   1710
+  ],
+  [
+   -360,
+   1600,
+   -161,
+   1761,
+   1710
+  ],
+  [
+   3493,
+   1615,
+   3652,
+   1767,
+   1725
+  ],
+  [
+   -223,
+   1650,
+   -124,
+   1765,
+   1726
+  ],
+  [
+   -146,
+   1633,
+   -4,
+   1772,
+   1733
+  ],
+  [
+   -274,
+   1675,
+   -179,
+   1779,
+   1755
+  ],
+  [
+   105,
+   1521,
+   311,
+   1817,
+   1776
+  ],
+  [
+   -227,
+   1673,
+   -68,
+   1825,
+   1783
+  ],
+  [
+   3739,
+   1689,
+   3938,
+   1850,
+   1799
+  ],
+  [
+   27,
+   1719,
+   122,
+   1824,
+   1800
+  ],
+  [
+   347,
+   1649,
+   514,
+   1841,
+   1812
+  ],
+  [
+   3571,
+   1553,
+   3791,
+   1849,
+   1819
+  ],
+  [
+   569,
+   1704,
+   817,
+   1909,
+   1823
+  ],
+  [
+   4010,
+   1743,
+   4151,
+   1865,
+   1830
+  ],
+  [
+   3395,
+   1733,
+   3557,
+   1893,
+   1840
+  ],
+  [
+   3758,
+   1775,
+   3853,
+   1879,
+   1855
+  ],
+  [
+   1900,
+   1779,
+   1999,
+   1893,
+   1855
+  ],
+  [
+   -473,
+   1604,
+   -248,
+   1899,
+   1859
+  ],
+  [
+   3089,
+   1777,
+   3180,
+   1886,
+   1860
+  ],
+  [
+   -297,
+   1459,
+   188,
+   1911,
+   1867
+  ],
+  [
+   37,
+   1741,
+   237,
+   1910,
+   1874
+  ],
+  [
+   3809,
+   1770,
+   3969,
+   1922,
+   1880
+  ],
+  [
+   -43,
+   1748,
+   157,
+   1917,
+   1880
+  ],
+  [
+   4090,
+   1615,
+   4310,
+   1911,
+   1881
+  ],
+  [
+   3746,
+   1823,
+   3905,
+   1975,
+   1932
+  ],
+  [
+   -271,
+   1686,
+   -49,
+   1982,
+   1945
+  ],
+  [
+   93,
+   1872,
+   189,
+   1977,
+   1952
+  ],
+  [
+   -8,
+   1875,
+   87,
+   1980,
+   1956
+  ],
+  [
+   2356,
+   1853,
+   2555,
+   2015,
+   1963
+  ],
+  [
+   3955,
+   1759,
+   4056,
+   2007,
+   1978
+  ],
+  [
+   2880,
+   1814,
+   3016,
+   1995,
+   1981
+  ],
+  [
+   521,
+   1840,
+   639,
+   2001,
+   1983
+  ],
+  [
+   206,
+   1897,
+   384,
+   2057,
+   1985
+  ],
+  [
+   3140,
+   1860,
+   3409,
+   2081,
+   1989
+  ],
+  [
+   -412,
+   1739,
+   -190,
+   2035,
+   1999
+  ],
+  [
+   1933,
+   1875,
+   2039,
+   2013,
+   2001
+  ],
+  [
+   -137,
+   1892,
+   63,
+   2053,
+   2002
+  ],
+  [
+   3602,
+   1751,
+   3824,
+   2047,
+   2010
+  ],
+  [
+   820,
+   1901,
+   1019,
+   2062,
+   2011
+  ],
+  [
+   2535,
+   1949,
+   2635,
+   2063,
+   2024
+  ],
+  [
+   -151,
+   1920,
+   9,
+   2072,
+   2030
+  ],
+  [
+   3523,
+   1583,
+   3691,
+   2071,
+   2031
+  ],
+  [
+   2440,
+   1966,
+   2535,
+   2071,
+   2046
+  ],
+  [
+   3778,
+   1945,
+   3937,
+   2097,
+   2055
+  ],
+  [
+   1495,
+   1966,
+   1637,
+   2105,
+   2065
+  ],
+  [
+   -7,
+   1621,
+   162,
+   2108,
+   2069
+  ],
+  [
+   -276,
+   1826,
+   -51,
+   2121,
+   2082
+  ],
+  [
+   2027,
+   1977,
+   2187,
+   2129,
+   2087
+  ],
+  [
+   393,
+   2002,
+   535,
+   2141,
+   2101
+  ],
+  [
+   567,
+   1995,
+   767,
+   2157,
+   2104
+  ],
+  [
+   4037,
+   1845,
+   4243,
+   2149,
+   2116
+  ],
+  [
+   101,
+   1719,
+   577,
+   2162,
+   2117
+  ],
+  [
+   -424,
+   1859,
+   -202,
+   2155,
+   2119
+  ],
+  [
+   3947,
+   2011,
+   4147,
+   2173,
+   2119
+  ],
+  [
+   2500,
+   2013,
+   2659,
+   2165,
+   2123
+  ],
+  [
+   2121,
+   2048,
+   2221,
+   2163,
+   2124
+  ],
+  [
+   2731,
+   2061,
+   2831,
+   2175,
+   2137
+  ],
+  [
+   3683,
+   2007,
+   3883,
+   2176,
+   2139
+  ],
+  [
+   528,
+   2033,
+   727,
+   2194,
+   2143
+  ],
+  [
+   1893,
+   2036,
+   2093,
+   2198,
+   2144
+  ],
+  [
+   47,
+   1889,
+   273,
+   2185,
+   2145
+  ],
+  [
+   -203,
+   1903,
+   22,
+   2198,
+   2158
+  ],
+  [
+   3558,
+   1903,
+   3765,
+   2199,
+   2160
+  ],
+  [
+   3803,
+   1906,
+   4028,
+   2201,
+   2161
+  ],
+  [
+   2349,
+   1903,
+   2571,
+   2199,
+   2163
+  ],
+  [
+   1479,
+   2061,
+   1638,
+   2213,
+   2170
+  ],
+  [
+   2645,
+   2090,
+   2740,
+   2195,
+   2170
+  ],
+  [
+   2055,
+   2073,
+   2214,
+   2225,
+   2183
+  ],
+  [
+   439,
+   2107,
+   535,
+   2212,
+   2187
+  ],
+  [
+   1203,
+   2079,
+   1362,
+   2231,
+   2189
+  ],
+  [
+   1331,
+   1993,
+   1527,
+   2238,
+   2195
+  ],
+  [
+   2849,
+   1919,
+   3163,
+   2305,
+   2198
+  ],
+  [
+   1599,
+   2100,
+   1758,
+   2252,
+   2210
+  ],
+  [
+   209,
+   2119,
+   356,
+   2252,
+   2214
+  ],
+  [
+   293,
+   2110,
+   493,
+   2272,
+   2218
+  ],
+  [
+   2137,
+   2148,
+   2237,
+   2263,
+   2224
+  ],
+  [
+   4025,
+   2025,
+   4221,
+   2270,
+   2228
+  ],
+  [
+   2725,
+   2155,
+   2820,
+   2259,
+   2234
+  ],
+  [
+   -372,
+   1980,
+   -147,
+   2275,
+   2235
+  ],
+  [
+   -11,
+   1984,
+   215,
+   2279,
+   2239
+  ],
+  [
+   3149,
+   2133,
+   3349,
+   2295,
+   2241
+  ],
+  [
+   1751,
+   2059,
+   1941,
+   2297,
+   2255
+  ],
+  [
+   3642,
+   2001,
+   3867,
+   2297,
+   2257
+  ],
+  [
+   150,
+   2172,
+   291,
+   2294,
+   2259
+  ],
+  [
+   1455,
+   2151,
+   1655,
+   2312,
+   2260
+  ],
+  [
+   1544,
+   2155,
+   1703,
+   2307,
+   2264
+  ],
+  [
+   2235,
+   2080,
+   2414,
+   2304,
+   2265
+  ],
+  [
+   2713,
+   2157,
+   2913,
+   2319,
+   2265
+  ],
+  [
+   311,
+   2193,
+   410,
+   2308,
+   2269
+  ],
+  [
+   3444,
+   2012,
+   3666,
+   2308,
+   2272
+  ],
+  [
+   2541,
+   2017,
+   2747,
+   2313,
+   2272
+  ],
+  [
+   967,
+   2204,
+   1067,
+   2319,
+   2280
+  ],
+  [
+   3640,
+   1882,
+   4115,
+   2325,
+   2281
+  ],
+  [
+   -462,
+   2195,
+   -262,
+   2357,
+   2303
+  ],
+  [
+   3277,
+   2055,
+   3503,
+   2351,
+   2311
+  ],
+  [
+   1172,
+   2052,
+   1394,
+   2348,
+   2311
+  ],
+  [
+   1025,
+   2203,
+   1185,
+   2355,
+   2313
+  ],
+  [
+   -163,
+   2048,
+   57,
+   2344,
+   2314
+  ],
+  [
+   3042,
+   2235,
+   3137,
+   2340,
+   2315
+  ],
+  [
+   1854,
+   1923,
+   2329,
+   2366,
+   2321
+  ],
+  [
+   2713,
+   2217,
+   2913,
+   2379,
+   2325
+  ],
+  [
+   3761,
+   1926,
+   4247,
+   2378,
+   2334
+  ],
+  [
+   157,
+   2224,
+   356,
+   2385,
+   2334
+  ],
+  [
+   4112,
+   2225,
+   4271,
+   2377,
+   2336
+  ],
+  [
+   80,
+   2208,
+   280,
+   2377,
+   2340
+  ],
+  [
+   2856,
+   2233,
+   3055,
+   2394,
+   2342
+  ],
+  [
+   3095,
+   2268,
+   3195,
+   2383,
+   2344
+  ],
+  [
+   3159,
+   2265,
+   3255,
+   2370,
+   2345
+  ],
+  [
+   2945,
+   2249,
+   3087,
+   2387,
+   2348
+  ],
+  [
+   2128,
+   2243,
+   2327,
+   2404,
+   2353
+  ],
+  [
+   2673,
+   2263,
+   2821,
+   2397,
+   2359
+  ],
+  [
+   1535,
+   2228,
+   1735,
+   2397,
+   2360
+  ],
+  [
+   3466,
+   2101,
+   3688,
+   2397,
+   2360
+  ],
+  [
+   -379,
+   2282,
+   -283,
+   2387,
+   2362
+  ],
+  [
+   -45,
+   2252,
+   154,
+   2413,
+   2362
+  ],
+  [
+   1491,
+   2291,
+   1590,
+   2405,
+   2367
+  ],
+  [
+   1259,
+   2097,
+   1465,
+   2400,
+   2367
+  ],
+  [
+   819,
+   2259,
+   1019,
+   2421,
+   2368
+  ],
+  [
+   1041,
+   2261,
+   1241,
+   2423,
+   2369
+  ],
+  [
+   1849,
+   2259,
+   2009,
+   2411,
+   2369
+  ],
+  [
+   2358,
+   2113,
+   2580,
+   2409,
+   2372
+  ],
+  [
+   1604,
+   2265,
+   1803,
+   2427,
+   2375
+  ],
+  [
+   3682,
+   2266,
+   3841,
+   2418,
+   2376
+  ]
+ ]
+}

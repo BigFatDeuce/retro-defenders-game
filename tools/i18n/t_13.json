@@ -1,0 +1,908 @@
+{
+ "  (toutes les %d s)": [
+  "  (every %d s)",
+  "  (cada %d s)",
+  "  (alle %d s)",
+  "  (a cada %d s)"
+ ],
+ "%d améliorations": [
+  "%d upgrades",
+  "%d mejoras",
+  "%d Verbesserungen",
+  "%d melhorias"
+ ],
+ "%d boss": [
+  "%d bosses",
+  "%d jefes",
+  "%d Bosse",
+  "%d chefes"
+ ],
+ "%d fuite(s)": [
+  "%d leak(s)",
+  "%d fuga(s)",
+  "%d durchgelassen",
+  "%d fuga(s)"
+ ],
+ "%d monstre(s)": [
+  "%d monster(s)",
+  "%d monstruo(s)",
+  "%d Monster",
+  "%d monstro(s)"
+ ],
+ "%d revendues": [
+  "%d sold",
+  "%d vendidas",
+  "%d verkauft",
+  "%d vendidas"
+ ],
+ "%d tours posées": [
+  "%d towers placed",
+  "%d torres colocadas",
+  "%d Türme gebaut",
+  "%d torres colocadas"
+ ],
+ "%d vaincus": [
+  "%d defeated",
+  "%d vencidos",
+  "%d besiegt",
+  "%d vencidos"
+ ],
+ "%d élites": [
+  "%d elites",
+  "%d élites",
+  "%d Elite",
+  "%d elites"
+ ],
+ "%s  Défi du jour : héros, équipe et mode Dément imposés": [
+  "%s  Daily challenge: hero, team and Insane mode are set",
+  "%s  Desafío del día: héroe, equipo y modo Demente impuestos",
+  "%s  Tagesherausforderung: Held, Team und Modus Wahnsinnig sind vorgegeben",
+  "%s  Desafio do dia: herói, equipa e modo Demente impostos"
+ ],
+ "%s  ·  %d %%  ·  %d achevé(s)": [
+  "%s  ·  %d %%  ·  %d finished off",
+  "%s  ·  %d %%  ·  %d rematado(s)",
+  "%s  ·  %d %%  ·  %d erledigt",
+  "%s  ·  %d %%  ·  %d abatido(s)"
+ ],
+ "%s  ·  graine %s%s": [
+  "%s  ·  seed %s%s",
+  "%s  ·  semilla %s%s",
+  "%s  ·  Seed %s%s",
+  "%s  ·  semente %s%s"
+ ],
+ "%s %d PV": [
+  "%s %d HP",
+  "%s %d PV",
+  "%s %d LP",
+  "%s %d PV"
+ ],
+ "%s PV  ·  vitesse %d": [
+  "%s HP  ·  speed %d",
+  "%s PV  ·  velocidad %d",
+  "%s LP  ·  Tempo %d",
+  "%s PV  ·  velocidade %d"
+ ],
+ "%s PV  ·  vitesse %d  ·  %d vies s'il passe": [
+  "%s HP  ·  speed %d  ·  %d lives if it gets through",
+  "%s PV  ·  velocidad %d  ·  %d vidas si pasa",
+  "%s LP  ·  Tempo %d  ·  %d Leben, wenn es durchkommt",
+  "%s PV  ·  velocidade %d  ·  %d vidas se passar"
+ ],
+ "%s kamas dépensés": [
+  "%s kamas spent",
+  "%s kamas gastados",
+  "%s Kamas ausgegeben",
+  "%s kamas gastos"
+ ],
+ "Abandonner la course ?": [
+  "Abandon the run?",
+  "¿Abandonar la carrera?",
+  "Lauf aufgeben?",
+  "Abandonar a corrida?"
+ ],
+ "Animations réduites": [
+  "Reduced motion",
+  "Animaciones reducidas",
+  "Weniger Animationen",
+  "Animações reduzidas"
+ ],
+ "Attaques par seconde": [
+  "Attacks per second",
+  "Ataques por segundo",
+  "Angriffe pro Sekunde",
+  "Ataques por segundo"
+ ],
+ "Bamboutos et Bulbes déracinés": [
+  "Uprooted Bamboutos and Bulbs",
+  "Bambutos y Bulbos desarraigados",
+  "Entwurzelte Bambutos und Knollen",
+  "Bambutos e Bulbos desenraizados"
+ ],
+ "Bande de Kitsous": [
+  "Kitsou Gang",
+  "Banda de Kitsus",
+  "Kitsou-Bande",
+  "Bando de Kitsus"
+ ],
+ "Bilan du combat": [
+  "Battle report",
+  "Balance del combate",
+  "Kampfbilanz",
+  "Balanço do combate"
+ ],
+ "Bitoufs déchaînés": [
+  "Unleashed Bitoufs",
+  "Bitufs desatados",
+  "Entfesselte Bitoufs",
+  "Bitufs desenfreados"
+ ],
+ "Bombe à Eau": [
+  "Water Bomb",
+  "Bomba de Agua",
+  "Wasserbombe",
+  "Bomba de Água"
+ ],
+ "Bêta %s installée": [
+  "Beta %s installed",
+  "Beta %s instalada",
+  "Beta %s installiert",
+  "Beta %s instalada"
+ ],
+ "Capacités": [
+  "Abilities",
+  "Habilidades",
+  "Fähigkeiten",
+  "Habilidades"
+ ],
+ "Carte suivante": [
+  "Next map",
+  "Siguiente mapa",
+  "Nächste Karte",
+  "Mapa seguinte"
+ ],
+ "Changer d'icône": [
+  "Change icon",
+  "Cambiar icono",
+  "Symbol ändern",
+  "Mudar ícone"
+ ],
+ "Charge des sangliers": [
+  "Boar Charge",
+  "Carga de jabalíes",
+  "Wildschweinangriff",
+  "Carga dos javalis"
+ ],
+ "Chiendents et Nerbes envahissent les sentiers": [
+  "Couch Grass and Nerbs overrun the trails",
+  "Gramas y Nerbas invaden los senderos",
+  "Quecken und Nerben überwuchern die Pfade",
+  "Gramas e Nerbas invadem os trilhos"
+ ],
+ "Coûte %d vie(s)": [
+  "Costs %d life/lives",
+  "Cuesta %d vida(s)",
+  "Kostet %d Leben",
+  "Custa %d vida(s)"
+ ],
+ "Des ombres bondissent entre les lianes": [
+  "Shadows leap between the vines",
+  "Sombras saltan entre las lianas",
+  "Schatten springen zwischen den Lianen",
+  "Sombras saltam entre as lianas"
+ ],
+ "Des pattes partout, et vite": [
+  "Legs everywhere, and fast",
+  "Patas por todas partes, y rápido",
+  "Beine überall, und schnell",
+  "Patas por todo o lado, e depressa"
+ ],
+ "Débarquement de crabes": [
+  "Crab Landing",
+  "Desembarco de cangrejos",
+  "Krabbenlandung",
+  "Desembarque de caranguejos"
+ ],
+ "Défi du jour": [
+  "Daily challenge",
+  "Desafío del día",
+  "Tagesherausforderung",
+  "Desafio do dia"
+ ],
+ "Défi du jour — étape %d": [
+  "Daily challenge — stage %d",
+  "Desafío del día — etapa %d",
+  "Tagesherausforderung — Etappe %d",
+  "Desafio do dia — etapa %d"
+ ],
+ "Défi en cours": [
+  "Challenge in progress",
+  "Desafío en curso",
+  "Herausforderung läuft",
+  "Desafio em curso"
+ ],
+ "Dégâts moyens par seconde de l'attaque": [
+  "The attack's average damage per second",
+  "Daño medio por segundo del ataque",
+  "Durchschnittlicher Schaden pro Sekunde des Angriffs",
+  "Dano médio por segundo do ataque"
+ ],
+ "Dégâts/s": [
+  "Damage/s",
+  "Daño/s",
+  "Schaden/s",
+  "Dano/s"
+ ],
+ "Démons des Abysses": [
+  "Demons of the Abyss",
+  "Demonios del Abismo",
+  "Dämonen des Abgrunds",
+  "Demónios do Abismo"
+ ],
+ "Détonateur": [
+  "Detonator",
+  "Detonador",
+  "Zünder",
+  "Detonador"
+ ],
+ "Embuscade de bandits": [
+  "Bandit Ambush",
+  "Emboscada de bandidos",
+  "Banditenhinterhalt",
+  "Emboscada de bandidos"
+ ],
+ "En mourant, se divise en %d %s.": [
+  "When it dies, splits into %d %s.",
+  "Al morir, se divide en %d %s.",
+  "Teilt sich beim Tod in %d %s.",
+  "Ao morrer, divide-se em %d %s."
+ ],
+ "Esprits de Pandala": [
+  "Spirits of Pandala",
+  "Espíritus de Pandala",
+  "Geister von Pandala",
+  "Espíritos de Pandala"
+ ],
+ "Essaim de Scarafeuilles": [
+  "Scaraleaf Swarm",
+  "Enjambre de Escarahojas",
+  "Skarablattschwarm",
+  "Enxame de Escarafolhas"
+ ],
+ "Explobombe": [
+  "Explobomb",
+  "Explobomba",
+  "Explobombe",
+  "Explobomba"
+ ],
+ "Faible : %s": [
+  "Weak: %s",
+  "Débil: %s",
+  "Schwach: %s",
+  "Fraco: %s"
+ ],
+ "Garde d'élite Chafer": [
+  "Chafer Elite Guard",
+  "Guardia de élite Chafer",
+  "Chafer-Elitegarde",
+  "Guarda de elite Chafer"
+ ],
+ "Gobelins et Chevaucheurs de Karne à l'assaut": [
+  "Goblins and Karne Riders on the attack",
+  "Goblins y Jinetes de Karne al asalto",
+  "Goblins und Karnereiter greifen an",
+  "Goblins e Cavaleiros de Karne ao ataque"
+ ],
+ "Horde de Gobelins": [
+  "Goblin Horde",
+  "Horda de Goblins",
+  "Goblinhorde",
+  "Horda de Goblins"
+ ],
+ "Hors campagne : Mode Ultime ou invocations.": [
+  "Outside the campaign: Ultimate mode or summons.",
+  "Fuera de la campaña: modo Último o invocaciones.",
+  "Außerhalb der Kampagne: Ultimativer Modus oder Beschwörungen.",
+  "Fora da campanha: modo Supremo ou invocações."
+ ],
+ "Héros : %s": [
+  "Hero: %s",
+  "Héroe: %s",
+  "Held: %s",
+  "Herói: %s"
+ ],
+ "Icône de « %s »": [
+  "Icon of “%s”",
+  "Icono de «%s»",
+  "Symbol von „%s“",
+  "Ícone de «%s»"
+ ],
+ "Immobilise une tour proche pendant %s s.": [
+  "Freezes a nearby tower for %s s.",
+  "Inmoviliza una torre cercana durante %s s.",
+  "Lähmt einen nahen Turm für %s s.",
+  "Imobiliza uma torre próxima durante %s s."
+ ],
+ "Invasion de larves": [
+  "Larva Invasion",
+  "Invasión de larvas",
+  "Larveninvasion",
+  "Invasão de larvas"
+ ],
+ "Invoque %d %s.": [
+  "Summons %d %s.",
+  "Invoca %d %s.",
+  "Beschwört %d %s.",
+  "Invoca %d %s."
+ ],
+ "Jette du sable : les tours proches tirent %d %% moins vite pendant %s s.": [
+  "Throws sand: nearby towers attack %d %% slower for %s s.",
+  "Lanza arena: las torres cercanas atacan un %d %% más lento durante %s s.",
+  "Wirft Sand: nahe Türme greifen %d %% langsamer an, %s s lang.",
+  "Atira areia: as torres próximas atacam %d %% mais devagar durante %s s."
+ ],
+ "La course s'arrête ici (étape %d) et rejoint l'historique. Cette action est définitive.": [
+  "The run ends here (stage %d) and goes into the history. This cannot be undone.",
+  "La carrera termina aquí (etapa %d) y pasa al historial. Esta acción es definitiva.",
+  "Der Lauf endet hier (Etappe %d) und kommt in den Verlauf. Das ist endgültig.",
+  "A corrida termina aqui (etapa %d) e vai para o histórico. Esta ação é definitiva."
+ ],
+ "La forêt qui marche": [
+  "The walking forest",
+  "El bosque que anda",
+  "Der wandelnde Wald",
+  "A floresta que anda"
+ ],
+ "La forêt tremble sous leurs sabots": [
+  "The forest shakes under their hooves",
+  "El bosque tiembla bajo sus pezuñas",
+  "Der Wald bebt unter ihren Hufen",
+  "A floresta treme sob os seus cascos"
+ ],
+ "La jungle s'éveille": [
+  "The jungle awakens",
+  "La jungla despierta",
+  "Der Dschungel erwacht",
+  "A selva desperta"
+ ],
+ "La lande gronde de crocs": [
+  "The moor growls with fangs",
+  "El páramo gruñe de colmillos",
+  "Die Heide knurrt vor Reißzähnen",
+  "A charneca rosna de presas"
+ ],
+ "La mer recrache ses Pichons": [
+  "The sea spits out its Pichons",
+  "El mar escupe sus Peziños",
+  "Das Meer spuckt seine Pichons aus",
+  "O mar cospe os seus Pichons"
+ ],
+ "La meute du Péki": [
+  "The Peki Pack",
+  "La jauría del Peki",
+  "Das Peki-Rudel",
+  "A matilha do Peki"
+ ],
+ "La plaine bourdonne de carapaces": [
+  "The plain buzzes with shells",
+  "La llanura zumba de caparazones",
+  "Die Ebene summt vor Panzern",
+  "A planície zumbe de carapaças"
+ ],
+ "Lanciers et archers en formation": [
+  "Lancers and archers in formation",
+  "Lanceros y arqueros en formación",
+  "Lanzenträger und Bogenschützen in Formation",
+  "Lanceiros e arqueiros em formação"
+ ],
+ "Le Belvédère envoie ses gardiens": [
+  "The Belvedere sends its guardians",
+  "El Mirador envía a sus guardianes",
+  "Das Belvedere schickt seine Wächter",
+  "O Belvedere envia os seus guardiões"
+ ],
+ "Le Roublard masqué": [
+  "The Masked Rogue",
+  "El Tymador enmascarado",
+  "Der maskierte Halunke",
+  "O Larápio mascarado"
+ ],
+ "Le Tofu n'a pas trouvé son chemin jusqu'aux nouvelles (pas de connexion, ou GitHub ne répond pas). Réessaie plus tard.": [
+  "The Tofu couldn't find its way to the news (no connection, or GitHub isn't answering). Try again later.",
+  "El Tofu no encontró el camino hasta las noticias (sin conexión, o GitHub no responde). Vuelve a intentarlo más tarde.",
+  "Der Tofu hat den Weg zu den Neuigkeiten nicht gefunden (keine Verbindung, oder GitHub antwortet nicht). Versuch es später noch einmal.",
+  "O Tofu não encontrou o caminho até às novidades (sem ligação, ou o GitHub não responde). Tenta mais tarde."
+ ],
+ "Le Tofu revient bredouille : tu as déjà la dernière version de Retro Defenders (%s). Rien à installer, bonne chasse !": [
+  "The Tofu comes back empty-handed: you already have the latest version of Retro Defenders (%s). Nothing to install, happy hunting!",
+  "El Tofu vuelve con las manos vacías: ya tienes la última versión de Retro Defenders (%s). Nada que instalar, ¡buena caza!",
+  "Der Tofu kommt mit leeren Flügeln zurück: Du hast schon die neueste Version von Retro Defenders (%s). Nichts zu installieren, gute Jagd!",
+  "O Tofu volta de mãos vazias: já tens a versão mais recente de Retro Defenders (%s). Nada para instalar, boa caçada!"
+ ],
+ "Le ciel s'assombrit de plumes": [
+  "The sky darkens with feathers",
+  "El cielo se oscurece de plumas",
+  "Der Himmel verdunkelt sich vor Federn",
+  "O céu escurece de penas"
+ ],
+ "Le corail se met en marche": [
+  "The coral starts marching",
+  "El coral se pone en marcha",
+  "Die Koralle setzt sich in Bewegung",
+  "O coral põe-se em marcha"
+ ],
+ "Le jeu en ligne est toujours à la dernière version.": [
+  "The online game is always the latest version.",
+  "El juego en línea siempre está en la última versión.",
+  "Das Online-Spiel ist immer auf dem neuesten Stand.",
+  "O jogo online está sempre na versão mais recente."
+ ],
+ "Le sol grouille de larves": [
+  "The ground is crawling with larvae",
+  "El suelo hierve de larvas",
+  "Der Boden wimmelt von Larven",
+  "O chão fervilha de larvas"
+ ],
+ "Le troupeau des Bouftous": [
+  "The Gobball Herd",
+  "El rebaño de Jalatós",
+  "Die Fresssackherde",
+  "O rebanho de Papatudos"
+ ],
+ "Les Bouftous chargent tête baissée": [
+  "The Gobballs charge head down",
+  "Los Jalatós cargan con la cabeza gacha",
+  "Die Fresssäcke stürmen mit gesenktem Kopf",
+  "Os Papatudos atacam de cabeça baixa"
+ ],
+ "Les Bworks descendent de la montagne": [
+  "The Bworks come down from the mountain",
+  "Los Bworks bajan de la montaña",
+  "Die Bworks steigen vom Berg herab",
+  "Os Bworks descem da montanha"
+ ],
+ "Les arbres se mettent à marcher": [
+  "The trees start to walk",
+  "Los árboles echan a andar",
+  "Die Bäume beginnen zu gehen",
+  "As árvores começam a andar"
+ ],
+ "Les fantômes de l'île se lèvent": [
+  "The island's ghosts rise",
+  "Los fantasmas de la isla se levantan",
+  "Die Geister der Insel erheben sich",
+  "Os fantasmas da ilha levantam-se"
+ ],
+ "Les os se relèvent en rangs serrés": [
+  "Bones rise in tight ranks",
+  "Los huesos se levantan en filas cerradas",
+  "Knochen erheben sich in dichten Reihen",
+  "Os ossos erguem-se em fileiras cerradas"
+ ],
+ "Les quatre éléments se déchaînent": [
+  "The four elements run wild",
+  "Los cuatro elementos se desatan",
+  "Die vier Elemente toben",
+  "Os quatro elementos se desencadeiam"
+ ],
+ "Les renards de Pandala rôdent": [
+  "The foxes of Pandala are prowling",
+  "Los zorros de Pandala merodean",
+  "Die Füchse von Pandala streifen umher",
+  "As raposas de Pandala rondam"
+ ],
+ "Les sbires de Qu'Tan déferlent": [
+  "Qu'Tan's minions pour in",
+  "Los secuaces de Qu'Tan irrumpen",
+  "Qu'Tans Schergen strömen heran",
+  "Os lacaios de Qu'Tan avançam em massa"
+ ],
+ "Les âmes errantes reviennent hanter le cimetière": [
+  "Wandering souls return to haunt the cemetery",
+  "Las almas errantes vuelven a rondar el cementerio",
+  "Irrende Seelen kehren zurück, um den Friedhof heimzusuchen",
+  "As almas errantes voltam a assombrar o cemitério"
+ ],
+ "Légion des Chafers": [
+  "Chafer Legion",
+  "Legión de Chafers",
+  "Chafer-Legion",
+  "Legião dos Chafers"
+ ],
+ "Léopardos et Pandikazes à la chasse": [
+  "Leopardos and Pandikazes on the hunt",
+  "Leopardos y Pandikazes de caza",
+  "Leopardos und Pandikazes auf der Jagd",
+  "Leopardos e Pandikazes à caça"
+ ],
+ "Marée de Crustorails": [
+  "Crustorail Tide",
+  "Marea de Crustorrieles",
+  "Krustorail-Flut",
+  "Maré de Crustorrais"
+ ],
+ "Marée de Pichons": [
+  "Tide of Pichons",
+  "Marea de Peziños",
+  "Pichon-Flut",
+  "Maré de Pichons"
+ ],
+ "Meute de Kolérats": [
+  "Kolerat Pack",
+  "Jauría de Kolerratas",
+  "Kolerat-Rudel",
+  "Matilha de Kolerratos"
+ ],
+ "Mineurs et forgerons sombres tendent un piège": [
+  "Dark miners and smiths set a trap",
+  "Mineros y herreros oscuros tienden una trampa",
+  "Dunkle Bergleute und Schmiede stellen eine Falle",
+  "Mineiros e ferreiros sombrios armam uma cilada"
+ ],
+ "Mode daltonien": [
+  "Colour-blind mode",
+  "Modo daltónico",
+  "Farbenblind-Modus",
+  "Modo daltônico"
+ ],
+ "Même graine, mêmes pactes, même héros et même équipe pour tout le monde aujourd'hui, en Dément : graine %s": [
+  "Same seed, pacts, hero and team for everyone today, on Insane: seed %s",
+  "Misma semilla, pactos, héroe y equipo para todos hoy, en Demente: semilla %s",
+  "Heute für alle derselbe Seed, dieselben Pakte, derselbe Held und dasselbe Team, auf Wahnsinnig: Seed %s",
+  "Mesma semente, pactos, herói e equipa para todos hoje, em Demente: semente %s"
+ ],
+ "NOUVEAU MONSTRE": [
+  "NEW MONSTER",
+  "NUEVO MONSTRUO",
+  "NEUES MONSTER",
+  "NOVO MONSTRO"
+ ],
+ "Nid d'Araknes": [
+  "Arakne Nest",
+  "Nido de Araknes",
+  "Araknennest",
+  "Ninho de Araknes"
+ ],
+ "Nouvelle course…": [
+  "New run…",
+  "Nueva carrera…",
+  "Neuer Lauf…",
+  "Nova corrida…"
+ ],
+ "Nuit maléfique": [
+  "Wicked Night",
+  "Noche maléfica",
+  "Unheilvolle Nacht",
+  "Noite maléfica"
+ ],
+ "Nuée de Corbacs": [
+  "Crowfox Flock",
+  "Bandada de Cuervos",
+  "Krähenschwarm",
+  "Revoada de Corvos"
+ ],
+ "Où le croiser": [
+  "Where to meet it",
+  "Dónde encontrarlo",
+  "Wo man ihn trifft",
+  "Onde encontrá-lo"
+ ],
+ "PERSONNAGE SECRET DÉBLOQUÉ": [
+  "SECRET CHARACTER UNLOCKED",
+  "PERSONAJE SECRETO DESBLOQUEADO",
+  "GEHEIMER CHARAKTER FREIGESCHALTET",
+  "PERSONAGEM SECRETO DESBLOQUEADO"
+ ],
+ "Par seconde": [
+  "Per second",
+  "Por segundo",
+  "Pro Sekunde",
+  "Por segundo"
+ ],
+ "Pas encore joué aujourd'hui": [
+  "Not played yet today",
+  "Aún no jugado hoy",
+  "Heute noch nicht gespielt",
+  "Ainda não jogado hoje"
+ ],
+ "Personnage secret : terminez toute la campagne pour le démasquer.": [
+  "Secret character: finish the whole campaign to unmask them.",
+  "Personaje secreto: termina toda la campaña para desenmascararlo.",
+  "Geheimer Charakter: Schließe die ganze Kampagne ab, um ihn zu enttarnen.",
+  "Personagem secreto: termine toda a campanha para desmascará-lo."
+ ],
+ "Personnage secret, démasqué à la fin de la campagne. Ce Roublard sème ses bombes sur la route, puis les fait toutes sauter d'un coup.": [
+  "Secret character, unmasked at the end of the campaign. This Rogue scatters bombs on the road, then blows them all up at once.",
+  "Personaje secreto, desenmascarado al final de la campaña. Este Tymador siembra bombas en el camino y luego las hace estallar todas a la vez.",
+  "Geheimer Charakter, am Ende der Kampagne enttarnt. Dieser Halunke verteilt Bomben auf dem Weg und jagt sie dann alle auf einmal hoch.",
+  "Personagem secreto, desmascarado no fim da campanha. Este Larápio espalha bombas pela estrada e depois explode todas de uma vez."
+ ],
+ "Pinces en l'air, ils sortent de l'eau": [
+  "Claws up, they come out of the water",
+  "Pinzas en alto, salen del agua",
+  "Scheren hoch, sie steigen aus dem Wasser",
+  "Pinças no ar, eles saem da água"
+ ],
+ "Pluie de Flammèches": [
+  "Rain of Sparks",
+  "Lluvia de Chispas",
+  "Funkenregen",
+  "Chuva de Faíscas"
+ ],
+ "Pousse de Champas": [
+  "Champa Sprouting",
+  "Brote de Champas",
+  "Champa-Sprießen",
+  "Brotar de Champas"
+ ],
+ "Prime %d kamas": [
+  "Bounty %d kamas",
+  "Recompensa %d kamas",
+  "Kopfgeld %d Kamas",
+  "Recompensa %d kamas"
+ ],
+ "Procession des Fantômes": [
+  "Ghost Procession",
+  "Procesión de Fantasmas",
+  "Geisterprozession",
+  "Procissão dos Fantasmas"
+ ],
+ "Protège les monstres proches : %d %% de dégâts en moins pendant %s s.": [
+  "Protects nearby monsters: %d %% less damage for %s s.",
+  "Protege a los monstruos cercanos: %d %% menos de daño durante %s s.",
+  "Schützt nahe Monster: %d %% weniger Schaden für %s s.",
+  "Protege os monstros próximos: %d %% menos dano durante %s s."
+ ],
+ "Raid de Bworks": [
+  "Bwork Raid",
+  "Incursión de Bworks",
+  "Bwork-Überfall",
+  "Ataque de Bworks"
+ ],
+ "Rayon dans lequel la tour vise": [
+  "Radius within which the tower aims",
+  "Radio en el que apunta la torre",
+  "Radius, in dem der Turm zielt",
+  "Raio em que a torre aponta"
+ ],
+ "Rechercher une mise à jour": [
+  "Check for updates",
+  "Buscar actualizaciones",
+  "Nach Updates suchen",
+  "Procurar atualizações"
+ ],
+ "Rejouer cette graine": [
+  "Replay this seed",
+  "Volver a jugar esta semilla",
+  "Diesen Seed erneut spielen",
+  "Jogar de novo esta semente"
+ ],
+ "Relever le défi  ▶": [
+  "Take the challenge  ▶",
+  "Aceptar el desafío  ▶",
+  "Herausforderung annehmen  ▶",
+  "Aceitar o desafio  ▶"
+ ],
+ "Remplace la course en cours (elle rejoint l'historique).": [
+  "Replaces the run in progress (it goes to the history).",
+  "Reemplaza la carrera en curso (pasa al historial).",
+  "Ersetzt den laufenden Lauf (er kommt in den Verlauf).",
+  "Substitui a corrida em curso (vai para o histórico)."
+ ],
+ "Ronde des Gardes célestes": [
+  "Celestial Guards' Round",
+  "Ronda de los Guardias celestes",
+  "Runde der Himmelswachen",
+  "Ronda dos Guardas celestes"
+ ],
+ "Ruée de Tofus !": [
+  "Tofu Rush!",
+  "¡Estampida de Tofus!",
+  "Tofu-Ansturm!",
+  "Debandada de Tofus!"
+ ],
+ "Résistances": [
+  "Resistances",
+  "Resistencias",
+  "Resistenzen",
+  "Resistências"
+ ],
+ "Réveil des Abraknes": [
+  "Abrakne Awakening",
+  "Despertar de los Abraknes",
+  "Erwachen der Abraknes",
+  "Despertar dos Abraknes"
+ ],
+ "S'enfouit %s s : il ne peut pas être touché.": [
+  "Burrows for %s s: it cannot be hit.",
+  "Se entierra %s s: no puede ser golpeado.",
+  "Gräbt sich %s s ein: er kann nicht getroffen werden.",
+  "Enterra-se %s s: não pode ser atingido."
+ ],
+ "Se couvre d'une carapace : %d %% de dégâts en moins pendant %s s.": [
+  "Hides in a shell: %d %% less damage for %s s.",
+  "Se cubre con un caparazón: %d %% menos de daño durante %s s.",
+  "Panzert sich: %d %% weniger Schaden für %s s.",
+  "Cobre-se com uma carapaça: %d %% menos dano durante %s s."
+ ],
+ "Se régénère de %d %% de ses PV.": [
+  "Regenerates %d %% of its HP.",
+  "Se regenera un %d %% de sus PV.",
+  "Regeneriert %d %% seiner LP.",
+  "Regenera %d %% dos seus PV."
+ ],
+ "Soigne les monstres proches de %d %% de leurs PV.": [
+  "Heals nearby monsters for %d %% of their HP.",
+  "Cura a los monstruos cercanos un %d %% de sus PV.",
+  "Heilt nahe Monster um %d %% ihrer LP.",
+  "Cura os monstros próximos em %d %% dos seus PV."
+ ],
+ "Sorts et décor": [
+  "Spells and scenery",
+  "Hechizos y decorado",
+  "Zauber und Umgebung",
+  "Feitiços e cenário"
+ ],
+ "Tofus maléfiques et vampires sortent de l'ombre": [
+  "Evil Tofus and vampires come out of the shadows",
+  "Tofus maléficos y vampiros salen de las sombras",
+  "Böse Tofus und Vampire kommen aus dem Schatten",
+  "Tofus maléficos e vampiros saem das sombras"
+ ],
+ "Ton meilleur aujourd'hui : %s points, étape %d": [
+  "Your best today: %s points, stage %d",
+  "Tu mejor hoy: %s puntos, etapa %d",
+  "Dein Bestes heute: %s Punkte, Etappe %d",
+  "O teu melhor hoje: %s pontos, etapa %d"
+ ],
+ "Tornabombe": [
+  "Tornabomb",
+  "Tornabomba",
+  "Tornabombe",
+  "Tornabomba"
+ ],
+ "Une bombe de chaque élément atterrit dans la mêlée, puis toutes ses bombes explosent à la fois, presque deux fois plus fort ; les bombes proches sont reliées par des murs de feu pendant 4 s.": [
+  "A bomb of each element lands in the fray, then all his bombs explode at once, almost twice as hard; bombs close together are joined by walls of fire for 4 s.",
+  "Una bomba de cada elemento cae en la refriega y luego todas sus bombas explotan a la vez, casi el doble de fuerte; las bombas cercanas quedan unidas por muros de fuego durante 4 s.",
+  "Je eine Bombe jedes Elements landet im Getümmel, dann explodieren alle seine Bomben zugleich, fast doppelt so stark; nahe Bomben werden 4 s lang durch Feuerwände verbunden.",
+  "Uma bomba de cada elemento cai no meio da luta e depois todas as suas bombas explodem ao mesmo tempo, quase duas vezes mais forte; bombas próximas ficam ligadas por muros de fogo durante 4 s."
+ ],
+ "Une colonie de Champas surgit du sous-bois": [
+  "A colony of Champas springs from the undergrowth",
+  "Una colonia de Champas surge del sotobosque",
+  "Eine Champa-Kolonie sprießt aus dem Unterholz",
+  "Uma colónia de Champas surge do sub-bosque"
+ ],
+ "Une course est en cours (étape %d) : en lancer une nouvelle la termine, elle rejoint l'historique.": [
+  "A run is in progress (stage %d): starting a new one ends it and it goes into the history.",
+  "Hay una carrera en curso (etapa %d): lanzar una nueva la termina y pasa al historial.",
+  "Ein Lauf ist im Gange (Etappe %d): Ein neuer beendet ihn, er kommt in den Verlauf.",
+  "Há uma corrida em curso (etapa %d): lançar uma nova termina-a e ela passa para o histórico."
+ ],
+ "Une nuée de Tofus déboule à toute allure": [
+  "A swarm of Tofus comes racing in",
+  "Una nube de Tofus llega a toda velocidad",
+  "Ein Schwarm Tofus rast heran",
+  "Uma nuvem de Tofus chega a toda velocidade"
+ ],
+ "VAGUE SPÉCIALE": [
+  "SPECIAL WAVE",
+  "OLEADA ESPECIAL",
+  "SONDERWELLE",
+  "ONDA ESPECIAL"
+ ],
+ "Version": [
+  "Version",
+  "Versión",
+  "Version",
+  "Versão"
+ ],
+ "Vitesse %d": [
+  "Speed %d",
+  "Velocidad %d",
+  "Tempo %d",
+  "Velocidade %d"
+ ],
+ "Voir sa fiche": [
+  "See its sheet",
+  "Ver su ficha",
+  "Steckbrief ansehen",
+  "Ver a ficha"
+ ],
+ "Volant : passe au-dessus des invocations": [
+  "Flying: passes over summons",
+  "Volador: pasa por encima de las invocaciones",
+  "Fliegend: fliegt über Beschwörungen",
+  "Voador: passa por cima das invocações"
+ ],
+ "Vole %d kamas en passant.": [
+  "Steals %d kamas on its way.",
+  "Roba %d kamas al pasar.",
+  "Stiehlt im Vorbeigehen %d Kamas.",
+  "Rouba %d kamas ao passar."
+ ],
+ "en attente": [
+  "waiting",
+  "en espera",
+  "wartet",
+  "em espera"
+ ],
+ "fenêtres, annonces et cartes sans entrées animées": [
+  "windows, announcements and cards without animated entrances",
+  "ventanas, anuncios y tarjetas sin entradas animadas",
+  "Fenster, Ansagen und Karten ohne animierte Einblendung",
+  "janelas, anúncios e cartões sem entradas animadas"
+ ],
+ "lance une bombe : %d–%d dégâts en zone quand elle explose": [
+  "throws a bomb: %d–%d area damage when it explodes",
+  "lanza una bomba: %d–%d de daño en zona al explotar",
+  "wirft eine Bombe: %d–%d Flächenschaden bei der Explosion",
+  "lança uma bomba: %d–%d de dano em área ao explodir"
+ ],
+ "résiste": [
+  "resists",
+  "resiste",
+  "widersteht",
+  "resiste"
+ ],
+ "vague %d / %d": [
+  "wave %d / %d",
+  "oleada %d / %d",
+  "Welle %d / %d",
+  "vaga %d / %d"
+ ],
+ "vague nettoyée": [
+  "wave cleared",
+  "oleada despejada",
+  "Welle geschafft",
+  "vaga limpa"
+ ],
+ "À choisir parmi les héros avant une bataille.": [
+  "Pick them among the heroes before a battle.",
+  "Elígelo entre los héroes antes de una batalla.",
+  "Vor einer Schlacht unter den Helden wählbar.",
+  "Escolha-o entre os heróis antes de uma batalha."
+ ],
+ "Ça roule, ça cogne, ça dévale": [
+  "Rolling, smashing, tumbling down",
+  "Rueda, golpea, se precipita",
+  "Es rollt, es kracht, es stürzt herab",
+  "Rola, bate, despenca"
+ ],
+ "Éboulement de Craqueboules": [
+  "Crackrock Rockslide",
+  "Desprendimiento de Crujibolas",
+  "Knackerbrocken-Steinschlag",
+  "Desmoronamento de Pedregulhos"
+ ],
+ "Élément : %s": [
+  "Element: %s",
+  "Elemento: %s",
+  "Element: %s",
+  "Elemento: %s"
+ ],
+ "Étape %d  ·  %s points": [
+  "Stage %d  ·  %s points",
+  "Etapa %d  ·  %s puntos",
+  "Etappe %d  ·  %s Punkte",
+  "Etapa %d  ·  %s pontos"
+ ],
+ "Étape suivante": [
+  "Next stage",
+  "Siguiente etapa",
+  "Nächste Etappe",
+  "Etapa seguinte"
+ ],
+ "à venir": [
+  "coming up",
+  "próxima",
+  "kommt",
+  "a seguir"
+ ],
+ "éléments, zones et jauges en couleurs distinctes": [
+  "elements, zones and gauges in distinct colours",
+  "elementos, zonas y barras en colores distintos",
+  "Elemente, Zonen und Leisten in unterscheidbaren Farben",
+  "elementos, zonas e barras em cores distintas"
+ ]
+}

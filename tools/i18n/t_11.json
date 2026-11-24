@@ -1,0 +1,176 @@
+{
+ "%d / %d objets trouvés": [
+  "%d / %d items found",
+  "%d / %d objetos encontrados",
+  "%d / %d Gegenstände gefunden",
+  "%d / %d itens encontrados"
+ ],
+ "Curseur": [
+  "Cursor",
+  "Cursor",
+  "Mauszeiger",
+  "Cursor"
+ ],
+ "Doré": [
+  "Golden",
+  "Dorado",
+  "Golden",
+  "Dourado"
+ ],
+ "Flèche": [
+  "Arrow",
+  "Flecha",
+  "Pfeil",
+  "Seta"
+ ],
+ "Objets": [
+  "Items",
+  "Objetos",
+  "Gegenstände",
+  "Itens"
+ ],
+ "Objets — %d / %d": [
+  "Items — %d / %d",
+  "Objetos — %d / %d",
+  "Gegenstände — %d / %d",
+  "Itens — %d / %d"
+ ],
+ "Pas encore trouvé": [
+  "Not found yet",
+  "Aún no encontrado",
+  "Noch nicht gefunden",
+  "Ainda não encontrado"
+ ],
+ "%d / %d profils": [
+  "%d / %d profiles",
+  "%d / %d perfiles",
+  "%d / %d Profile",
+  "%d / %d perfis"
+ ],
+ "%d profils au plus": [
+  "%d profiles at most",
+  "%d perfiles como máximo",
+  "Höchstens %d Profile",
+  "No máximo %d perfis"
+ ],
+ "%d ★  ·  %d / %d cartes": [
+  "%d ★  ·  %d / %d maps",
+  "%d ★  ·  %d / %d mapas",
+  "%d ★  ·  %d / %d Karten",
+  "%d ★  ·  %d / %d mapas"
+ ],
+ "%s  En cours": [
+  "%s  Playing",
+  "%s  En curso",
+  "%s  Aktiv",
+  "%s  Em uso"
+ ],
+ "Changer de profil": [
+  "Switch profile",
+  "Cambiar de perfil",
+  "Profil wechseln",
+  "Trocar de perfil"
+ ],
+ "Chaque profil a sa propre progression : campagne, améliorations, Mode Ultime, collections et partie en pause. Les options sont communes à tous.": [
+  "Each profile has its own progress: campaign, upgrades, Ultimate Mode, collections and paused battle. Options are shared by all.",
+  "Cada perfil tiene su propio progreso: campaña, mejoras, Modo Supremo, colecciones y partida en pausa. Las opciones son comunes a todos.",
+  "Jedes Profil hat seinen eigenen Fortschritt: Kampagne, Verbesserungen, Ultimativer Modus, Sammlungen und pausierte Partie. Die Optionen gelten für alle.",
+  "Cada perfil tem o seu próprio progresso: campanha, melhorias, Modo Supremo, coleções e partida em pausa. As opções são comuns a todos."
+ ],
+ "Créer et jouer": [
+  "Create and play",
+  "Crear y jugar",
+  "Erstellen und spielen",
+  "Criar e jogar"
+ ],
+ "Il faut toujours au moins un profil": [
+  "There must always be at least one profile",
+  "Siempre debe haber al menos un perfil",
+  "Es muss immer mindestens ein Profil geben",
+  "Tem de haver sempre pelo menos um perfil"
+ ],
+ "Jouer": [
+  "Play",
+  "Jugar",
+  "Spielen",
+  "Jogar"
+ ],
+ "Le profil et sa progression disparaissent de la liste. Une copie de secours est gardée dans le dossier de sauvegarde.": [
+  "The profile and its progress leave the list. A backup copy is kept in the save folder.",
+  "El perfil y su progreso desaparecen de la lista. Se guarda una copia de seguridad en la carpeta de guardado.",
+  "Das Profil und sein Fortschritt verschwinden aus der Liste. Eine Sicherungskopie bleibt im Speicherordner.",
+  "O perfil e o seu progresso desaparecem da lista. Uma cópia de segurança fica guardada na pasta de gravação."
+ ],
+ "Nom du nouveau profil": [
+  "New profile's name",
+  "Nombre del nuevo perfil",
+  "Name des neuen Profils",
+  "Nome do novo perfil"
+ ],
+ "Nouvelle partie": [
+  "New game",
+  "Nueva partida",
+  "Neues Spiel",
+  "Novo jogo"
+ ],
+ "Profil %d": [
+  "Profile %d",
+  "Perfil %d",
+  "Profil %d",
+  "Perfil %d"
+ ],
+ "Profils": [
+  "Profiles",
+  "Perfiles",
+  "Profile",
+  "Perfis"
+ ],
+ "Renommer": [
+  "Rename",
+  "Renombrar",
+  "Umbenennen",
+  "Renomear"
+ ],
+ "Renommer le profil": [
+  "Rename the profile",
+  "Renombrar el perfil",
+  "Profil umbenennen",
+  "Renomear o perfil"
+ ],
+ "Réinitialiser": [
+  "Reset",
+  "Reiniciar",
+  "Zurücksetzen",
+  "Reiniciar"
+ ],
+ "Réinitialiser « %s » ?": [
+  "Reset “%s”?",
+  "¿Reiniciar «%s»?",
+  "„%s“ zurücksetzen?",
+  "Reiniciar «%s»?"
+ ],
+ "Supprimer": [
+  "Delete",
+  "Eliminar",
+  "Löschen",
+  "Eliminar"
+ ],
+ "Supprimer « %s » ?": [
+  "Delete “%s”?",
+  "¿Eliminar «%s»?",
+  "„%s“ löschen?",
+  "Eliminar «%s»?"
+ ],
+ "Toute sa progression est effacée : cartes, étoiles, améliorations, Mode Ultime, succès, collections. Une copie de secours est gardée dans le dossier de sauvegarde.": [
+  "All its progress is erased: maps, stars, upgrades, Ultimate Mode, achievements, collections. A backup copy is kept in the save folder.",
+  "Se borra todo su progreso: mapas, estrellas, mejoras, Modo Supremo, logros, colecciones. Se guarda una copia de seguridad en la carpeta de guardado.",
+  "Sein gesamter Fortschritt wird gelöscht: Karten, Sterne, Verbesserungen, Ultimativer Modus, Erfolge, Sammlungen. Eine Sicherungskopie bleibt im Speicherordner.",
+  "Todo o seu progresso é apagado: mapas, estrelas, melhorias, Modo Supremo, conquistas, coleções. Uma cópia de segurança fica guardada na pasta de gravação."
+ ],
+ "Ultime : étape %d": [
+  "Ultimate: stage %d",
+  "Supremo: etapa %d",
+  "Ultimativ: Etappe %d",
+  "Supremo: etapa %d"
+ ]
+}

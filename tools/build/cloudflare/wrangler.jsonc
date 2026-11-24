@@ -1,0 +1,14 @@
+// Version navigateur publiée sur Cloudflare (EX-263, EX-279, D95) : un Worker qui ne sert que des fichiers statiques,
+// ceux de build/web (export_game.py web : morceaux de 24 Mio au plus, en-têtes dans build/web/_headers).
+//     python tools/build/export_game.py deploy
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "retro-defenders",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "../../../build/web"
+  },
+  "routes": [
+    {"pattern": "retro-defenders.holy-c.men", "custom_domain": true}
+  ]
+}

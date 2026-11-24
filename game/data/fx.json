@@ -1,0 +1,37 @@
+{
+  "_doc": "Effets de sorts originaux (clips/spells/<swf>.swf). mode: 'point' (joué sur place), 'carried' (le client déplace le clip : frames avant l'impact = boucle de vol, après = impact), 'missile' (le clip vole seul : on extrait une image du projectile + les frames d'impact). max_frames borne les effets en boucle. scale multiplie l'échelle des personnages.",
+  "fx": {
+    "cra_arrow":           {"swf": 909, "mode": "missile", "dist": 360},
+    "cra_arrow_gold":      {"swf": 909, "mode": "missile", "dist": 360},
+    "cra_spark":           {"swf": 904, "mode": "point", "max_frames": 22},
+    "cra_arrow_fire":      {"swf": 903, "mode": "carried"},
+    "cra_explosion":       {"swf": 911, "mode": "point", "max_frames": 60},
+    "cra_arrow_dark":      {"swf": 912, "mode": "carried"},
+    "cra_punitive_impact": {"swf": 909, "mode": "impact_only"},
+    "cra_glow":            {"swf": 904, "mode": "point", "max_frames": 30},
+
+    "feca_bulle":          {"swf": 112, "mode": "carried"},
+    "feca_glyph_flash":    {"swf": 101, "mode": "point", "max_frames": 30},
+    "feca_armure_eau":     {"swf": 102, "mode": "point", "max_frames": 40},
+    "feca_armure_feu":     {"swf": 108, "mode": "point", "max_frames": 40},
+    "feca_armure_terre":   {"swf": 110, "mode": "point", "max_frames": 40},
+    "feca_baton":          {"swf": 111, "mode": "point", "max_frames": 67},
+    "feca_aveuglement":    {"swf": 104, "mode": "point", "max_frames": 60},
+
+    "osa_fouet":           {"swf": 211, "mode": "point", "max_frames": 60},
+    "osa_griffe_feu":      {"swf": 210, "mode": "point", "max_frames": 40},
+    "osa_corbeau":         {"swf": 205, "mode": "carried"},
+    "osa_cri":             {"swf": 213, "mode": "point", "max_frames": 40},
+    "summon_puff":         {"swf": 202, "mode": "point", "max_frames": 45},
+
+    "enu_pieces":          {"swf": 306, "mode": "carried"},
+    "enu_pelle":           {"swf": 313, "mode": "carried"},
+    "enu_pelle_impact":    {"swf": 312, "mode": "point", "max_frames": 50},
+    "enu_remblai":         {"swf": 312, "mode": "point", "max_frames": 60, "scale": 1.4},
+
+    "heal":                {"swf": 702, "mode": "point", "max_frames": 45},
+    "iop_celeste":         {"swf": 803, "mode": "point", "max_frames": 70, "scale": 1.6},
+
+    "etat_brulure":        {"sprite": 1976, "symbol": "FX_Flamiche2", "mode": "point", "max_frames": 60, "loop": true, "fire_ramp": true}
+  }
+}

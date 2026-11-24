@@ -15,6 +15,7 @@
   <a href="https://github.com/BigFatDeuce/retro-defenders-game/releases/latest"><img alt="Download for Android" src="https://img.shields.io/badge/Download-Android-3ddc84?style=for-the-badge&logo=android&logoColor=white"></a>
   <br>
   <img alt="Made with Godot" src="https://img.shields.io/badge/made%20with-Godot%204-478cbf?style=for-the-badge&logo=godotengine&logoColor=white">
+  <a href="LICENSE"><img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-blue?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -168,8 +169,29 @@ When a new version is out, the game says so and downloads the new APK in one tap
 
 On a touch screen, tap to act, drag one finger to move the camera, pinch to zoom, and slide your finger to aim a spell (it's cast when you lift your finger).
 
-## 📜 About
+## 🧠 Source code
 
-Retro Defenders is a non-commercial fan project and is not affiliated with or endorsed by Ankama. Dofus and Dofus Retro are trademarks of Ankama. The characters, monsters, effects, sounds and music shown in the game come from Dofus Retro and belong to Ankama.
+The game's code is all here: the game itself (Godot 4.7, GDScript) in [`game/`](game/), and the Python tools that build its pictures, maps and sounds in [`tools/`](tools/).
 
-Made with [Godot Engine](https://godotengine.org).
+The characters, monsters, scenery, effects, sounds and music are **not** in this repository: they belong to Ankama. The tools rebuild them from your own Dofus Retro install.
+
+### Building from source
+
+1. Install [Godot 4.7.2](https://godotengine.org/download/archive/) and Python 3.12 or later, then the tools' packages: `pip install -r tools/requirements.txt`. Godot's executable goes in `tools/bin/godot/`.
+2. Install Dofus Retro, and point the tools at its game folder with the `DOFUS_RETRO_CLIENT` environment variable (the `retroclient` folder). The music comes from a folder you choose with `RETRO_MUSIC` (see [`game/data/music.json`](game/data/music.json)).
+3. Rebuild the assets (they go into `game/assets/gen/`, which stays out of git):
+   ```
+   python tools/extract_lang.py extract/lang/swf extract/lang/json
+   python tools/audit/extract_audio.py "$DOFUS_RETRO_CLIENT" extract/lang/json extract/audio
+   python tools/build/build_assets.py all
+   python tools/validate_data.py
+   ```
+4. Open `game/` in Godot to play, or build the game with `python tools/build/export_game.py windows` (also `linux`, `web`, `android`).
+
+A few effect sheets (`game/assets/gen/vfx/`) are made with Effekseer outside these tools. The game still runs without them.
+
+## 📜 Licence and credits
+
+© 2026 BigFatDeuce. The game's code is free software under the **GPL-3.0-or-later** (see [LICENSE](LICENSE)). Third-party components keep their own licences: [Godot Engine](https://godotengine.org) (MIT), the Fredoka and Nunito fonts (SIL Open Font License, see [`game/assets/fonts/`](game/assets/fonts/)).
+
+Retro Defenders is a non-commercial fan project and is not affiliated with or endorsed by Ankama. Dofus and Dofus Retro are trademarks of Ankama. The characters, monsters, effects, sounds, music, names and descriptions of Dofus Retro shown in the game belong to Ankama and are not covered by this licence.

@@ -1,0 +1,4798 @@
+{
+ "id": "antre_peki_garou",
+ "name": "Antre du Péki Garou",
+ "region": "Pandala",
+ "subarea": 105,
+ "desc": "Pandala, une nuit de pleine lune : bambous bleuis, stèles et lanternes autour de la tanière. La meute — Léopardos et Pandikazes — court avec les premiers Fantômes de Pandala, Tanuki Chan, Pandikazes et Léopardos ; le spectre de Tanukouï San les mène, et au fond de l'antre attend le Péki Garou.",
+ "music": "pandala",
+ "music_boss": "pandala_boss",
+ "background": "res://assets/gen/maps/antre_peki_garou.png",
+ "background_density": 1.5,
+ "start_kamas": 1160,
+ "lives": 20,
+ "hp_mult": 1.051,
+ "classes": [
+  "cra",
+  "feca",
+  "osamodas",
+  "enutrof",
+  "iop",
+  "sram",
+  "xelor",
+  "ecaflip",
+  "eniripsa",
+  "sadida",
+  "sacrieur",
+  "pandawa"
+ ],
+ "paths": [
+  {
+   "id": "piste",
+   "width": 70,
+   "points": [
+    [
+     -126,
+     1109
+    ],
+    [
+     662,
+     715
+    ],
+    [
+     1845,
+     1306
+    ],
+    [
+     2830,
+     813
+    ],
+    [
+     2397,
+     597
+    ],
+    [
+     2949,
+     321
+    ],
+    [
+     4062,
+     877
+    ]
+   ]
+  },
+  {
+   "id": "crete",
+   "width": 70,
+   "points": [
+    [
+     -120,
+     324
+    ],
+    [
+     662,
+     715
+    ],
+    [
+     1845,
+     1306
+    ],
+    [
+     2830,
+     813
+    ],
+    [
+     2397,
+     597
+    ],
+    [
+     2949,
+     321
+    ],
+    [
+     4062,
+     877
+    ]
+   ]
+  },
+  {
+   "id": "ravin",
+   "width": 70,
+   "points": [
+    [
+     3909,
+     2338
+    ],
+    [
+     1845,
+     1306
+    ],
+    [
+     2830,
+     813
+    ],
+    [
+     2397,
+     597
+    ],
+    [
+     2949,
+     321
+    ],
+    [
+     4062,
+     877
+    ]
+   ]
+  }
+ ],
+ "slots": [
+  [
+   145,
+   1129
+  ],
+  [
+   534,
+   930
+  ],
+  [
+   896,
+   660
+  ],
+  [
+   1193,
+   813
+  ],
+  [
+   863,
+   993
+  ],
+  [
+   1479,
+   957
+  ],
+  [
+   1782,
+   1112
+  ],
+  [
+   1659,
+   1334
+  ],
+  [
+   2258,
+   933
+  ],
+  [
+   2368,
+   1162
+  ],
+  [
+   2747,
+   969
+  ],
+  [
+   2422,
+   396
+  ],
+  [
+   2688,
+   261
+  ],
+  [
+   2890,
+   507
+  ],
+  [
+   3172,
+   265
+  ],
+  [
+   3442,
+   402
+  ],
+  [
+   3320,
+   624
+  ],
+  [
+   3721,
+   545
+  ],
+  [
+   3037,
+   821
+  ],
+  [
+   184,
+   298
+  ],
+  [
+   552,
+   485
+  ],
+  [
+   3532,
+   2003
+  ],
+  [
+   3113,
+   2075
+  ],
+  [
+   3234,
+   1851
+  ],
+  [
+   2892,
+   1962
+  ],
+  [
+   2950,
+   1707
+  ],
+  [
+   2535,
+   1781
+  ],
+  [
+   2656,
+   1557
+  ],
+  [
+   2250,
+   1635
+  ],
+  [
+   2367,
+   1410
+  ],
+  [
+   1938,
+   1476
+  ]
+ ],
+ "waves": [
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 1,
+     "interval": 0.55,
+     "delay": 0.0,
+     "path": "crete"
+    },
+    {
+     "monster": "leopardo",
+     "count": 1,
+     "interval": 0.8,
+     "delay": 4.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 16
+  },
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 1,
+     "interval": 0.54,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "leopardo",
+     "count": 1,
+     "interval": 0.79,
+     "delay": 4.0,
+     "path": "ravin"
+    }
+   ],
+   "next_after": 17
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_tanuki",
+     "count": 2,
+     "interval": 0.54,
+     "delay": 0.0,
+     "path": "ravin"
+    },
+    {
+     "monster": "leopardo",
+     "count": 1,
+     "interval": 0.78,
+     "delay": 4.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 17
+  },
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 2,
+     "interval": 0.53,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "leopardo",
+     "count": 1,
+     "interval": 0.77,
+     "delay": 4.0,
+     "path": "crete"
+    }
+   ],
+   "next_after": 18
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_tanuki",
+     "count": 2,
+     "interval": 0.52,
+     "delay": 0.0,
+     "path": "crete"
+    },
+    {
+     "monster": "pandikaze",
+     "count": 2,
+     "interval": 0.52,
+     "delay": 4.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 18
+  },
+  {
+   "groups": [
+    {
+     "monster": "leopardo",
+     "count": 2,
+     "interval": 0.75,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 2,
+     "interval": 1.41,
+     "delay": 4.0,
+     "path": "ravin"
+    }
+   ],
+   "next_after": 19
+  },
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 3,
+     "interval": 0.51,
+     "delay": 0.0,
+     "path": "ravin"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 3,
+     "interval": 0.51,
+     "delay": 4.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 20
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_pandikaze",
+     "count": 1,
+     "interval": 1.37,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "leopardo",
+     "count": 2,
+     "interval": 0.73,
+     "delay": 4.0,
+     "path": "crete"
+    },
+    {
+     "monster": "pandikaze",
+     "count": 3,
+     "interval": 0.5,
+     "delay": 8.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 20
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.52,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 3,
+     "interval": 0.5,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "leopardo",
+     "count": 2,
+     "interval": 0.72,
+     "delay": 8.0,
+     "path": "crete"
+    }
+   ],
+   "next_after": 21
+  },
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 3,
+     "interval": 0.49,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 1,
+     "interval": 1.33,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 3,
+     "interval": 0.49,
+     "delay": 8.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 21
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.45,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "leopardo",
+     "count": 2,
+     "interval": 0.7,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "pandikaze",
+     "count": 4,
+     "interval": 0.48,
+     "delay": 8.0,
+     "path": "ravin"
+    }
+   ],
+   "next_after": 22
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_tanuki",
+     "count": 5,
+     "interval": 0.47,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 2,
+     "interval": 1.29,
+     "delay": 4.0,
+     "path": "ravin"
+    },
+    {
+     "monster": "leopardo",
+     "count": 3,
+     "interval": 0.69,
+     "delay": 8.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 23
+  },
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 5,
+     "interval": 0.47,
+     "delay": 0.0,
+     "path": "crete"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.38,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 2,
+     "interval": 1.27,
+     "delay": 8.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 23
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_tanuki",
+     "count": 7,
+     "interval": 0.46,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "leopardo",
+     "count": 5,
+     "interval": 0.67,
+     "delay": 4.0,
+     "path": "ravin"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.34,
+     "delay": 8.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 24
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_pandikaze",
+     "count": 2,
+     "interval": 1.24,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "pandikaze",
+     "count": 5,
+     "interval": 0.45,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 5,
+     "interval": 0.45,
+     "delay": 8.0,
+     "path": "ravin"
+    }
+   ],
+   "next_after": 24
+  },
+  {
+   "groups": [
+    {
+     "monster": "leopardo",
+     "count": 4,
+     "interval": 0.65,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.27,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 3,
+     "interval": 1.22,
+     "delay": 8.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 6,
+     "interval": 0.45,
+     "delay": 12.0,
+     "path": "crete"
+    }
+   ],
+   "next_after": 25
+  },
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 5,
+     "interval": 0.44,
+     "delay": 0.0,
+     "path": "crete"
+    },
+    {
+     "monster": "leopardo",
+     "count": 3,
+     "interval": 0.64,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 5,
+     "interval": 0.44,
+     "delay": 8.0,
+     "path": "crete"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.24,
+     "delay": 12.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 26
+  },
+  {
+   "groups": [
+    {
+     "monster": "fantome_pandikaze",
+     "count": 3,
+     "interval": 1.18,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.2,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 6,
+     "interval": 0.43,
+     "delay": 8.0,
+     "path": "piste"
+    },
+    {
+     "monster": "pandikaze",
+     "count": 6,
+     "interval": 0.43,
+     "delay": 12.0,
+     "path": "ravin"
+    }
+   ],
+   "next_after": 26
+  },
+  {
+   "groups": [
+    {
+     "monster": "leopardo",
+     "count": 5,
+     "interval": 0.62,
+     "delay": 0.0,
+     "path": "ravin"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.17,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 8,
+     "interval": 0.43,
+     "delay": 8.0,
+     "path": "ravin"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 3,
+     "interval": 1.16,
+     "delay": 12.0,
+     "path": "ravin"
+    }
+   ],
+   "next_after": 27
+  },
+  {
+   "groups": [
+    {
+     "monster": "pandikaze",
+     "count": 7,
+     "interval": 0.42,
+     "delay": 0.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 3,
+     "interval": 1.14,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 7,
+     "interval": 0.42,
+     "delay": 8.0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.13,
+     "delay": 12.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 27
+  },
+  {
+   "groups": [
+    {
+     "monster": "leopardo",
+     "count": 5,
+     "interval": 0.6,
+     "delay": 0.0,
+     "path": "crete"
+    },
+    {
+     "monster": "fantome_leopardo",
+     "count": 2,
+     "interval": 2.1,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "pandikaze",
+     "count": 7,
+     "interval": 0.41,
+     "delay": 8.0,
+     "path": "crete"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 7,
+     "interval": 0.41,
+     "delay": 12.0,
+     "path": "piste"
+    }
+   ],
+   "next_after": 28
+  },
+  {
+   "groups": [
+    {
+     "monster": "peki_garou",
+     "count": 1,
+     "interval": 1,
+     "delay": 0,
+     "path": "piste"
+    },
+    {
+     "monster": "fantome_pandikaze",
+     "count": 3,
+     "interval": 1.2,
+     "delay": 4.0,
+     "path": "piste"
+    },
+    {
+     "monster": "pandikaze",
+     "count": 8,
+     "interval": 0.44,
+     "delay": 8.5,
+     "path": "crete"
+    },
+    {
+     "monster": "fantome_tanuki",
+     "count": 8,
+     "interval": 0.44,
+     "delay": 13.0,
+     "path": "ravin"
+    }
+   ],
+   "boss": true
+  }
+ ],
+ "critters": {
+  "pool": [
+   "piou_bleu"
+  ],
+  "max": 2,
+  "every": [
+   20,
+   38
+  ]
+ },
+ "ambient": {
+  "pollen": 14,
+  "leaves": 1.4,
+  "butterflies": 0
+ },
+ "interactives": [
+  {
+   "id": "idole",
+   "type": "scare",
+   "name": "Idole de la meute",
+   "glyph": "!",
+   "decor": "o6_2446",
+   "decor_scale": 0.9,
+   "radius": 280,
+   "dist": 170,
+   "cd": 40,
+   "desc": "Renverser l'idole : la meute de la zone prend peur et recule.",
+   "x": 1234,
+   "y": 1208
+  }
+ ],
+ "compose": {
+  "seed": 1515,
+  "path": [
+   "g1_99",
+   "g1_101",
+   "g1_102"
+  ],
+  "scatter": {
+   "trees": [
+    "o1_40",
+    "o1_41",
+    "o1_43",
+    "o1_211"
+   ],
+   "bushes": [
+    "o6_2369",
+    "o6_2370",
+    "o5_284",
+    "o2_545"
+   ],
+   "rocks": [
+    "o6_2364",
+    "o6_2366",
+    "o6_2367",
+    "o6_2368",
+    "o2_580"
+   ],
+   "props": []
+  },
+  "decor": [
+   {
+    "t": "o6_2423",
+    "x": 680,
+    "y": 1890,
+    "flip": false,
+    "scale": 1.078
+   },
+   {
+    "t": "o6_2394",
+    "x": 390,
+    "y": 2030,
+    "flip": false,
+    "scale": 0.726
+   },
+   {
+    "t": "o6_2401",
+    "x": 970,
+    "y": 2040,
+    "flip": false,
+    "scale": 0.533
+   },
+   {
+    "t": "o6_2434",
+    "x": 510,
+    "y": 2180,
+    "flip": false,
+    "scale": 0.699
+   },
+   {
+    "t": "o6_2446",
+    "x": 680,
+    "y": 2240,
+    "flip": false
+   },
+   {
+    "t": "o6_2421",
+    "x": 3094,
+    "y": 1572,
+    "flip": false,
+    "scale": 0.801
+   },
+   {
+    "t": "o6_2422",
+    "x": 1788,
+    "y": 1760,
+    "flip": false,
+    "scale": 0.866
+   },
+   {
+    "t": "o6_2419",
+    "x": 1965,
+    "y": 486,
+    "flip": false,
+    "scale": 0.56
+   },
+   {
+    "t": "o6_2420",
+    "x": 1021,
+    "y": 1235,
+    "flip": false,
+    "scale": 0.519
+   },
+   {
+    "t": "o6_2422",
+    "x": 2967,
+    "y": 1383,
+    "flip": true,
+    "scale": 0.923
+   },
+   {
+    "t": "o6_2422",
+    "x": 730,
+    "y": 1352,
+    "flip": true,
+    "scale": 0.794
+   },
+   {
+    "t": "o6_2420",
+    "x": 3200,
+    "y": 1273,
+    "flip": true,
+    "scale": 0.534
+   },
+   {
+    "t": "o6_2421",
+    "x": 3603,
+    "y": 1833,
+    "flip": true
+   },
+   {
+    "t": "o6_2420",
+    "x": 3695,
+    "y": 1649,
+    "flip": true,
+    "scale": 0.495
+   },
+   {
+    "t": "o6_2419",
+    "x": 2354,
+    "y": 270,
+    "flip": true,
+    "scale": 0.483
+   },
+   {
+    "t": "o6_2421",
+    "x": 529,
+    "y": 1159,
+    "flip": true
+   },
+   {
+    "t": "o6_2421",
+    "x": 2810,
+    "y": 1159,
+    "flip": false,
+    "scale": 0.859
+   },
+   {
+    "t": "o6_2421",
+    "x": 2280,
+    "y": 1927,
+    "flip": false,
+    "scale": 0.858
+   },
+   {
+    "t": "o6_2421",
+    "x": 3795,
+    "y": 323,
+    "flip": false
+   },
+   {
+    "t": "o6_2422",
+    "x": 3218,
+    "y": 916,
+    "flip": false,
+    "scale": 0.821
+   },
+   {
+    "t": "o6_2419",
+    "x": 1938,
+    "y": 1922,
+    "flip": false,
+    "scale": 0.474
+   },
+   {
+    "t": "o6_2398",
+    "x": 963,
+    "y": 523,
+    "flip": false,
+    "scale": 0.555
+   },
+   {
+    "t": "o6_2398",
+    "x": 1964,
+    "y": 908,
+    "flip": false,
+    "scale": 0.519
+   },
+   {
+    "t": "o6_2397",
+    "x": 1383,
+    "y": 1407,
+    "flip": true,
+    "scale": 0.453
+   },
+   {
+    "t": "o6_2398",
+    "x": 1398,
+    "y": 715,
+    "flip": true,
+    "scale": 0.533
+   },
+   {
+    "t": "o6_2397",
+    "x": 3728,
+    "y": 1032,
+    "flip": false,
+    "scale": 0.4
+   },
+   {
+    "t": "o6_2398",
+    "x": 521,
+    "y": 282,
+    "flip": true,
+    "scale": 0.441
+   },
+   {
+    "t": "o6_2446",
+    "x": 178,
+    "y": 1395,
+    "flip": false
+   },
+   {
+    "t": "o6_2385",
+    "x": 2724,
+    "y": 2063,
+    "flip": false,
+    "scale": 0.594
+   },
+   {
+    "t": "o6_7554",
+    "x": 1466,
+    "y": 1893,
+    "flip": true,
+    "scale": 0.741
+   },
+   {
+    "t": "o6_7553",
+    "x": 1454,
+    "y": 1850,
+    "flip": true,
+    "scale": 0.946
+   },
+   {
+    "t": "o6_7554",
+    "x": 1547,
+    "y": 1864,
+    "flip": true
+   },
+   {
+    "t": "o6_7554",
+    "x": 1407,
+    "y": 1857,
+    "flip": true,
+    "scale": 0.825
+   },
+   {
+    "t": "o6_7552",
+    "x": 4213,
+    "y": 1427,
+    "flip": false,
+    "scale": 0.681
+   },
+   {
+    "t": "o6_7553",
+    "x": 4159,
+    "y": 1424,
+    "flip": true,
+    "scale": 0.918
+   },
+   {
+    "t": "o6_7552",
+    "x": 1242,
+    "y": 1969,
+    "flip": false,
+    "scale": 0.676
+   },
+   {
+    "t": "o6_7553",
+    "x": 1220,
+    "y": 1910,
+    "flip": true,
+    "scale": 0.904
+   },
+   {
+    "t": "o6_7552",
+    "x": 1241,
+    "y": 1956,
+    "flip": true,
+    "scale": 0.711
+   },
+   {
+    "t": "o6_7554",
+    "x": 1196,
+    "y": 1943,
+    "flip": false,
+    "scale": 0.719
+   },
+   {
+    "t": "o6_7552",
+    "x": 1165,
+    "y": 1905,
+    "flip": false,
+    "scale": 0.669
+   },
+   {
+    "t": "o6_7554",
+    "x": 1122,
+    "y": 1930,
+    "flip": false,
+    "scale": 0.747
+   },
+   {
+    "t": "o6_7553",
+    "x": 1937,
+    "y": 2079,
+    "flip": false,
+    "scale": 0.821
+   },
+   {
+    "t": "o6_7552",
+    "x": 1342,
+    "y": 290,
+    "flip": true,
+    "scale": 0.568
+   },
+   {
+    "t": "o6_7554",
+    "x": 1303,
+    "y": 264,
+    "flip": false,
+    "scale": 1.055
+   },
+   {
+    "t": "o6_7553",
+    "x": 1329,
+    "y": 237,
+    "flip": false,
+    "scale": 0.755
+   },
+   {
+    "t": "o6_7553",
+    "x": 1304,
+    "y": 228,
+    "flip": true,
+    "scale": 0.824
+   },
+   {
+    "t": "o6_7552",
+    "x": 1178,
+    "y": 282,
+    "flip": false,
+    "scale": 0.726
+   },
+   {
+    "t": "o6_7554",
+    "x": 1321,
+    "y": 262,
+    "flip": false,
+    "scale": 0.883
+   },
+   {
+    "t": "o6_7552",
+    "x": 1413,
+    "y": 252,
+    "flip": true,
+    "scale": 0.689
+   },
+   {
+    "t": "o6_7552",
+    "x": 1346,
+    "y": 274,
+    "flip": true,
+    "scale": 0.737
+   },
+   {
+    "t": "o6_7552",
+    "x": 1412,
+    "y": 267,
+    "flip": true,
+    "scale": 0.763
+   },
+   {
+    "t": "o6_7552",
+    "x": 1202,
+    "y": 2212,
+    "flip": true,
+    "scale": 0.769
+   },
+   {
+    "t": "o6_7554",
+    "x": 1080,
+    "y": 2206,
+    "flip": true
+   },
+   {
+    "t": "o6_7553",
+    "x": 1056,
+    "y": 2224,
+    "flip": true,
+    "scale": 0.932
+   },
+   {
+    "t": "o6_7553",
+    "x": 1028,
+    "y": 2232,
+    "flip": false,
+    "scale": 0.856
+   },
+   {
+    "t": "o6_7552",
+    "x": 1031,
+    "y": 2205,
+    "flip": false,
+    "scale": 0.662
+   },
+   {
+    "t": "o6_7554",
+    "x": 1072,
+    "y": 2208,
+    "flip": true
+   },
+   {
+    "t": "o6_7554",
+    "x": 1244,
+    "y": 2032,
+    "flip": false,
+    "scale": 0.906
+   },
+   {
+    "t": "o6_7554",
+    "x": 1355,
+    "y": 2048,
+    "flip": false,
+    "scale": 0.764
+   },
+   {
+    "t": "o6_7553",
+    "x": 1190,
+    "y": 2072,
+    "flip": true,
+    "scale": 0.706
+   },
+   {
+    "t": "o6_7554",
+    "x": 1270,
+    "y": 2085,
+    "flip": false,
+    "scale": 0.933
+   },
+   {
+    "t": "o6_7552",
+    "x": 1297,
+    "y": 2060,
+    "flip": false,
+    "scale": 0.733
+   },
+   {
+    "t": "o6_7554",
+    "x": 1334,
+    "y": 1993,
+    "flip": false,
+    "scale": 1.062
+   },
+   {
+    "t": "o6_7554",
+    "x": -163,
+    "y": 2159,
+    "flip": false,
+    "scale": 0.926
+   },
+   {
+    "t": "o6_7552",
+    "x": -53,
+    "y": 2215,
+    "flip": true,
+    "scale": 0.704
+   },
+   {
+    "t": "o6_7553",
+    "x": -60,
+    "y": 2123,
+    "flip": false,
+    "scale": 0.691
+   },
+   {
+    "t": "o6_7554",
+    "x": 3337,
+    "y": 1606,
+    "flip": true,
+    "scale": 1.065
+   },
+   {
+    "t": "o6_7554",
+    "x": 3410,
+    "y": 1594,
+    "flip": true,
+    "scale": 1.066
+   },
+   {
+    "t": "o6_7553",
+    "x": 3663,
+    "y": 225,
+    "flip": true,
+    "scale": 0.79
+   },
+   {
+    "t": "o6_7554",
+    "x": 3627,
+    "y": 258,
+    "flip": false,
+    "scale": 0.902
+   },
+   {
+    "t": "o6_7553",
+    "x": 854,
+    "y": 1479,
+    "flip": false,
+    "scale": 0.846
+   },
+   {
+    "t": "o6_7553",
+    "x": 738,
+    "y": 1485,
+    "flip": false,
+    "scale": 0.905
+   },
+   {
+    "t": "o6_7553",
+    "x": 1868,
+    "y": 712,
+    "flip": true,
+    "scale": 0.899
+   },
+   {
+    "t": "o6_7554",
+    "x": 2012,
+    "y": 749,
+    "flip": true,
+    "scale": 0.89
+   },
+   {
+    "t": "o6_7553",
+    "x": 2014,
+    "y": 684,
+    "flip": false,
+    "scale": 0.968
+   },
+   {
+    "t": "o6_7554",
+    "x": 1982,
+    "y": 718,
+    "flip": false,
+    "scale": 0.764
+   },
+   {
+    "t": "o6_7554",
+    "x": 2046,
+    "y": 320,
+    "flip": true,
+    "scale": 1.033
+   },
+   {
+    "t": "o6_7554",
+    "x": 2078,
+    "y": 339,
+    "flip": true,
+    "scale": 0.752
+   },
+   {
+    "t": "o6_7554",
+    "x": 2020,
+    "y": 303,
+    "flip": false,
+    "scale": 1.04
+   },
+   {
+    "t": "o6_7552",
+    "x": 1640,
+    "y": 128,
+    "flip": true,
+    "scale": 0.742
+   },
+   {
+    "t": "o6_7554",
+    "x": 1484,
+    "y": 177,
+    "flip": false,
+    "scale": 0.713
+   },
+   {
+    "t": "o6_7553",
+    "x": 1481,
+    "y": 101,
+    "flip": true
+   },
+   {
+    "t": "o6_7552",
+    "x": 1616,
+    "y": 94,
+    "flip": true,
+    "scale": 0.597
+   },
+   {
+    "t": "o6_7552",
+    "x": 1548,
+    "y": 101,
+    "flip": true,
+    "scale": 0.736
+   },
+   {
+    "t": "o6_7553",
+    "x": 1513,
+    "y": 110,
+    "flip": true,
+    "scale": 0.894
+   },
+   {
+    "t": "o6_7552",
+    "x": 3595,
+    "y": 1599,
+    "flip": true,
+    "scale": 0.624
+   },
+   {
+    "t": "o6_7554",
+    "x": 3667,
+    "y": 1604,
+    "flip": true,
+    "scale": 0.829
+   },
+   {
+    "t": "o6_7552",
+    "x": 3536,
+    "y": 1561,
+    "flip": false,
+    "scale": 0.665
+   },
+   {
+    "t": "o6_7554",
+    "x": 2547,
+    "y": 60,
+    "flip": false,
+    "scale": 0.843
+   },
+   {
+    "t": "o6_7553",
+    "x": 464,
+    "y": 1454,
+    "flip": false,
+    "scale": 0.954
+   },
+   {
+    "t": "o6_7553",
+    "x": 3967,
+    "y": 379,
+    "flip": true,
+    "scale": 0.726
+   },
+   {
+    "t": "o6_7554",
+    "x": 3956,
+    "y": 446,
+    "flip": true,
+    "scale": 0.845
+   },
+   {
+    "t": "o6_7553",
+    "x": 4096,
+    "y": 398,
+    "flip": true,
+    "scale": 0.709
+   },
+   {
+    "t": "o6_7554",
+    "x": 1658,
+    "y": 121,
+    "flip": true,
+    "scale": 1.03
+   },
+   {
+    "t": "o6_7553",
+    "x": 1608,
+    "y": 157,
+    "flip": false,
+    "scale": 0.796
+   },
+   {
+    "t": "o6_7554",
+    "x": 1791,
+    "y": 139,
+    "flip": false,
+    "scale": 0.879
+   },
+   {
+    "t": "o6_7552",
+    "x": 1816,
+    "y": 340,
+    "flip": true,
+    "scale": 0.583
+   },
+   {
+    "t": "o6_7554",
+    "x": 1714,
+    "y": 338,
+    "flip": true,
+    "scale": 1.042
+   },
+   {
+    "t": "o6_7553",
+    "x": 1806,
+    "y": 285,
+    "flip": false,
+    "scale": 0.894
+   },
+   {
+    "t": "o6_7553",
+    "x": 1734,
+    "y": 364,
+    "flip": true,
+    "scale": 0.79
+   },
+   {
+    "t": "o6_7554",
+    "x": -173,
+    "y": 1895,
+    "flip": true,
+    "scale": 1.06
+   },
+   {
+    "t": "o6_7553",
+    "x": -82,
+    "y": 1860,
+    "flip": false,
+    "scale": 0.894
+   },
+   {
+    "t": "o6_7553",
+    "x": -62,
+    "y": 1912,
+    "flip": true
+   },
+   {
+    "t": "o6_7552",
+    "x": 4157,
+    "y": 319,
+    "flip": true,
+    "scale": 0.732
+   },
+   {
+    "t": "o6_7554",
+    "x": 4127,
+    "y": 329,
+    "flip": false,
+    "scale": 0.957
+   },
+   {
+    "t": "o6_7552",
+    "x": 4194,
+    "y": 391,
+    "flip": false,
+    "scale": 0.658
+   },
+   {
+    "t": "o6_7554",
+    "x": 4204,
+    "y": 1386,
+    "flip": false,
+    "scale": 0.835
+   },
+   {
+    "t": "o6_7554",
+    "x": -42,
+    "y": 2061,
+    "flip": false,
+    "scale": 0.938
+   },
+   {
+    "t": "o6_7552",
+    "x": -53,
+    "y": 2062,
+    "flip": false,
+    "scale": 0.629
+   },
+   {
+    "t": "o6_7552",
+    "x": -161,
+    "y": 2036,
+    "flip": false,
+    "scale": 0.814
+   },
+   {
+    "t": "o6_7553",
+    "x": 3848,
+    "y": 96,
+    "flip": true,
+    "scale": 0.907
+   },
+   {
+    "t": "o6_7553",
+    "x": 3875,
+    "y": 44,
+    "flip": true,
+    "scale": 0.948
+   },
+   {
+    "t": "o6_7554",
+    "x": 3886,
+    "y": 42,
+    "flip": false,
+    "scale": 0.727
+   },
+   {
+    "t": "o6_7554",
+    "x": 3910,
+    "y": 45,
+    "flip": true,
+    "scale": 0.869
+   },
+   {
+    "t": "o6_7552",
+    "x": 3966,
+    "y": 65,
+    "flip": true,
+    "scale": 0.722
+   },
+   {
+    "t": "o6_7552",
+    "x": 3937,
+    "y": 116,
+    "flip": false,
+    "scale": 0.717
+   },
+   {
+    "t": "o6_7552",
+    "x": 1488,
+    "y": 405,
+    "flip": false,
+    "scale": 0.587
+   },
+   {
+    "t": "o6_7552",
+    "x": 1378,
+    "y": 406,
+    "flip": false,
+    "scale": 0.812
+   },
+   {
+    "t": "o6_7553",
+    "x": 1328,
+    "y": 382,
+    "flip": true
+   }
+  ],
+  "auto_slots": true,
+  "background": "g1_222",
+  "fringe": {
+   "upper": "o1_87",
+   "lower": "o1_86"
+  },
+  "splotches": [],
+  "tufts": [],
+  "details": [
+   "o6_2386",
+   "o6_2389",
+   "o6_2390",
+   "o1_204"
+  ],
+  "meadow_details": 90,
+  "road_half": 70,
+  "road_fill": "g1_253",
+  "splotch_rate": 0.0,
+  "budgets": {
+   "trees": [
+    12,
+    240,
+    120
+   ],
+   "bushes": [
+    30,
+    150,
+    60
+   ],
+   "rocks": [
+    26,
+    180,
+    80
+   ],
+   "props": [
+    0,
+    200,
+    80
+   ]
+  },
+  "ground_texture": true,
+  "slot_spacing": 230,
+  "_note": "Antre du Péki Garou : création (D10), le Péki Garou n'a ni sous-zone ni donjon dans le client. Pandala de nuit à la pleine lune : herbe de la forêt de Pandala bleuie, bambous, stèles à tête de panda (o6_2419–2422) ; l'antre : tanière grillagée (o6_2423), portique (o6_2394), auvent (o6_2401), lanternes, enseignes (o6_2434), statues (o6_2384–2385, o6_2446).",
+  "grass_tint": [
+   0.6,
+   0.78,
+   0.7
+  ]
+ },
+ "field": [
+  3942,
+  2218
+ ],
+ "background_origin": [
+  -320,
+  -160
+ ],
+ "slot_tint": [
+  0.7,
+  0.76,
+  0.88
+ ],
+ "light": [
+  0.74,
+  0.82,
+  1.0
+ ],
+ "occluders": [
+  {
+   "t": "o6_2364",
+   "frame": 0,
+   "x": -180.1,
+   "y": 504.7,
+   "flip": true,
+   "o": [
+    326.0,
+    333.0
+   ],
+   "size": [
+    510,
+    422
+   ]
+  },
+  {
+   "t": "o6_2369",
+   "frame": 0,
+   "x": -50.2,
+   "y": 551.4,
+   "flip": true,
+   "o": [
+    152.0,
+    329.0
+   ],
+   "size": [
+    315,
+    398
+   ]
+  },
+  {
+   "t": "o2_580",
+   "frame": 0,
+   "x": 23.1,
+   "y": 614.2,
+   "flip": true,
+   "o": [
+    127.0,
+    73.0
+   ],
+   "size": [
+    236,
+    117
+   ]
+  },
+  {
+   "t": "o1_40",
+   "frame": 0,
+   "x": -264.1,
+   "y": 619.4,
+   "flip": true,
+   "o": [
+    129.0,
+    330.0
+   ],
+   "size": [
+    295,
+    380
+   ]
+  },
+  {
+   "t": "o1_41",
+   "frame": 0,
+   "x": -124.2,
+   "y": 733.5,
+   "flip": false,
+   "o": [
+    120.0,
+    303.0
+   ],
+   "size": [
+    213,
+    356
+   ]
+  },
+  {
+   "t": "o6_2366",
+   "frame": 0,
+   "x": 41.0,
+   "y": 747.8,
+   "flip": true,
+   "o": [
+    289.0,
+    236.0
+   ],
+   "size": [
+    429,
+    338
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 213.1,
+   "y": 752.2,
+   "flip": true,
+   "o": [
+    283.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o6_2366",
+   "frame": 0,
+   "x": -253.8,
+   "y": 869.2,
+   "flip": false,
+   "o": [
+    140.0,
+    236.0
+   ],
+   "size": [
+    429,
+    338
+   ]
+  },
+  {
+   "t": "o2_580",
+   "frame": 0,
+   "x": -159.5,
+   "y": 895.4,
+   "flip": false,
+   "o": [
+    109.0,
+    73.0
+   ],
+   "size": [
+    236,
+    117
+   ]
+  },
+  {
+   "t": "o6_2364",
+   "frame": 0,
+   "x": -308.0,
+   "y": 946.9,
+   "flip": false,
+   "o": [
+    184.0,
+    333.0
+   ],
+   "size": [
+    510,
+    422
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": -237.7,
+   "y": 993.3,
+   "flip": false,
+   "o": [
+    92.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o5_284",
+   "frame": 0,
+   "x": 4052.9,
+   "y": 1050.3,
+   "flip": false,
+   "o": [
+    146.0,
+    179.0
+   ],
+   "size": [
+    289,
+    233
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 1066.6,
+   "y": 1162.7,
+   "flip": false,
+   "o": [
+    92.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o1_43",
+   "frame": 0,
+   "x": 3974.5,
+   "y": 1193.0,
+   "flip": true,
+   "o": [
+    143.0,
+    338.0
+   ],
+   "size": [
+    294,
+    398
+   ]
+  },
+  {
+   "t": "o2_545",
+   "frame": 0,
+   "x": 4087.5,
+   "y": 1295.5,
+   "flip": false,
+   "o": [
+    114.0,
+    136.0
+   ],
+   "size": [
+    221,
+    194
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 3731.4,
+   "y": 1295.8,
+   "flip": false,
+   "o": [
+    92.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o6_2366",
+   "frame": 0,
+   "x": 3901.7,
+   "y": 1320.4,
+   "flip": false,
+   "o": [
+    140.0,
+    236.0
+   ],
+   "size": [
+    429,
+    338
+   ]
+  },
+  {
+   "t": "o2_545",
+   "frame": 0,
+   "x": 3792.7,
+   "y": 1352.9,
+   "flip": true,
+   "o": [
+    107.0,
+    136.0
+   ],
+   "size": [
+    221,
+    194
+   ]
+  },
+  {
+   "t": "o6_7554",
+   "frame": 0,
+   "x": 4204,
+   "y": 1386,
+   "flip": false,
+   "o": [
+    95.19,
+    252.17
+   ],
+   "size": [
+    113,
+    263
+   ],
+   "file": "res://assets/gen/decor/o6_7554@0_s84.png"
+  },
+  {
+   "t": "o6_2367",
+   "frame": 0,
+   "x": 3955.2,
+   "y": 1389.8,
+   "flip": false,
+   "o": [
+    154.0,
+    347.0
+   ],
+   "size": [
+    464,
+    424
+   ]
+  },
+  {
+   "t": "o6_7553",
+   "frame": 0,
+   "x": 4159,
+   "y": 1424,
+   "flip": true,
+   "o": [
+    22.84,
+    277.24
+   ],
+   "size": [
+    133,
+    289
+   ],
+   "file": "res://assets/gen/decor/o6_7553@0_s92.png"
+  },
+  {
+   "t": "o6_7552",
+   "frame": 0,
+   "x": 4213,
+   "y": 1427,
+   "flip": false,
+   "o": [
+    86.49,
+    982.68
+   ],
+   "size": [
+    223,
+    1009
+   ],
+   "file": "res://assets/gen/decor/o6_7552@0_s68.png"
+  },
+  {
+   "t": "o2_580",
+   "frame": 0,
+   "x": 3843.5,
+   "y": 1449.5,
+   "flip": true,
+   "o": [
+    127.0,
+    73.0
+   ],
+   "size": [
+    236,
+    117
+   ]
+  },
+  {
+   "t": "o1_43",
+   "frame": 0,
+   "x": 4017.7,
+   "y": 1520.6,
+   "flip": false,
+   "o": [
+    151.0,
+    338.0
+   ],
+   "size": [
+    294,
+    398
+   ]
+  },
+  {
+   "t": "o6_2368",
+   "frame": 0,
+   "x": 3839.1,
+   "y": 1589.1,
+   "flip": true,
+   "o": [
+    250.0,
+    266.0
+   ],
+   "size": [
+    397,
+    332
+   ]
+  },
+  {
+   "t": "o6_7554",
+   "frame": 0,
+   "x": 3667,
+   "y": 1604,
+   "flip": true,
+   "o": [
+    17.49,
+    250.36
+   ],
+   "size": [
+    112,
+    261
+   ],
+   "file": "res://assets/gen/decor/o6_7554@0_s83.png"
+  },
+  {
+   "t": "o6_2369",
+   "frame": 0,
+   "x": 3920.2,
+   "y": 1624.5,
+   "flip": true,
+   "o": [
+    152.0,
+    329.0
+   ],
+   "size": [
+    315,
+    398
+   ]
+  },
+  {
+   "t": "o1_211",
+   "frame": 0,
+   "x": 4208.8,
+   "y": 1638.7,
+   "flip": true,
+   "o": [
+    126.0,
+    432.0
+   ],
+   "size": [
+    242,
+    458
+   ]
+  },
+  {
+   "t": "o6_2420",
+   "frame": 0,
+   "x": 3695,
+   "y": 1649,
+   "flip": true,
+   "o": [
+    71.58,
+    149.0
+   ],
+   "size": [
+    129,
+    187
+   ],
+   "file": "res://assets/gen/decor/o6_2420@0_s50.png"
+  },
+  {
+   "t": "o6_2367",
+   "frame": 0,
+   "x": 4043.5,
+   "y": 1679.9,
+   "flip": true,
+   "o": [
+    310.0,
+    347.0
+   ],
+   "size": [
+    464,
+    424
+   ]
+  },
+  {
+   "t": "o1_211",
+   "frame": 0,
+   "x": 3802.7,
+   "y": 1741.3,
+   "flip": true,
+   "o": [
+    126.0,
+    432.0
+   ],
+   "size": [
+    242,
+    458
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 4283.2,
+   "y": 1749.5,
+   "flip": false,
+   "o": [
+    92.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o5_284",
+   "frame": 0,
+   "x": 3939.7,
+   "y": 1793.7,
+   "flip": true,
+   "o": [
+    143.0,
+    179.0
+   ],
+   "size": [
+    289,
+    233
+   ]
+  },
+  {
+   "t": "o1_43",
+   "frame": 0,
+   "x": 4125.7,
+   "y": 1807.6,
+   "flip": true,
+   "o": [
+    143.0,
+    338.0
+   ],
+   "size": [
+    294,
+    398
+   ]
+  },
+  {
+   "t": "o5_284",
+   "frame": 0,
+   "x": 3887.0,
+   "y": 1878.1,
+   "flip": false,
+   "o": [
+    146.0,
+    179.0
+   ],
+   "size": [
+    289,
+    233
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 4271.8,
+   "y": 1901.3,
+   "flip": true,
+   "o": [
+    283.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o1_40",
+   "frame": 0,
+   "x": 4011.6,
+   "y": 1928.6,
+   "flip": true,
+   "o": [
+    129.0,
+    330.0
+   ],
+   "size": [
+    295,
+    380
+   ]
+  },
+  {
+   "t": "o2_545",
+   "frame": 0,
+   "x": 4240.1,
+   "y": 1970.6,
+   "flip": true,
+   "o": [
+    107.0,
+    136.0
+   ],
+   "size": [
+    221,
+    194
+   ]
+  },
+  {
+   "t": "o6_2367",
+   "frame": 0,
+   "x": 3795.3,
+   "y": 1992.6,
+   "flip": false,
+   "o": [
+    154.0,
+    347.0
+   ],
+   "size": [
+    464,
+    424
+   ]
+  },
+  {
+   "t": "o1_43",
+   "frame": 0,
+   "x": 3959.1,
+   "y": 2075.2,
+   "flip": false,
+   "o": [
+    151.0,
+    338.0
+   ],
+   "size": [
+    294,
+    398
+   ]
+  },
+  {
+   "t": "o5_284",
+   "frame": 0,
+   "x": 4214.6,
+   "y": 2109.0,
+   "flip": false,
+   "o": [
+    146.0,
+    179.0
+   ],
+   "size": [
+    289,
+    233
+   ]
+  },
+  {
+   "t": "o2_545",
+   "frame": 0,
+   "x": 4296.0,
+   "y": 2130.3,
+   "flip": false,
+   "o": [
+    114.0,
+    136.0
+   ],
+   "size": [
+    221,
+    194
+   ]
+  },
+  {
+   "t": "o6_2366",
+   "frame": 0,
+   "x": 4115.4,
+   "y": 2169.5,
+   "flip": false,
+   "o": [
+    140.0,
+    236.0
+   ],
+   "size": [
+    429,
+    338
+   ]
+  },
+  {
+   "t": "o5_284",
+   "frame": 0,
+   "x": 4218.0,
+   "y": 2238.9,
+   "flip": false,
+   "o": [
+    146.0,
+    179.0
+   ],
+   "size": [
+    289,
+    233
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 4248.9,
+   "y": 2321.9,
+   "flip": false,
+   "o": [
+    92.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 3498.0,
+   "y": 2327.2,
+   "flip": false,
+   "o": [
+    92.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o6_2370",
+   "frame": 0,
+   "x": 3402.3,
+   "y": 2386.0,
+   "flip": false,
+   "o": [
+    92.0,
+    209.0
+   ],
+   "size": [
+    375,
+    286
+   ]
+  },
+  {
+   "t": "o6_2366",
+   "frame": 0,
+   "x": 3549.7,
+   "y": 2388.8,
+   "flip": true,
+   "o": [
+    289.0,
+    236.0
+   ],
+   "size": [
+    429,
+    338
+   ]
+  },
+  {
+   "t": "o6_2368",
+   "frame": 0,
+   "x": 3656.6,
+   "y": 2413.5,
+   "flip": false,
+   "o": [
+    147.0,
+    266.0
+   ],
+   "size": [
+    397,
+    332
+   ]
+  }
+ ],
+ "obstacles": [
+  [
+   71,
+   -236,
+   264,
+   -81,
+   -117
+  ],
+  [
+   -451,
+   -226,
+   -259,
+   -71,
+   -107
+  ],
+  [
+   3323,
+   -325,
+   3533,
+   -59,
+   -105
+  ],
+  [
+   641,
+   -195,
+   789,
+   -66,
+   -105
+  ],
+  [
+   753,
+   -152,
+   910,
+   -74,
+   -103
+  ],
+  [
+   3647,
+   -191,
+   3794,
+   -61,
+   -100
+  ],
+  [
+   2348,
+   -219,
+   2541,
+   -63,
+   -99
+  ],
+  [
+   -59,
+   -215,
+   134,
+   -59,
+   -95
+  ],
+  [
+   -285,
+   -326,
+   24,
+   -43,
+   -95
+  ],
+  [
+   3110,
+   -143,
+   3267,
+   -65,
+   -94
+  ],
+  [
+   2662,
+   -293,
+   2804,
+   -56,
+   -91
+  ],
+  [
+   2100,
+   -309,
+   2310,
+   -44,
+   -90
+  ],
+  [
+   1955,
+   -281,
+   2165,
+   -16,
+   -62
+  ],
+  [
+   503,
+   -238,
+   768,
+   -17,
+   -61
+  ],
+  [
+   317,
+   -348,
+   478,
+   -43,
+   -60
+  ],
+  [
+   3114,
+   -193,
+   3364,
+   -3,
+   -54
+  ],
+  [
+   119,
+   -165,
+   312,
+   -9,
+   -45
+  ],
+  [
+   770,
+   -261,
+   980,
+   5,
+   -41
+  ],
+  [
+   2173,
+   -271,
+   2483,
+   12,
+   -39
+  ],
+  [
+   931,
+   -259,
+   1127,
+   7,
+   -33
+  ],
+  [
+   2289,
+   -205,
+   2553,
+   16,
+   -28
+  ],
+  [
+   3075,
+   -115,
+   3222,
+   14,
+   -25
+  ],
+  [
+   1760,
+   -244,
+   2100,
+   37,
+   -22
+  ],
+  [
+   -355,
+   -141,
+   -163,
+   14,
+   -22
+  ],
+  [
+   3501,
+   -234,
+   3697,
+   19,
+   -14
+  ],
+  [
+   -187,
+   -221,
+   10,
+   33,
+   -1
+  ],
+  [
+   3213,
+   -226,
+   3523,
+   57,
+   5
+  ],
+  [
+   689,
+   -215,
+   1029,
+   67,
+   7
+  ],
+  [
+   206,
+   -143,
+   492,
+   83,
+   15
+  ],
+  [
+   3194,
+   -91,
+   3387,
+   64,
+   28
+  ],
+  [
+   -299,
+   -57,
+   -151,
+   73,
+   34
+  ],
+  [
+   1787,
+   -181,
+   2127,
+   100,
+   41
+  ],
+  [
+   2181,
+   -78,
+   2373,
+   77,
+   41
+  ],
+  [
+   3831,
+   -105,
+   3896,
+   48,
+   42
+  ],
+  [
+   3859,
+   -147,
+   3951,
+   53,
+   44
+  ],
+  [
+   3898,
+   -130,
+   3976,
+   53,
+   45
+  ],
+  [
+   606,
+   -149,
+   748,
+   89,
+   54
+  ],
+  [
+   2793,
+   -166,
+   2989,
+   99,
+   59
+  ],
+  [
+   2483,
+   -110,
+   2559,
+   67,
+   60
+  ],
+  [
+   2049,
+   -227,
+   2210,
+   79,
+   62
+  ],
+  [
+   3869,
+   -629,
+   4027,
+   84,
+   65
+  ],
+  [
+   3389,
+   -50,
+   3582,
+   105,
+   69
+  ],
+  [
+   4215,
+   32,
+   4372,
+   110,
+   81
+  ],
+  [
+   3100,
+   -36,
+   3293,
+   119,
+   83
+  ],
+  [
+   1536,
+   -480,
+   1667,
+   110,
+   94
+  ],
+  [
+   3833,
+   -87,
+   3921,
+   104,
+   96
+  ],
+  [
+   1464,
+   -100,
+   1561,
+   110,
+   101
+  ],
+  [
+   1449,
+   -607,
+   1610,
+   120,
+   101
+  ],
+  [
+   783,
+   -73,
+   1047,
+   148,
+   104
+  ],
+  [
+   1498,
+   -70,
+   1585,
+   118,
+   110
+  ],
+  [
+   3876,
+   -574,
+   4033,
+   135,
+   116
+  ],
+  [
+   1643,
+   -87,
+   1736,
+   129,
+   121
+  ],
+  [
+   1541,
+   -586,
+   1703,
+   147,
+   128
+  ],
+  [
+   1724,
+   -38,
+   1803,
+   147,
+   139
+  ],
+  [
+   3054,
+   -91,
+   3363,
+   192,
+   141
+  ],
+  [
+   1847,
+   35,
+   2039,
+   190,
+   154
+  ],
+  [
+   1544,
+   -3,
+   1621,
+   164,
+   157
+  ],
+  [
+   -5,
+   -61,
+   191,
+   193,
+   159
+  ],
+  [
+   704,
+   -51,
+   901,
+   202,
+   169
+  ],
+  [
+   4061,
+   -61,
+   4370,
+   222,
+   171
+  ],
+  [
+   1430,
+   33,
+   1494,
+   183,
+   177
+  ],
+  [
+   839,
+   -45,
+   1148,
+   237,
+   186
+  ],
+  [
+   213,
+   -102,
+   375,
+   203,
+   186
+  ],
+  [
+   2091,
+   -99,
+   2252,
+   206,
+   189
+  ],
+  [
+   3649,
+   66,
+   3726,
+   232,
+   225
+  ],
+  [
+   1291,
+   62,
+   1370,
+   235,
+   228
+  ],
+  [
+   1269,
+   85,
+   1341,
+   243,
+   237
+  ],
+  [
+   1321,
+   -411,
+   1471,
+   270,
+   252
+  ],
+  [
+   3559,
+   77,
+   3640,
+   266,
+   258
+  ],
+  [
+   1254,
+   84,
+   1333,
+   269,
+   262
+  ],
+  [
+   1223,
+   51,
+   1317,
+   273,
+   264
+  ],
+  [
+   1310,
+   -467,
+   1477,
+   287,
+   267
+  ],
+  [
+   500,
+   91,
+   765,
+   312,
+   268
+  ],
+  [
+   2305,
+   197,
+   2391,
+   289,
+   270
+  ],
+  [
+   1247,
+   -435,
+   1409,
+   293,
+   274
+  ],
+  [
+   485,
+   168,
+   557,
+   315,
+   282
+  ],
+  [
+   1117,
+   -417,
+   1275,
+   301,
+   282
+  ],
+  [
+   1735,
+   105,
+   1821,
+   293,
+   285
+  ],
+  [
+   1266,
+   -257,
+   1390,
+   305,
+   290
+  ],
+  [
+   1941,
+   93,
+   2034,
+   312,
+   303
+  ],
+  [
+   637,
+   87,
+   847,
+   353,
+   307
+  ],
+  [
+   4059,
+   -385,
+   4219,
+   338,
+   319
+  ],
+  [
+   2032,
+   112,
+   2125,
+   329,
+   320
+  ],
+  [
+   3753,
+   243,
+   3851,
+   353,
+   323
+  ],
+  [
+   4054,
+   136,
+   4140,
+   337,
+   329
+  ],
+  [
+   1699,
+   128,
+   1793,
+   347,
+   338
+  ],
+  [
+   2067,
+   187,
+   2135,
+   345,
+   339
+  ],
+  [
+   1738,
+   -221,
+   1865,
+   355,
+   340
+  ],
+  [
+   1721,
+   205,
+   1797,
+   371,
+   364
+  ],
+  [
+   3955,
+   233,
+   4025,
+   385,
+   379
+  ],
+  [
+   1311,
+   181,
+   1408,
+   391,
+   382
+  ],
+  [
+   4138,
+   -242,
+   4282,
+   408,
+   391
+  ],
+  [
+   4084,
+   255,
+   4153,
+   404,
+   398
+  ],
+  [
+   -419,
+   311,
+   -272,
+   440,
+   401
+  ],
+  [
+   1438,
+   -160,
+   1567,
+   420,
+   405
+  ],
+  [
+   1309,
+   -375,
+   1487,
+   427,
+   406
+  ],
+  [
+   710,
+   261,
+   975,
+   483,
+   439
+  ],
+  [
+   2101,
+   227,
+   2311,
+   492,
+   446
+  ],
+  [
+   3944,
+   276,
+   4020,
+   453,
+   446
+  ],
+  [
+   1923,
+   402,
+   2022,
+   509,
+   486
+  ],
+  [
+   -369,
+   368,
+   -176,
+   523,
+   488
+  ],
+  [
+   -397,
+   283,
+   -57,
+   564,
+   505
+  ],
+  [
+   1094,
+   431,
+   1241,
+   560,
+   521
+  ],
+  [
+   917,
+   379,
+   1007,
+   563,
+   523
+  ],
+  [
+   1486,
+   300,
+   1795,
+   583,
+   531
+  ],
+  [
+   -151,
+   332,
+   59,
+   597,
+   551
+  ],
+  [
+   1721,
+   419,
+   2007,
+   644,
+   576
+  ],
+  [
+   3864,
+   440,
+   4114,
+   631,
+   579
+  ],
+  [
+   1145,
+   463,
+   1337,
+   619,
+   583
+  ],
+  [
+   1525,
+   535,
+   1683,
+   613,
+   583
+  ],
+  [
+   2165,
+   506,
+   2312,
+   635,
+   597
+  ],
+  [
+   -61,
+   565,
+   96,
+   643,
+   614
+  ],
+  [
+   -350,
+   399,
+   -153,
+   653,
+   619
+  ],
+  [
+   1638,
+   625,
+   1795,
+   703,
+   673
+  ],
+  [
+   1937,
+   489,
+   2030,
+   693,
+   684
+  ],
+  [
+   3035,
+   596,
+   3182,
+   725,
+   686
+  ],
+  [
+   1485,
+   515,
+   1750,
+   737,
+   693
+  ],
+  [
+   3922,
+   475,
+   4262,
+   757,
+   697
+  ],
+  [
+   4190,
+   477,
+   4499,
+   759,
+   708
+  ],
+  [
+   1853,
+   531,
+   1940,
+   720,
+   712
+  ],
+  [
+   1355,
+   577,
+   1442,
+   754,
+   715
+  ],
+  [
+   1924,
+   564,
+   1993,
+   725,
+   718
+  ],
+  [
+   -204,
+   531,
+   -62,
+   769,
+   733
+  ],
+  [
+   -151,
+   591,
+   135,
+   816,
+   748
+  ],
+  [
+   1999,
+   570,
+   2079,
+   757,
+   749
+  ],
+  [
+   25,
+   613,
+   275,
+   803,
+   752
+  ],
+  [
+   2073,
+   645,
+   2265,
+   800,
+   764
+  ],
+  [
+   1313,
+   552,
+   1653,
+   833,
+   774
+  ],
+  [
+   1569,
+   637,
+   1819,
+   828,
+   776
+  ],
+  [
+   -448,
+   635,
+   -238,
+   900,
+   854
+  ],
+  [
+   -347,
+   712,
+   -61,
+   937,
+   869
+  ],
+  [
+   -232,
+   847,
+   -75,
+   925,
+   895
+  ],
+  [
+   1921,
+   774,
+   2006,
+   946,
+   908
+  ],
+  [
+   1722,
+   819,
+   1869,
+   948,
+   909
+  ],
+  [
+   3285,
+   878,
+   3442,
+   956,
+   927
+  ],
+  [
+   -431,
+   725,
+   -91,
+   1006,
+   947
+  ],
+  [
+   -299,
+   854,
+   -49,
+   1045,
+   993
+  ],
+  [
+   3262,
+   811,
+   3472,
+   1076,
+   1030
+  ],
+  [
+   3682,
+   873,
+   3968,
+   1099,
+   1031
+  ],
+  [
+   3687,
+   941,
+   3767,
+   1050,
+   1032
+  ],
+  [
+   3955,
+   931,
+   4148,
+   1086,
+   1050
+  ],
+  [
+   3279,
+   977,
+   3472,
+   1133,
+   1096
+  ],
+  [
+   3179,
+   961,
+   3465,
+   1187,
+   1119
+  ],
+  [
+   3341,
+   1007,
+   3534,
+   1163,
+   1127
+  ],
+  [
+   294,
+   1067,
+   441,
+   1196,
+   1157
+  ],
+  [
+   2867,
+   929,
+   3176,
+   1212,
+   1160
+  ],
+  [
+   1005,
+   1023,
+   1255,
+   1214,
+   1163
+  ],
+  [
+   2973,
+   1073,
+   3121,
+   1202,
+   1163
+  ],
+  [
+   3713,
+   971,
+   3855,
+   1208,
+   1172
+  ],
+  [
+   3879,
+   967,
+   4075,
+   1233,
+   1193
+  ],
+  [
+   380,
+   1183,
+   537,
+   1261,
+   1232
+  ],
+  [
+   2551,
+   1116,
+   2743,
+   1271,
+   1235
+  ],
+  [
+   255,
+   1163,
+   403,
+   1293,
+   1254
+  ],
+  [
+   477,
+   1173,
+   625,
+   1302,
+   1263
+  ],
+  [
+   858,
+   1221,
+   1015,
+   1299,
+   1269
+  ],
+  [
+   3149,
+   1166,
+   3241,
+   1301,
+   1273
+  ],
+  [
+   2549,
+   1148,
+   2799,
+   1339,
+   1287
+  ],
+  [
+   4011,
+   1205,
+   4159,
+   1334,
+   1296
+  ],
+  [
+   3670,
+   1157,
+   3920,
+   1347,
+   1296
+  ],
+  [
+   3809,
+   1163,
+   4095,
+   1389,
+   1320
+  ],
+  [
+   2505,
+   1275,
+   2663,
+   1353,
+   1323
+  ],
+  [
+   683,
+   1267,
+   769,
+   1378,
+   1352
+  ],
+  [
+   3721,
+   1262,
+   3869,
+   1391,
+   1353
+  ],
+  [
+   2756,
+   1282,
+   2903,
+   1411,
+   1373
+  ],
+  [
+   2645,
+   1283,
+   2793,
+   1412,
+   1373
+  ],
+  [
+   2913,
+   1284,
+   3013,
+   1413,
+   1383
+  ],
+  [
+   3273,
+   1295,
+   3420,
+   1425,
+   1386
+  ],
+  [
+   4141,
+   1218,
+   4216,
+   1393,
+   1386
+  ],
+  [
+   3853,
+   1159,
+   4162,
+   1441,
+   1390
+  ],
+  [
+   1338,
+   1305,
+   1429,
+   1428,
+   1407
+  ],
+  [
+   -21,
+   1369,
+   137,
+   1447,
+   1418
+  ],
+  [
+   4144,
+   1239,
+   4233,
+   1432,
+   1424
+  ],
+  [
+   4155,
+   772,
+   4304,
+   1445,
+   1427
+  ],
+  [
+   3038,
+   1275,
+   3324,
+   1500,
+   1432
+  ],
+  [
+   3087,
+   1282,
+   3373,
+   1507,
+   1440
+  ],
+  [
+   98,
+   1307,
+   348,
+   1498,
+   1447
+  ],
+  [
+   3759,
+   1401,
+   3916,
+   1479,
+   1450
+  ],
+  [
+   388,
+   1262,
+   480,
+   1463,
+   1454
+  ],
+  [
+   786,
+   1309,
+   868,
+   1486,
+   1479
+  ],
+  [
+   -351,
+   1392,
+   -203,
+   1521,
+   1482
+  ],
+  [
+   665,
+   1303,
+   753,
+   1493,
+   1485
+  ],
+  [
+   209,
+   1423,
+   356,
+   1553,
+   1514
+  ],
+  [
+   3917,
+   1295,
+   4113,
+   1561,
+   1521
+  ],
+  [
+   2824,
+   1357,
+   3089,
+   1578,
+   1534
+  ],
+  [
+   1,
+   1342,
+   143,
+   1579,
+   1544
+  ],
+  [
+   3480,
+   921,
+   3625,
+   1579,
+   1561
+  ],
+  [
+   3061,
+   1507,
+   3139,
+   1596,
+   1572
+  ],
+  [
+   3673,
+   1412,
+   3937,
+   1633,
+   1589
+  ],
+  [
+   154,
+   1473,
+   347,
+   1629,
+   1592
+  ],
+  [
+   3395,
+   1379,
+   3491,
+   1603,
+   1594
+  ],
+  [
+   3511,
+   999,
+   3648,
+   1615,
+   1599
+  ],
+  [
+   3655,
+   1437,
+   3730,
+   1611,
+   1604
+  ],
+  [
+   3322,
+   1391,
+   3418,
+   1615,
+   1606
+  ],
+  [
+   581,
+   1523,
+   729,
+   1652,
+   1613
+  ],
+  [
+   277,
+   1437,
+   542,
+   1658,
+   1614
+  ],
+  [
+   783,
+   1401,
+   993,
+   1666,
+   1620
+  ],
+  [
+   3819,
+   1405,
+   4029,
+   1671,
+   1625
+  ],
+  [
+   4125,
+   1351,
+   4286,
+   1656,
+   1639
+  ],
+  [
+   427,
+   1526,
+   619,
+   1681,
+   1645
+  ],
+  [
+   3647,
+   1550,
+   3733,
+   1675,
+   1649
+  ],
+  [
+   -70,
+   1448,
+   270,
+   1729,
+   1670
+  ],
+  [
+   1647,
+   1580,
+   1795,
+   1709,
+   1671
+  ],
+  [
+   3837,
+   1449,
+   4146,
+   1731,
+   1680
+  ],
+  [
+   -6,
+   1545,
+   280,
+   1770,
+   1702
+  ],
+  [
+   231,
+   1568,
+   481,
+   1759,
+   1707
+  ],
+  [
+   3402,
+   1687,
+   3559,
+   1765,
+   1735
+  ],
+  [
+   -407,
+   1687,
+   -250,
+   1765,
+   1736
+  ],
+  [
+   3719,
+   1453,
+   3880,
+   1759,
+   1741
+  ],
+  [
+   4222,
+   1610,
+   4472,
+   1801,
+   1750
+  ],
+  [
+   604,
+   1611,
+   854,
+   1802,
+   1751
+  ],
+  [
+   1611,
+   1584,
+   1876,
+   1805,
+   1762
+  ],
+  [
+   3845,
+   1675,
+   4037,
+   1830,
+   1794
+  ],
+  [
+   4031,
+   1582,
+   4227,
+   1847,
+   1808
+  ],
+  [
+   1601,
+   1691,
+   1794,
+   1847,
+   1811
+  ],
+  [
+   60,
+   1596,
+   256,
+   1861,
+   1821
+  ],
+  [
+   3547,
+   1752,
+   3645,
+   1863,
+   1833
+  ],
+  [
+   1439,
+   1659,
+   1530,
+   1858,
+   1850
+  ],
+  [
+   1396,
+   1691,
+   1470,
+   1864,
+   1857
+  ],
+  [
+   -153,
+   1680,
+   -67,
+   1868,
+   1860
+  ],
+  [
+   1533,
+   1663,
+   1623,
+   1873,
+   1864
+  ],
+  [
+   3790,
+   1759,
+   3983,
+   1914,
+   1878
+  ],
+  [
+   485,
+   1606,
+   815,
+   1944,
+   1890
+  ],
+  [
+   1455,
+   1744,
+   1522,
+   1899,
+   1893
+  ],
+  [
+   -188,
+   1681,
+   -93,
+   1904,
+   1895
+  ],
+  [
+   4083,
+   1762,
+   4333,
+   1953,
+   1901
+  ],
+  [
+   1109,
+   1261,
+   1255,
+   1922,
+   1905
+  ],
+  [
+   1205,
+   1728,
+   1292,
+   1918,
+   1910
+  ],
+  [
+   -79,
+   1711,
+   18,
+   1921,
+   1912
+  ],
+  [
+   1902,
+   1851,
+   1986,
+   1941,
+   1922
+  ],
+  [
+   2121,
+   1749,
+   2385,
+   1970,
+   1926
+  ],
+  [
+   3925,
+   1709,
+   4122,
+   1962,
+   1929
+  ],
+  [
+   1065,
+   1779,
+   1133,
+   1936,
+   1930
+  ],
+  [
+   715,
+   1822,
+   908,
+   1977,
+   1941
+  ],
+  [
+   1141,
+   1798,
+   1206,
+   1949,
+   1943
+  ],
+  [
+   1146,
+   1272,
+   1301,
+   1975,
+   1956
+  ],
+  [
+   1185,
+   1319,
+   1333,
+   1987,
+   1969
+  ],
+  [
+   4169,
+   1880,
+   4316,
+   2009,
+   1971
+  ],
+  [
+   3693,
+   1761,
+   4002,
+   2044,
+   1993
+  ],
+  [
+   1253,
+   1779,
+   1349,
+   2003,
+   1993
+  ],
+  [
+   2621,
+   1906,
+   2769,
+   2035,
+   1997
+  ],
+  [
+   129,
+   1799,
+   271,
+   2036,
+   2000
+  ],
+  [
+   309,
+   1781,
+   539,
+   2095,
+   2030
+  ],
+  [
+   1444,
+   1813,
+   1654,
+   2078,
+   2032
+  ],
+  [
+   1175,
+   1849,
+   1257,
+   2039,
+   2032
+  ],
+  [
+   -230,
+   1253,
+   -52,
+   2057,
+   2036
+  ],
+  [
+   902,
+   1835,
+   1142,
+   2100,
+   2040
+  ],
+  [
+   1598,
+   1865,
+   1863,
+   2087,
+   2043
+  ],
+  [
+   1297,
+   1894,
+   1365,
+   2055,
+   2048
+  ],
+  [
+   2505,
+   1913,
+   2755,
+   2103,
+   2052
+  ],
+  [
+   2183,
+   1962,
+   2331,
+   2091,
+   2052
+  ],
+  [
+   1235,
+   1355,
+   1395,
+   2079,
+   2060
+  ],
+  [
+   -113,
+   1872,
+   -29,
+   2069,
+   2061
+  ],
+  [
+   -106,
+   1457,
+   31,
+   2078,
+   2062
+  ],
+  [
+   2049,
+   1779,
+   2210,
+   2084,
+   2066
+  ],
+  [
+   531,
+   1851,
+   741,
+   2116,
+   2070
+  ],
+  [
+   1179,
+   1930,
+   1247,
+   2078,
+   2072
+  ],
+  [
+   -389,
+   2023,
+   -232,
+   2101,
+   2072
+  ],
+  [
+   3859,
+   1850,
+   4055,
+   2115,
+   2075
+  ],
+  [
+   1871,
+   1914,
+   1951,
+   2087,
+   2079
+  ],
+  [
+   1199,
+   1897,
+   1283,
+   2093,
+   2085
+  ],
+  [
+   1561,
+   1871,
+   1757,
+   2137,
+   2097
+  ],
+  [
+   2285,
+   1878,
+   2481,
+   2131,
+   2098
+  ],
+  [
+   4117,
+   1989,
+   4310,
+   2145,
+   2109
+  ],
+  [
+   -115,
+   1984,
+   -49,
+   2129,
+   2123
+  ],
+  [
+   4220,
+   2039,
+   4367,
+   2169,
+   2130
+  ],
+  [
+   -233,
+   1973,
+   -150,
+   2167,
+   2159
+  ],
+  [
+   2045,
+   2007,
+   2331,
+   2232,
+   2164
+  ],
+  [
+   4022,
+   2012,
+   4308,
+   2237,
+   2170
+  ],
+  [
+   143,
+   2125,
+   300,
+   2203,
+   2174
+  ],
+  [
+   2263,
+   1943,
+   2573,
+   2226,
+   2174
+  ],
+  [
+   425,
+   1950,
+   575,
+   2221,
+   2180
+  ],
+  [
+   2507,
+   2010,
+   2771,
+   2231,
+   2188
+  ],
+  [
+   1557,
+   2039,
+   1843,
+   2264,
+   2196
+  ],
+  [
+   1797,
+   1981,
+   2137,
+   2262,
+   2203
+  ],
+  [
+   975,
+   1568,
+   1119,
+   2222,
+   2205
+  ],
+  [
+   1066,
+   2005,
+   1156,
+   2215,
+   2206
+  ],
+  [
+   1058,
+   2007,
+   1148,
+   2217,
+   2208
+  ],
+  [
+   1099,
+   1472,
+   1267,
+   2232,
+   2212
+  ],
+  [
+   -147,
+   1538,
+   7,
+   2233,
+   2215
+  ],
+  [
+   1469,
+   2015,
+   1611,
+   2253,
+   2218
+  ],
+  [
+   1279,
+   2001,
+   1489,
+   2266,
+   2220
+  ],
+  [
+   1041,
+   2037,
+   1131,
+   2233,
+   2224
+  ],
+  [
+   2024,
+   2067,
+   2310,
+   2293,
+   2225
+  ],
+  [
+   959,
+   2059,
+   1042,
+   2239,
+   2232
+  ],
+  [
+   4121,
+   2119,
+   4313,
+   2275,
+   2239
+  ],
+  [
+   3299,
+   2149,
+   3446,
+   2278,
+   2239
+  ],
+  [
+   633,
+   2101,
+   735,
+   2260,
+   2240
+  ],
+  [
+   2387,
+   2015,
+   2696,
+   2298,
+   2247
+  ],
+  [
+   282,
+   2027,
+   478,
+   2292,
+   2252
+  ],
+  [
+   2225,
+   2033,
+   2422,
+   2287,
+   2253
+  ],
+  [
+   749,
+   2059,
+   945,
+   2313,
+   2279
+  ],
+  [
+   2604,
+   2195,
+   2751,
+   2325,
+   2286
+  ],
+  [
+   1860,
+   2109,
+   2125,
+   2330,
+   2286
+  ],
+  [
+   105,
+   2088,
+   302,
+   2341,
+   2308
+  ],
+  [
+   1877,
+   2136,
+   2142,
+   2357,
+   2313
+  ],
+  [
+   -285,
+   2102,
+   -75,
+   2367,
+   2322
+  ],
+  [
+   4187,
+   2183,
+   4437,
+   2373,
+   2322
+  ],
+  [
+   3437,
+   2188,
+   3687,
+   2379,
+   2327
+  ],
+  [
+   2059,
+   2113,
+   2256,
+   2367,
+   2333
+  ],
+  [
+   909,
+   2121,
+   1218,
+   2403,
+   2352
+  ],
+  [
+   1143,
+   2199,
+   1429,
+   2424,
+   2356
+  ],
+  [
+   -55,
+   2237,
+   137,
+   2392,
+   2356
+  ],
+  [
+   2433,
+   2155,
+   2575,
+   2393,
+   2358
+  ],
+  [
+   1807,
+   2272,
+   1954,
+   2401,
+   2363
+  ],
+  [
+   1372,
+   2131,
+   1681,
+   2414,
+   2363
+  ],
+  [
+   -422,
+   2139,
+   -226,
+   2405,
+   2365
+  ],
+  [
+   3341,
+   2247,
+   3591,
+   2437,
+   2386
+  ],
+  [
+   275,
+   2267,
+   467,
+   2423,
+   2386
+  ],
+  [
+   3357,
+   2231,
+   3643,
+   2457,
+   2389
+  ],
+  [
+   2751,
+   2307,
+   2899,
+   2436,
+   2398
+  ],
+  [
+   2923,
+   2179,
+   3120,
+   2433,
+   2400
+  ],
+  [
+   -101,
+   2311,
+   47,
+   2440,
+   2401
+  ],
+  [
+   1556,
+   2181,
+   1896,
+   2462,
+   2403
+  ],
+  [
+   807,
+   2285,
+   999,
+   2441,
+   2405
+  ],
+  [
+   625,
+   2315,
+   773,
+   2444,
+   2405
+  ],
+  [
+   3081,
+   2181,
+   3277,
+   2446,
+   2406
+  ],
+  [
+   1289,
+   2268,
+   1539,
+   2459,
+   2407
+  ],
+  [
+   1590,
+   2250,
+   1876,
+   2475,
+   2407
+  ],
+  [
+   -353,
+   2251,
+   -67,
+   2476,
+   2408
+  ],
+  [
+   3559,
+   2236,
+   3823,
+   2457,
+   2413
+  ],
+  [
+   519,
+   2366,
+   677,
+   2444,
+   2414
+  ],
+  [
+   959,
+   2203,
+   1299,
+   2485,
+   2425
+  ],
+  [
+   1519,
+   2335,
+   1667,
+   2464,
+   2426
+  ],
+  [
+   -112,
+   2269,
+   174,
+   2495,
+   2427
+  ],
+  [
+   987,
+   2251,
+   1251,
+   2472,
+   2428
+  ]
+ ]
+}

@@ -1,0 +1,6098 @@
+{
+ "_doc": "Monstres et invocations. Stats TD dérivées des grades Rétro (monsters_fr) : hp ≈ PV grade 5 × facteur de carte, speed depuis les PM, res = [neutre, terre, feu, eau, air] du client, esquives PA/PM conservées (dodge_ap/dodge_mp). bounty = kamas. lives = vies retirées au Zaap. abilities = sorts Dofus transposés.",
+ "monsters": {
+  "moskito": {
+   "dofus": 61,
+   "gfx": 1572,
+   "name": "Moskito",
+   "family": "Monstres des Champs",
+   "role": "Rapide, volant",
+   "hp": 32,
+   "speed": 148.5,
+   "res": [
+    10,
+    10,
+    0,
+    0,
+    -10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 5,
+   "bounty": 6,
+   "lives": 1,
+   "flying": true,
+   "attack": {
+    "dmg": [
+     3.8,
+     5.7
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Insecte volant : passe au-dessus des invocations qui bloquent le chemin."
+  },
+  "tofu": {
+   "dofus": 98,
+   "gfx": 1558,
+   "name": "Tofu",
+   "family": "Tofus",
+   "role": "Rapide",
+   "hp": 40,
+   "speed": 132,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 6,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     3.8,
+     7.6
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Petit oiseau jaune très vif (10 PM dans Dofus)."
+  },
+  "larve_bleue": {
+   "dofus": 31,
+   "gfx": 1563,
+   "name": "Larve Bleue",
+   "family": "Larves",
+   "role": "Standard",
+   "hp": 70,
+   "speed": 68.2,
+   "res": [
+    5,
+    9,
+    9,
+    -5,
+    -5
+   ],
+   "dodge_ap": 9,
+   "dodge_mp": 7,
+   "bounty": 9,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     5.7,
+     9.5
+    ],
+    "rate": 0.7
+   },
+   "abilities": []
+  },
+  "larve_verte": {
+   "dofus": 34,
+   "gfx": 1568,
+   "name": "Larve Verte",
+   "family": "Larves",
+   "role": "Standard résistant",
+   "hp": 120,
+   "speed": 63.8,
+   "res": [
+    10,
+    9,
+    -6,
+    10,
+    14
+   ],
+   "dodge_ap": 9,
+   "dodge_mp": 8,
+   "bounty": 13,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     7.6,
+     11.4
+    ],
+    "rate": 0.7
+   },
+   "abilities": [
+    {
+     "type": "burrow",
+     "name": "Enfouissement",
+     "every": 12,
+     "dur": 1.6
+    }
+   ],
+   "traits": [],
+   "desc": " S'enfouit et ressort plus loin."
+  },
+  "larve_orange": {
+   "dofus": 46,
+   "gfx": 1567,
+   "name": "Larve Orange",
+   "family": "Larves",
+   "role": "Blindé",
+   "hp": 150,
+   "speed": 57.2,
+   "res": [
+    9,
+    -5,
+    -5,
+    14,
+    5
+   ],
+   "dodge_ap": 14,
+   "dodge_mp": 14,
+   "bounty": 16,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     13.3
+    ],
+    "rate": 0.7
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 216,
+     "name": "Carapace",
+     "every": 9,
+     "dur": 3,
+     "reduce_pct": 50
+    },
+    {
+     "type": "burrow",
+     "name": "Enfouissement",
+     "every": 12,
+     "dur": 1.6
+    }
+   ],
+   "desc": "Blindée ; s'enfouit et ressort plus loin.",
+   "traits": []
+  },
+  "pissenlit": {
+   "dofus": 79,
+   "gfx": 1560,
+   "name": "Pissenlit Diabolique",
+   "family": "Monstres des Champs",
+   "role": "Perturbe les bloqueurs",
+   "hp": 95,
+   "speed": 68.2,
+   "res": [
+    -5,
+    25,
+    -5,
+    -2,
+    10
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 11,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     7.6,
+     11.4
+    ],
+    "rate": 0.7,
+    "effects": [
+     {
+      "type": "slow_blocker",
+      "pct": 40,
+      "dur": 2
+     }
+    ]
+   },
+   "abilities": [],
+   "desc": "Herbe Folle : ralentit les invocations qu'il frappe."
+  },
+  "rose": {
+   "dofus": 78,
+   "gfx": 1561,
+   "name": "Rose Démoniaque",
+   "family": "Monstres des Champs",
+   "role": "Empoisonneuse",
+   "hp": 90,
+   "speed": 63.8,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 16,
+   "dodge_mp": 16,
+   "bounty": 11,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     5.7,
+     7.6
+    ],
+    "rate": 0.7,
+    "effects": [
+     {
+      "type": "poison_blocker",
+      "dps": 4,
+      "dur": 4
+     }
+    ]
+   },
+   "abilities": [],
+   "desc": "Empoisonnement : ses épines empoisonnent les bloqueurs."
+  },
+  "champ_champ": {
+   "dofus": 59,
+   "gfx": 1565,
+   "name": "Champ Champ",
+   "family": "Monstres des Champs",
+   "role": "Standard",
+   "hp": 105,
+   "speed": 66,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 1,
+   "dodge_mp": 5,
+   "bounty": 11,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     7.6,
+     11.4
+    ],
+    "rate": 0.7
+   },
+   "abilities": []
+  },
+  "tournesol": {
+   "dofus": 48,
+   "gfx": 1569,
+   "name": "Tournesol Sauvage",
+   "family": "Monstres des Champs",
+   "role": "Élite",
+   "hp": 320,
+   "speed": 50.6,
+   "res": [
+    10,
+    10,
+    -2,
+    15,
+    -3
+   ],
+   "dodge_ap": 14,
+   "dodge_mp": 14,
+   "bounty": 40,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     15.2,
+     22.8
+    ],
+    "rate": 0.56
+   },
+   "abilities": [],
+   "scale": 1.1
+  },
+  "tournesol_affame": {
+   "dofus": 799,
+   "gfx": 1459,
+   "name": "Tournesol Affamé",
+   "family": "Monstres des Champs",
+   "role": "Boss",
+   "hp": 1750,
+   "speed": 44,
+   "res": [
+    28,
+    28,
+    28,
+    -15,
+    -15
+   ],
+   "dodge_ap": 9,
+   "dodge_mp": 9,
+   "bounty": 300,
+   "lives": 10,
+   "boss": true,
+   "attack": {
+    "dmg": [
+     68.4,
+     91.2
+    ],
+    "rate": 0.49
+   },
+   "abilities": [
+    {
+     "type": "heal_allies",
+     "dofus_spell": 787,
+     "name": "Soin Feuillu",
+     "every": 7,
+     "radius": 260,
+     "heal_pct": 9
+    },
+    {
+     "type": "summon",
+     "dofus_spell": 791,
+     "name": "Appel des Champs",
+     "every": 14,
+     "creature": "pissenlit",
+     "count": 2
+    },
+    {
+     "type": "devour",
+     "dofus_spell": 792,
+     "name": "Goinfrage",
+     "every": 15,
+     "desc": "Dévore une invocation qui le bloque et regagne des PV."
+    }
+   ],
+   "scale": 1.81,
+   "desc": "Le gardien affamé des champs. Soigne les monstres proches et fait pousser des Pissenlits sur le chemin."
+  },
+  "boufton_blanc": {
+   "dofus": 134,
+   "gfx": 1570,
+   "name": "Boufton Blanc",
+   "family": "Bouftous",
+   "role": "Rapide, en troupeau",
+   "hp": 62,
+   "speed": 101.2,
+   "res": [
+    10,
+    5,
+    -1,
+    -1,
+    5
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 7,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     5.7,
+     7.6
+    ],
+    "rate": 0.77
+   },
+   "abilities": [],
+   "desc": "Agneau du berceau : court vite et arrive en troupeau."
+  },
+  "boufton_noir": {
+   "dofus": 149,
+   "gfx": 1571,
+   "name": "Boufton Noir",
+   "family": "Bouftous",
+   "role": "Rapide, fragile au feu et à l'eau",
+   "hp": 70,
+   "speed": 92.4,
+   "res": [
+    6,
+    -2,
+    -12,
+    -12,
+    10
+   ],
+   "dodge_ap": 12,
+   "dodge_mp": 18,
+   "bounty": 8,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     5.7,
+     9.5
+    ],
+    "rate": 0.77
+   },
+   "abilities": [],
+   "desc": "Laine noire, peu résistant au Feu et à l'Eau."
+  },
+  "arakne": {
+   "dofus": 52,
+   "gfx": 1564,
+   "name": "Arakne",
+   "family": "Araknes",
+   "role": "Très rapide",
+   "hp": 58,
+   "speed": 123.2,
+   "res": [
+    -2,
+    5,
+    5,
+    -1,
+    10
+   ],
+   "dodge_ap": 6,
+   "dodge_mp": 6,
+   "bounty": 7,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     3.8,
+     7.6
+    ],
+    "rate": 0.91
+   },
+   "abilities": [],
+   "desc": "Araignée des prés, 6 PM : file entre les tours."
+  },
+  "bouftou": {
+   "dofus": 36,
+   "gfx": 1566,
+   "name": "Bouftou",
+   "family": "Bouftous",
+   "role": "Résistant au Neutre",
+   "hp": 150,
+   "speed": 61.6,
+   "res": [
+    35,
+    0,
+    -7,
+    10,
+    -30
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 15,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     11.4,
+     17.1
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "split",
+     "creature": "boufton_blanc",
+     "count": 1
+    }
+   ],
+   "desc": "35 % de résistance Neutre, très faible à l'Air. Un Boufton s'en échappe à sa mort.",
+   "traits": []
+  },
+  "chef_guerre_bouftou": {
+   "dofus": 148,
+   "gfx": 1573,
+   "name": "Chef de Guerre Bouftou",
+   "family": "Bouftous",
+   "role": "Élite enragé",
+   "hp": 480,
+   "speed": 55,
+   "res": [
+    10,
+    10,
+    -2,
+    -2,
+    10
+   ],
+   "dodge_ap": 82,
+   "dodge_mp": 82,
+   "bounty": 60,
+   "lives": 2,
+   "scale": 1.1,
+   "attack": {
+    "dmg": [
+     19,
+     26.6
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "dofus_spell": 253,
+     "name": "Fureur du Bouftou",
+     "every": 12,
+     "dur": 4,
+     "speed_pct": 60,
+     "radius": 220,
+     "desc": "Enrage et entraîne les Bouftous proches : +60 % de vitesse pendant 4 s."
+    }
+   ],
+   "desc": "Mène le troupeau ; sa Fureur accélère les Bouftous autour de lui."
+  },
+  "bouftou_royal": {
+   "dofus": 147,
+   "gfx": 1574,
+   "name": "Bouftou Royal",
+   "family": "Bouftous",
+   "role": "Boss",
+   "hp": 2300,
+   "speed": 41.2,
+   "res": [
+    34,
+    18,
+    18,
+    23,
+    6
+   ],
+   "dodge_ap": 70,
+   "dodge_mp": 70,
+   "bounty": 450,
+   "lives": 10,
+   "boss": true,
+   "attack": {
+    "dmg": [
+     83.6,
+     114
+    ],
+    "rate": 0.49
+   },
+   "abilities": [
+    {
+     "type": "heal_allies",
+     "dofus_spell": 252,
+     "name": "Guérison Bouftou",
+     "every": 8,
+     "radius": 280,
+     "heal_pct": 10
+    },
+    {
+     "type": "charge",
+     "dofus_spell": 251,
+     "name": "Abolissement",
+     "every": 14,
+     "distance": 120,
+     "radius": 170,
+     "desc": "Charge en avant et écrase les invocations sur son passage."
+    }
+   ],
+   "desc": "Roi du berceau : se soigne avec son troupeau et charge en écrasant les invocations.",
+   "scale": 1.45
+  },
+  "crabe": {
+   "dofus": 63,
+   "gfx": 1009,
+   "name": "Crabe",
+   "family": "Pichons",
+   "role": "Rapide, en nombre",
+   "hp": 70,
+   "speed": 96.8,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 4,
+   "dodge_mp": 4,
+   "bounty": 6,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     5.7,
+     7.6
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Petit crabe des plages, arrive en bande."
+  },
+  "pichon_orange": {
+   "dofus": 920,
+   "gfx": 1488,
+   "name": "Pichon Orange",
+   "family": "Pichons",
+   "role": "Résiste au Feu",
+   "hp": 165,
+   "speed": 57.2,
+   "res": [
+    12,
+    -1,
+    50,
+    12,
+    -1
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 14,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     15.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Poisson des calanques : 50 % de résistance Feu (66 % dans le client), à varier les éléments."
+  },
+  "pichon_bleu": {
+   "dofus": 921,
+   "gfx": 1487,
+   "name": "Pichon Bleu",
+   "family": "Pichons",
+   "role": "Résiste au Eau",
+   "hp": 165,
+   "speed": 57.2,
+   "res": [
+    12,
+    -1,
+    -1,
+    50,
+    -1
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 14,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     15.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Poisson des calanques : 50 % de résistance Eau (66 % dans le client), à varier les éléments."
+  },
+  "pichon_blanc": {
+   "dofus": 922,
+   "gfx": 1485,
+   "name": "Pichon Blanc",
+   "family": "Pichons",
+   "role": "Résiste au Air",
+   "hp": 165,
+   "speed": 57.2,
+   "res": [
+    12,
+    -1,
+    -1,
+    12,
+    50
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 14,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     15.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Poisson des calanques : 50 % de résistance Air (66 % dans le client), à varier les éléments."
+  },
+  "pichon_vert": {
+   "dofus": 923,
+   "gfx": 1484,
+   "name": "Pichon Vert",
+   "family": "Pichons",
+   "role": "Résiste au Terre",
+   "hp": 165,
+   "speed": 57.2,
+   "res": [
+    12,
+    50,
+    -1,
+    12,
+    -1
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 14,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     15.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Poisson des calanques : 50 % de résistance Terre (66 % dans le client), à varier les éléments."
+  },
+  "etoile_mer": {
+   "dofus": 927,
+   "gfx": 1474,
+   "name": "Étoile de la Mer d'Asse",
+   "family": "Pichons",
+   "role": "Résistante",
+   "hp": 200,
+   "speed": 50.6,
+   "res": [
+    18,
+    18,
+    -1,
+    18,
+    -1
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 15,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     13.3
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Faible au Feu et à l'Air."
+  },
+  "mob_eponge": {
+   "dofus": 928,
+   "gfx": 1546,
+   "name": "Mob l'Éponge",
+   "family": "Monstres des plages",
+   "role": "Élite qui se régénère",
+   "hp": 520,
+   "speed": 48.4,
+   "res": [
+    14,
+    14,
+    -5,
+    14,
+    -5
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 55,
+   "lives": 2,
+   "scale": 1.05,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "regen",
+     "dofus_spell": 992,
+     "name": "Régénération Spontanée",
+     "every": 4,
+     "heal_pct": 7
+    },
+    {
+     "type": "split",
+     "creature": "crabe",
+     "count": 2
+    }
+   ],
+   "desc": "Se régénère ; libère des Crabes quand elle tombe.",
+   "traits": []
+  },
+  "pichon_kloune": {
+   "dofus": 924,
+   "gfx": 1483,
+   "name": "Pichon Kloune",
+   "family": "Pichons",
+   "role": "Élite résistant",
+   "hp": 480,
+   "speed": 63.8,
+   "res": [
+    26,
+    26,
+    26,
+    26,
+    26
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 50,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     19,
+     26.6
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "shield_allies",
+     "dofus_spell": 700,
+     "name": "Vague à Lame",
+     "every": 10,
+     "radius": 240,
+     "dur": 4,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Protège les monstres autour de lui (Vague à Lame).",
+   "traits": []
+  },
+  "raul_mops": {
+   "dofus": 926,
+   "gfx": 1481,
+   "name": "Raul Mops",
+   "family": "Monstres des plages",
+   "role": "Boss",
+   "hp": 2600,
+   "speed": 41.2,
+   "res": [
+    30,
+    -1,
+    30,
+    30,
+    -1
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 40,
+   "bounty": 500,
+   "lives": 10,
+   "boss": true,
+   "attack": {
+    "dmg": [
+     91.2,
+     121.6
+    ],
+    "rate": 0.49
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 993,
+     "name": "Appel du large",
+     "every": 13,
+     "creature": "crabe",
+     "count": 3
+    },
+    {
+     "type": "sand",
+     "dofus_spell": 988,
+     "name": "Dispersion sablée",
+     "every": 11,
+     "radius": 280,
+     "slow_pct": 45,
+     "dur": 4
+    }
+   ],
+   "desc": "Seigneur du Château Ensablé : appelle les crabes du large et aveugle les tours de sable. Faible à la Terre et à l'Air.",
+   "scale": 1.45
+  },
+  "sanglier": {
+   "dofus": 104,
+   "gfx": 1562,
+   "name": "Sanglier",
+   "family": "Monstres Forestiers",
+   "role": "Fonceur",
+   "hp": 250,
+   "speed": 77,
+   "res": [
+    0,
+    5,
+    0,
+    -5,
+    5
+   ],
+   "dodge_ap": 15,
+   "dodge_mp": 15,
+   "bounty": 18,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     13.3,
+     19
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "charge",
+     "dofus_spell": 204,
+     "name": "Embrochement",
+     "every": 9,
+     "distance": 110,
+     "radius": 120,
+     "crush": false
+    }
+   ],
+   "desc": "Charge de temps en temps sur quelques pas (Embrochement)."
+  },
+  "prespic": {
+   "dofus": 103,
+   "gfx": 1020,
+   "name": "Prespic",
+   "family": "Monstres Forestiers",
+   "role": "Très rapide, fragile",
+   "hp": 120,
+   "speed": 107.8,
+   "res": [
+    -5,
+    -5,
+    -15,
+    -11,
+    -12
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 11,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     7.6,
+     11.4
+    ],
+    "rate": 0.84
+   },
+   "abilities": [
+    {
+     "type": "steal",
+     "name": "Chapardage",
+     "every": 6,
+     "amount": 2
+    }
+   ],
+   "desc": "Hérisson chapardeur : vole des kamas tant qu'il est en vie.",
+   "traits": []
+  },
+  "arakne_agressive": {
+   "dofus": 255,
+   "gfx": 1564,
+   "name": "Arakne Agressive",
+   "family": "Araknes",
+   "role": "Rapide",
+   "hp": 105,
+   "speed": 114.4,
+   "res": [
+    5,
+    0,
+    5,
+    5,
+    -1
+   ],
+   "dodge_ap": 8,
+   "dodge_mp": 8,
+   "bounty": 9,
+   "lives": 1,
+   "scale": 1.1,
+   "attack": {
+    "dmg": [
+     7.6,
+     11.4
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Une Arakne plus coriace.",
+   "flying": false
+  },
+  "milimulou": {
+   "dofus": 159,
+   "gfx": 1107,
+   "name": "Milimulou",
+   "family": "Mulous",
+   "role": "Élite enragé",
+   "hp": 560,
+   "speed": 70.4,
+   "res": [
+    18,
+    0,
+    -5,
+    0,
+    0
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 60,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     20.9,
+     28.5
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "dofus_spell": 242,
+     "name": "Rage",
+     "every": 13,
+     "dur": 4,
+     "speed_pct": 55,
+     "radius": 200
+    }
+   ],
+   "desc": "Louveteau des bois : sa Rage accélère les monstres autour de lui."
+  },
+  "abraknyde": {
+   "dofus": 47,
+   "gfx": 1001,
+   "name": "Abraknyde",
+   "family": "Abraknydiens",
+   "role": "Boss",
+   "hp": 3000,
+   "speed": 35.8,
+   "res": [
+    20,
+    25,
+    -4,
+    25,
+    -4
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 550,
+   "lives": 10,
+   "boss": true,
+   "attack": {
+    "dmg": [
+     98.8,
+     129.2
+    ],
+    "rate": 0.42
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 214,
+     "name": "Invocation d'Arakne",
+     "every": 12,
+     "creature": "arakne_agressive",
+     "count": 2
+    },
+    {
+     "type": "regen",
+     "dofus_spell": 241,
+     "name": "Reconstitution",
+     "every": 10,
+     "heal_pct": 4
+    },
+    {
+     "type": "sand",
+     "dofus_spell": 585,
+     "name": "Sève Paralysante",
+     "every": 14,
+     "radius": 260,
+     "slow_pct": 40,
+     "dur": 4,
+     "label": "Englué !",
+     "color": "9bd36a"
+    }
+   ],
+   "desc": "Arbre ancien de la forêt : appelle des Araknes, se reconstitue et englue les tours de sève. Faible au Feu et à l'Air.",
+   "scale": 1.45
+  },
+  "scarafeuille_rouge": {
+   "dofus": 194,
+   "gfx": 1136,
+   "name": "Scarafeuille Rouge",
+   "family": "Scarafeuilles",
+   "role": "Résiste au Feu",
+   "hp": 240,
+   "speed": 55,
+   "res": [
+    25,
+    0,
+    60,
+    -40,
+    0
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 22,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 311,
+     "name": "Scarinvoc",
+     "every": 18,
+     "creature": "flammeche_feu",
+     "count": 1
+    }
+   ],
+   "desc": "60 % de résistance Feu (100 % dans le client), faible au Eau. Invoque des Flammèches."
+  },
+  "scarafeuille_bleu": {
+   "dofus": 198,
+   "gfx": 1135,
+   "name": "Scarafeuille Bleu",
+   "family": "Scarafeuilles",
+   "role": "Résiste au Eau",
+   "hp": 240,
+   "speed": 55,
+   "res": [
+    25,
+    0,
+    -40,
+    60,
+    0
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 22,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 311,
+     "name": "Scarinvoc",
+     "every": 18,
+     "creature": "flammeche_eau",
+     "count": 1
+    }
+   ],
+   "desc": "60 % de résistance Eau (100 % dans le client), faible au Feu. Invoque des Flammèches."
+  },
+  "scarafeuille_vert": {
+   "dofus": 240,
+   "gfx": 1137,
+   "name": "Scarafeuille Vert",
+   "family": "Scarafeuilles",
+   "role": "Résiste au Terre",
+   "hp": 240,
+   "speed": 55,
+   "res": [
+    25,
+    60,
+    0,
+    0,
+    -40
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 22,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 311,
+     "name": "Scarinvoc",
+     "every": 18,
+     "creature": "flammeche_terre",
+     "count": 1
+    }
+   ],
+   "desc": "60 % de résistance Terre (100 % dans le client), faible au Air. Invoque des Flammèches."
+  },
+  "scarafeuille_blanc": {
+   "dofus": 241,
+   "gfx": 1138,
+   "name": "Scarafeuille Blanc",
+   "family": "Scarafeuilles",
+   "role": "Résiste au Air",
+   "hp": 240,
+   "speed": 55,
+   "res": [
+    25,
+    -40,
+    0,
+    0,
+    60
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 22,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 311,
+     "name": "Scarinvoc",
+     "every": 18,
+     "creature": "flammeche_air",
+     "count": 1
+    }
+   ],
+   "desc": "60 % de résistance Air (100 % dans le client), faible au Terre. Invoque des Flammèches."
+  },
+  "flammeche_feu": {
+   "dofus": 242,
+   "gfx": 1145,
+   "name": "Flammèche Feu",
+   "family": "Scarafeuilles",
+   "role": "Rapide, fragile",
+   "hp": 45,
+   "speed": 101.2,
+   "res": [
+    60,
+    0,
+    60,
+    0,
+    0
+   ],
+   "dodge_ap": 5,
+   "dodge_mp": 5,
+   "bounty": 3,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     3.8,
+     7.6
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Petite flamme élémentaire invoquée par les Scarafeuilles."
+  },
+  "flammeche_eau": {
+   "dofus": 243,
+   "gfx": 1146,
+   "name": "Flammèche Eau",
+   "family": "Scarafeuilles",
+   "role": "Rapide, fragile",
+   "hp": 45,
+   "speed": 101.2,
+   "res": [
+    60,
+    0,
+    0,
+    60,
+    0
+   ],
+   "dodge_ap": 5,
+   "dodge_mp": 5,
+   "bounty": 3,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     3.8,
+     7.6
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Petite flamme élémentaire invoquée par les Scarafeuilles."
+  },
+  "flammeche_terre": {
+   "dofus": 244,
+   "gfx": 1147,
+   "name": "Flammèche Terre",
+   "family": "Scarafeuilles",
+   "role": "Rapide, fragile",
+   "hp": 45,
+   "speed": 101.2,
+   "res": [
+    60,
+    60,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 5,
+   "dodge_mp": 5,
+   "bounty": 3,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     3.8,
+     7.6
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Petite flamme élémentaire invoquée par les Scarafeuilles."
+  },
+  "flammeche_air": {
+   "dofus": 245,
+   "gfx": 1148,
+   "name": "Flammèche Air",
+   "family": "Scarafeuilles",
+   "role": "Rapide, fragile",
+   "hp": 45,
+   "speed": 101.2,
+   "res": [
+    60,
+    0,
+    0,
+    0,
+    60
+   ],
+   "dodge_ap": 5,
+   "dodge_mp": 5,
+   "bounty": 3,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     3.8,
+     7.6
+    ],
+    "rate": 0.84
+   },
+   "abilities": [],
+   "desc": "Petite flamme élémentaire invoquée par les Scarafeuilles."
+  },
+  "scarafeuille_immature": {
+   "dofus": 798,
+   "gfx": 1454,
+   "name": "Scarafeuille Immature",
+   "family": "Scarafeuilles",
+   "role": "Rapide",
+   "hp": 110,
+   "speed": 88,
+   "res": [
+    40,
+    -10,
+    -10,
+    -10,
+    -10
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 8,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     5.7,
+     9.5
+    ],
+    "rate": 0.77
+   },
+   "abilities": [],
+   "desc": "Jeune Scarafeuille, peu résistant."
+  },
+  "scarafeuille_noir": {
+   "dofus": 795,
+   "gfx": 1453,
+   "name": "Scarafeuille Noir",
+   "family": "Scarafeuilles",
+   "role": "Élite",
+   "hp": 520,
+   "speed": 61.6,
+   "res": [
+    50,
+    24,
+    24,
+    24,
+    24
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 40,
+   "bounty": 65,
+   "lives": 2,
+   "scale": 1.1,
+   "attack": {
+    "dmg": [
+     22.8,
+     30.4
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "dofus_spell": 244,
+     "name": "Immobilisation",
+     "every": 12,
+     "radius": 280,
+     "dur": 2.5,
+     "label": "Immobilisé !"
+    },
+    {
+     "type": "split",
+     "creature": "scarafeuille_immature",
+     "count": 2
+    }
+   ],
+   "desc": "Résiste à tout ; immobilise la tour la plus proche quelques secondes.",
+   "traits": []
+  },
+  "scarabosse_dore": {
+   "dofus": 797,
+   "gfx": 1455,
+   "name": "Scarabosse Doré",
+   "family": "Scarafeuilles",
+   "role": "Boss",
+   "hp": 3600,
+   "speed": 38.5,
+   "res": [
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 40,
+   "bounty": 600,
+   "lives": 10,
+   "boss": true,
+   "attack": {
+    "dmg": [
+     106.4,
+     136.8
+    ],
+    "rate": 0.42
+   },
+   "abilities": [
+    {
+     "type": "heal_allies",
+     "dofus_spell": 787,
+     "name": "Soin Feuillu",
+     "every": 8,
+     "radius": 280,
+     "heal_pct": 10
+    },
+    {
+     "type": "summon",
+     "dofus_spell": 790,
+     "name": "Naissance",
+     "every": 12,
+     "creature": "scarafeuille_immature",
+     "count": 2
+    }
+   ],
+   "desc": "Reine des Scarafeuilles : soigne sa colonie et fait éclore des Scarafeuilles Immatures.",
+   "scale": 1.45
+  },
+  "chevaucheur_karne": {
+   "dofus": 62,
+   "gfx": 1007,
+   "name": "Chevaucheur de Karne",
+   "family": "Gobelins",
+   "role": "Rapide",
+   "hp": 190,
+   "speed": 72.6,
+   "res": [
+    5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 15,
+   "dodge_mp": 15,
+   "bounty": 18,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "charge",
+     "name": "Galop",
+     "every": 12,
+     "distance": 110,
+     "radius": 120,
+     "desc": "Galope en avant et bouscule les invocations."
+    }
+   ],
+   "desc": "Gobelin monté sur un Karne : file sur le sentier et bouscule ce qui le bloque."
+  },
+  "gobelin": {
+   "dofus": 178,
+   "gfx": 1076,
+   "name": "Gobelin",
+   "family": "Gobelins",
+   "role": "Voleur",
+   "hp": 150,
+   "speed": 61.6,
+   "res": [
+    0,
+    0,
+    0,
+    8,
+    0
+   ],
+   "dodge_ap": 9,
+   "dodge_mp": 11,
+   "bounty": 14,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     11.4,
+     17.1
+    ],
+    "rate": 0.7
+   },
+   "abilities": [
+    {
+     "type": "steal",
+     "name": "Chapardage",
+     "every": 12,
+     "amount": 1
+    }
+   ],
+   "desc": "Chaparde des kamas tant qu'il est en vie."
+  },
+  "craqueboule": {
+   "dofus": 483,
+   "gfx": 1248,
+   "name": "Craqueboule",
+   "family": "Craqueleurs",
+   "role": "Résiste à tout",
+   "hp": 300,
+   "speed": 50.6,
+   "res": [
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 28,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 216,
+     "name": "Martèlement",
+     "every": 11,
+     "dur": 2.5,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Petite boule de roche : 22 % de résistance à tous les éléments, se referme sous les coups."
+  },
+  "craqueleur": {
+   "dofus": 106,
+   "gfx": 1008,
+   "name": "Craqueleur",
+   "family": "Craqueleurs",
+   "role": "Tank",
+   "hp": 620,
+   "speed": 33,
+   "res": [
+    6,
+    10,
+    6,
+    -6,
+    -16
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 59,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     26.6,
+     34.2
+    ],
+    "rate": 0.42
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 216,
+     "name": "Carapace",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 50
+    }
+   ],
+   "desc": "Colosse de pierre lent et coriace ; faible à l'Air et à l'Eau. Carapace : -50 % de dégâts 3 s."
+  },
+  "bwork": {
+   "dofus": 876,
+   "gfx": 1003,
+   "name": "Bwork",
+   "family": "Bworks",
+   "role": "Brute",
+   "hp": 380,
+   "speed": 48.4,
+   "res": [
+    5,
+    6,
+    5,
+    -12,
+    0
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 10,
+   "bounty": 36,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     24.7,
+     32.3
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Rage du Bwork",
+     "every": 14,
+     "dur": 4,
+     "speed_pct": 50,
+     "radius": 200,
+     "desc": "S'énerve et entraîne les monstres proches : +50 % de vitesse 4 s."
+    }
+   ],
+   "desc": "Brute de la montagne basse ; faible à l'Eau."
+  },
+  "bwork_mage": {
+   "dofus": 53,
+   "gfx": 1012,
+   "name": "Bwork Mage",
+   "family": "Bworks",
+   "role": "Soutien",
+   "hp": 260,
+   "speed": 48.4,
+   "res": [
+    0,
+    0,
+    5,
+    0,
+    0
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 25,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "shield_allies",
+     "name": "Protection Bwork",
+     "every": 11,
+     "radius": 220,
+     "dur": 4,
+     "reduce_pct": 35
+    }
+   ],
+   "desc": "Protège les monstres proches : -35 % de dégâts reçus 4 s."
+  },
+  "mega_craqueleur": {
+   "dofus": 295,
+   "gfx": 1152,
+   "name": "Méga Craqueleur",
+   "family": "Craqueleurs",
+   "role": "Mini-boss",
+   "hp": 1400,
+   "speed": 28.6,
+   "res": [
+    45,
+    30,
+    45,
+    -12,
+    35
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 133,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     45.6,
+     57
+    ],
+    "rate": 0.385
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 511,
+     "name": "Peau de Granite",
+     "every": 13,
+     "dur": 3,
+     "reduce_pct": 50
+    },
+    {
+     "type": "sand",
+     "dofus_spell": 512,
+     "name": "Pierre étourdissante",
+     "every": 12,
+     "radius": 240,
+     "slow_pct": 45,
+     "dur": 3,
+     "label": "Étourdi !",
+     "color": "c8b89a"
+    }
+   ],
+   "desc": "Géant de granite : sa Pierre étourdissante ralentit les tours proches ; faible à l'Eau."
+  },
+  "craqueleur_legendaire": {
+   "dofus": 669,
+   "gfx": 1358,
+   "name": "Craqueleur Légendaire",
+   "family": "Craqueleurs",
+   "role": "Boss",
+   "hp": 2600,
+   "speed": 33,
+   "res": [
+    40,
+    -16,
+    40,
+    45,
+    -21
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 49,
+   "bounty": 700,
+   "lives": 10,
+   "boss": true,
+   "attack": {
+    "dmg": [
+     114,
+     144.4
+    ],
+    "rate": 0.385
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 40,
+     "name": "Invocation Montagnarde",
+     "every": 22,
+     "creature": "craqueleur",
+     "count": 1
+    },
+    {
+     "type": "shield_allies",
+     "name": "Peau de Topaze",
+     "every": 16,
+     "radius": 260,
+     "dur": 4,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Maître des Pitons Rocheux : invoque des Craqueleurs et durcit la peau de ses alliés (Peau de Topaze) ; faible à la Terre et à l'Air.",
+   "scale": 1.45
+  },
+  "tofu_malefique": {
+   "dofus": 111,
+   "gfx": 1072,
+   "name": "Tofu Maléfique",
+   "family": "Monstres de la nuit",
+   "role": "Nuée",
+   "hp": 80,
+   "speed": 105.6,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 8,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     13.3
+    ],
+    "rate": 0.77
+   },
+   "abilities": [],
+   "desc": "Tofu noir de la nuit, très rapide, arrive en nuées."
+  },
+  "kwoan": {
+   "dofus": 154,
+   "gfx": 1081,
+   "name": "Kwoan",
+   "family": "Monstres de la nuit",
+   "role": "Perturbateur",
+   "hp": 190,
+   "speed": 63.8,
+   "res": [
+    19,
+    9,
+    0,
+    0,
+    -10
+   ],
+   "dodge_ap": 17,
+   "dodge_mp": 17,
+   "bounty": 18,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     13.3,
+     19
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "dofus_spell": 257,
+     "name": "Confusion Visuelle",
+     "every": 12,
+     "radius": 230,
+     "slow_pct": 40,
+     "dur": 3,
+     "label": "Confus !",
+     "color": "b48ad8"
+    }
+   ],
+   "desc": "Sa Confusion Visuelle trouble les tours proches : -40 % de cadence 3 s ; faible à l'Air."
+  },
+  "maitre_vampire": {
+   "dofus": 124,
+   "gfx": 1078,
+   "name": "Maître Vampire",
+   "family": "Monstres de la nuit",
+   "role": "Vampire",
+   "hp": 340,
+   "speed": 57.2,
+   "res": [
+    18,
+    18,
+    -10,
+    -10,
+    18
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 32,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "regen",
+     "dofus_spell": 236,
+     "name": "Vol de Vie",
+     "every": 6,
+     "heal_pct": 9
+    }
+   ],
+   "desc": "Se nourrit de ses victimes : regagne 9 % de ses PV (3 fois au plus) ; faible au Feu et à l'Eau."
+  },
+  "rib": {
+   "dofus": 108,
+   "gfx": 1068,
+   "name": "Rib",
+   "family": "Chafers",
+   "role": "Résistant",
+   "hp": 520,
+   "speed": 50.6,
+   "res": [
+    30,
+    30,
+    -2,
+    0,
+    30
+   ],
+   "dodge_ap": 18,
+   "dodge_mp": 18,
+   "bounty": 49,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "dofus_spell": 243,
+     "name": "Disruption",
+     "every": 13,
+     "radius": 250,
+     "dur": 2.5,
+     "label": "Disruption !"
+    }
+   ],
+   "desc": "Squelette cuirassé : 30 % Neutre, Terre et Air ; sa Disruption empêche les tours proches de lancer leurs sorts."
+  },
+  "chafer": {
+   "dofus": 54,
+   "gfx": 1014,
+   "name": "Chafer",
+   "family": "Chafers",
+   "role": "Squelette",
+   "hp": 360,
+   "speed": 55,
+   "res": [
+    0,
+    -10,
+    10,
+    0,
+    5
+   ],
+   "dodge_ap": 5,
+   "dodge_mp": 5,
+   "bounty": 34,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Squelette guerrier du cimetière ; faible à la Terre."
+  },
+  "chafer_invisible": {
+   "dofus": 110,
+   "gfx": 1047,
+   "name": "Chafer Invisible",
+   "family": "Chafers",
+   "role": "Furtif",
+   "hp": 400,
+   "speed": 57.2,
+   "res": [
+    10,
+    0,
+    0,
+    -10,
+    22
+   ],
+   "dodge_ap": 22,
+   "dodge_mp": 22,
+   "bounty": 38,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "burrow",
+     "dofus_spell": 309,
+     "name": "Camouflage",
+     "every": 11,
+     "dur": 2.0
+    }
+   ],
+   "desc": "Camouflage : devient invisible 2 s, les tours ne peuvent plus le viser."
+  },
+  "chafer_fantassin": {
+   "dofus": 396,
+   "gfx": 1188,
+   "name": "Chafer Fantassin",
+   "family": "Chafers",
+   "role": "Blindé",
+   "hp": 480,
+   "speed": 50.6,
+   "res": [
+    -5,
+    -5,
+    15,
+    0,
+    10
+   ],
+   "dodge_ap": 21,
+   "dodge_mp": 21,
+   "bounty": 46,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Bouclier",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Squelette en armure : se protège derrière son bouclier (-40 % de dégâts 3 s)."
+  },
+  "chafemal_bagarreur": {
+   "dofus": 2319,
+   "gfx": 1014,
+   "name": "Chafemal le Bagarreur",
+   "family": "Archi-monstres",
+   "role": "Mini-boss",
+   "hp": 1500,
+   "speed": 44,
+   "res": [
+    10,
+    0,
+    20,
+    10,
+    15
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 40,
+   "bounty": 142,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     38,
+     49.4
+    ],
+    "rate": 0.42
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Bagarre",
+     "every": 12,
+     "dur": 4,
+     "speed_pct": 50,
+     "radius": 220,
+     "desc": "Entraîne les Chafers proches : +50 % de vitesse 4 s."
+    }
+   ],
+   "desc": "Archi-monstre des Chafers : mène ses frères à la charge.",
+   "scale": 1.25
+  },
+  "chafrit_barbare": {
+   "dofus": 2422,
+   "gfx": 1048,
+   "name": "Chafrit le Barbare",
+   "family": "Archi-monstres",
+   "role": "Boss",
+   "hp": 2600,
+   "speed": 35.8,
+   "res": [
+    10,
+    25,
+    30,
+    15,
+    20
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 247,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     114,
+     144.4
+    ],
+    "rate": 0.385
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "dofus_spell": 651,
+     "name": "Frénésie",
+     "every": 14,
+     "dur": 4,
+     "speed_pct": 40,
+     "radius": 260
+    },
+    {
+     "type": "summon",
+     "name": "Réveil des morts",
+     "every": 16,
+     "creature": "chafer",
+     "count": 2
+    }
+   ],
+   "desc": "Chafer d'élite légendaire du cimetière : réveille des Chafers et galvanise les morts. Faible au Neutre.",
+   "boss": true,
+   "scale": 1.89
+  },
+  "champa_vert": {
+   "dofus": 652,
+   "gfx": 1335,
+   "name": "Champa Vert",
+   "family": "Champignons",
+   "role": "Esquive",
+   "hp": 260,
+   "speed": 63.8,
+   "res": [
+    30,
+    -5,
+    -5,
+    -5,
+    40
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 25,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "burrow",
+     "dofus_spell": 1123,
+     "name": "Téléportation du Champa",
+     "every": 15,
+     "dur": 1.2
+    }
+   ],
+   "desc": "Champignon des sous-bois : disparaît un instant (Téléportation) ; résiste un peu à l'Air."
+  },
+  "champa_rouge": {
+   "dofus": 653,
+   "gfx": 1335,
+   "name": "Champa Rouge",
+   "family": "Champignons",
+   "role": "Soigneur",
+   "hp": 260,
+   "speed": 57.2,
+   "res": [
+    45,
+    -5,
+    55,
+    -5,
+    -5
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 25,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "heal_allies",
+     "dofus_spell": 645,
+     "name": "Champsoin",
+     "every": 9,
+     "radius": 220,
+     "heal_pct": 7
+    }
+   ],
+   "desc": "Soigne les monstres proches (Champsoin) ; résiste au Feu."
+  },
+  "champa_marron": {
+   "dofus": 655,
+   "gfx": 1335,
+   "name": "Champa Marron",
+   "family": "Champignons",
+   "role": "Résistant",
+   "hp": 320,
+   "speed": 52.8,
+   "res": [
+    45,
+    55,
+    -5,
+    -5,
+    -5
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 30,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Champignon coriace : résiste à la Terre."
+  },
+  "abrakne": {
+   "dofus": 650,
+   "gfx": 1333,
+   "name": "Abrakne",
+   "family": "Abraknydiens",
+   "role": "Invocateur",
+   "hp": 480,
+   "speed": 55,
+   "res": [
+    18,
+    -12,
+    28,
+    -5,
+    14
+   ],
+   "dodge_ap": 22,
+   "dodge_mp": 22,
+   "bounty": 46,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.595
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 583,
+     "name": "Invocation de Champa",
+     "every": 20,
+     "creature": "champa_vert",
+     "count": 1
+    }
+   ],
+   "desc": "Arakne des Abraknydes : fait pousser des Champas Verts ; faible à la Terre."
+  },
+  "tronknyde": {
+   "dofus": 256,
+   "gfx": 1160,
+   "name": "Tronknyde",
+   "family": "Abraknydiens",
+   "role": "Blindé",
+   "hp": 520,
+   "speed": 44,
+   "res": [
+    17,
+    55,
+    -12,
+    60,
+    60
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 49,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     30.4
+    ],
+    "rate": 0.56
+   },
+   "abilities": [],
+   "desc": "Tronc vivant : très résistant à la Terre, l'Eau et l'Air ; faible au Feu."
+  },
+  "araknotron": {
+   "dofus": 917,
+   "gfx": 1337,
+   "name": "Araknotron",
+   "family": "Abraknydiens",
+   "role": "Bondisseur",
+   "hp": 560,
+   "speed": 50.6,
+   "res": [
+    18,
+    -15,
+    19,
+    -15,
+    19
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 53,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     26.6,
+     34.2
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "charge",
+     "dofus_spell": 142,
+     "name": "Bond",
+     "every": 12,
+     "distance": 120,
+     "radius": 140,
+     "desc": "Bondit en avant par-dessus ce qui le bloque."
+    }
+   ],
+   "desc": "Arakne géante faite de bois : bondit en avant ; faible à la Terre et à l'Eau."
+  },
+  "abraknyde_venerable": {
+   "dofus": 254,
+   "gfx": 1001,
+   "name": "Abraknyde Vénérable",
+   "family": "Abraknydiens",
+   "role": "Mini-boss",
+   "hp": 1600,
+   "speed": 33,
+   "res": [
+    28,
+    35,
+    6,
+    35,
+    6
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 40,
+   "bounty": 152,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     38,
+     49.4
+    ],
+    "rate": 0.42
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 316,
+     "name": "Invocation d'Arakne",
+     "every": 20,
+     "creature": "arakne_agressive",
+     "count": 1
+    },
+    {
+     "type": "regen",
+     "dofus_spell": 241,
+     "name": "Reconstitution",
+     "every": 10,
+     "heal_pct": 5
+    }
+   ],
+   "desc": "Vieil Abraknyde : invoque des Araknes et se reconstitue ; faible au Feu et à l'Air.",
+   "scale": 1.15
+  },
+  "abraknyde_ancestral": {
+   "dofus": 173,
+   "gfx": 1458,
+   "name": "Abraknyde Ancestral",
+   "family": "Abraknydiens",
+   "role": "Boss",
+   "hp": 2900,
+   "speed": 30.3,
+   "res": [
+    45,
+    45,
+    -5,
+    45,
+    -5
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 276,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     121.6,
+     152
+    ],
+    "rate": 0.385
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "dofus_spell": 466,
+     "name": "Invocation d'Arakne Majeure",
+     "every": 20,
+     "creature": "araknotron",
+     "count": 1
+    },
+    {
+     "type": "sand",
+     "dofus_spell": 240,
+     "name": "Branche Paralysante",
+     "every": 13,
+     "radius": 260,
+     "slow_pct": 45,
+     "dur": 3,
+     "label": "Paralysé !",
+     "color": "9bd36a"
+    },
+    {
+     "type": "regen",
+     "dofus_spell": 241,
+     "name": "Reconstitution",
+     "every": 12,
+     "heal_pct": 4
+    }
+   ],
+   "desc": "Gardien du Domaine Ancestral : ses branches paralysent les tours, il appelle des Araknotrons ; faible au Feu et à l'Air.",
+   "boss": true,
+   "scale": 1.45
+  },
+  "kolerat": {
+   "dofus": 300,
+   "gfx": 1085,
+   "name": "Kolérat",
+   "family": "Landes de Sidimote",
+   "role": "Nuée",
+   "hp": 110,
+   "speed": 88,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 10,
+   "bounty": 10,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     9.5,
+     13.3
+    ],
+    "rate": 0.77
+   },
+   "abilities": [],
+   "desc": "Rat de la lande, rapide, arrive en meutes."
+  },
+  "corbac": {
+   "dofus": 281,
+   "gfx": 1179,
+   "name": "Corbac",
+   "family": "Corbacs",
+   "role": "Volant",
+   "hp": 230,
+   "speed": 79.2,
+   "res": [
+    26,
+    -10,
+    26,
+    -10,
+    26
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 22,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     13.3,
+     19
+    ],
+    "rate": 0.7
+   },
+   "abilities": [],
+   "desc": "Corbeau de la lande : vole au-dessus des invocations ; faible à la Terre et à l'Eau.",
+   "flying": true
+  },
+  "croc_gland": {
+   "dofus": 299,
+   "gfx": 1201,
+   "name": "Croc Gland",
+   "family": "Landes de Sidimote",
+   "role": "Perturbateur",
+   "hp": 300,
+   "speed": 61.6,
+   "res": [
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   "dodge_ap": 15,
+   "dodge_mp": 15,
+   "bounty": 28,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "dofus_spell": 460,
+     "name": "Désenvoutement",
+     "every": 13,
+     "radius": 240,
+     "dur": 2.5,
+     "label": "Désenvoûté !"
+    }
+   ],
+   "desc": "Son Désenvoûtement empêche les tours proches de lancer leurs sorts."
+  },
+  "scorbute": {
+   "dofus": 298,
+   "gfx": 1198,
+   "name": "Scorbute",
+   "family": "Landes de Sidimote",
+   "role": "Empoisonneur",
+   "hp": 420,
+   "speed": 52.8,
+   "res": [
+    -5,
+    0,
+    14,
+    0,
+    0
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63,
+    "effects": [
+     {
+      "type": "poison_blocker",
+      "dps": 6,
+      "dur": 4
+     }
+    ]
+   },
+   "abilities": [],
+   "desc": "Son Poison du Scorbute ronge les invocations qui le bloquent."
+  },
+  "ouginak": {
+   "dofus": 301,
+   "gfx": 1196,
+   "name": "Ouginak",
+   "family": "Landes de Sidimote",
+   "role": "Meneur",
+   "hp": 640,
+   "speed": 50.6,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 61,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     26.6,
+     34.2
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "dofus_spell": 641,
+     "name": "Aboiement",
+     "every": 13,
+     "dur": 4,
+     "speed_pct": 45,
+     "radius": 230,
+     "desc": "Aboie et pousse la meute : +45 % de vitesse 4 s."
+    }
+   ],
+   "desc": "Chien-loup de la lande : son Aboiement accélère les monstres proches."
+  },
+  "mineur_sombre": {
+   "dofus": 118,
+   "gfx": 1073,
+   "name": "Mineur Sombre",
+   "family": "Bandits",
+   "role": "Voleur",
+   "hp": 240,
+   "speed": 57.2,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 15,
+   "dodge_mp": 15,
+   "bounty": 23,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "steal",
+     "dofus_spell": 70,
+     "name": "Arnaque",
+     "every": 10,
+     "amount": 2
+    }
+   ],
+   "desc": "Bandit de Brâkmar : son Arnaque vole des kamas."
+  },
+  "forgeron_sombre": {
+   "dofus": 119,
+   "gfx": 1074,
+   "name": "Forgeron Sombre",
+   "family": "Bandits",
+   "role": "Soutien",
+   "hp": 380,
+   "speed": 50.6,
+   "res": [
+    14,
+    21,
+    21,
+    -2,
+    -2
+   ],
+   "dodge_ap": 20,
+   "dodge_mp": 20,
+   "bounty": 36,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "shield_allies",
+     "dofus_spell": 227,
+     "name": "Protection Magique",
+     "every": 12,
+     "radius": 230,
+     "dur": 4,
+     "reduce_pct": 35
+    }
+   ],
+   "desc": "Protège les monstres proches (-35 % de dégâts 4 s) ; faible à l'Eau et à l'Air."
+  },
+  "scorpitene": {
+   "dofus": 2285,
+   "gfx": 1198,
+   "name": "Scorpitène l'Enflammé",
+   "family": "Archi-monstres",
+   "role": "Mini-boss",
+   "hp": 1500,
+   "speed": 39.6,
+   "res": [
+    5,
+    10,
+    24,
+    10,
+    10
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 40,
+   "bounty": 142,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     38,
+     49.4
+    ],
+    "rate": 0.42,
+    "effects": [
+     {
+      "type": "poison_blocker",
+      "dps": 10,
+      "dur": 5
+     }
+    ]
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Carapace",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 45
+    }
+   ],
+   "desc": "Archi-monstre des Scorbutes : poison virulent, carapace épaisse.",
+   "scale": 1.25
+  },
+  "ougaould": {
+   "dofus": 2589,
+   "gfx": 1196,
+   "name": "Ougaould le Parasite",
+   "family": "Archi-monstres",
+   "role": "Boss",
+   "hp": 2900,
+   "speed": 33,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 276,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     114,
+     144.4
+    ],
+    "rate": 0.385
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "dofus_spell": 641,
+     "name": "Aboiement",
+     "every": 12,
+     "dur": 4,
+     "speed_pct": 40,
+     "radius": 280
+    },
+    {
+     "type": "summon",
+     "name": "Appel de la meute",
+     "every": 20,
+     "creature": "ouginak",
+     "count": 1
+    },
+    {
+     "type": "silence",
+     "dofus_spell": 460,
+     "name": "Désenvoutement",
+     "every": 16,
+     "radius": 280,
+     "dur": 3,
+     "label": "Désenvoûté !"
+    }
+   ],
+   "desc": "Ouginak d'élite de la lande : appelle la meute, l'accélère et désenvoûte les tours.",
+   "boss": true,
+   "scale": 1.96
+  },
+  "crustorail_kouracao": {
+   "dofus": 1060,
+   "gfx": 1592,
+   "name": "Crustorail Kouraçao",
+   "family": "Plage de corail",
+   "role": "Carapace",
+   "hp": 420,
+   "speed": 48.4,
+   "res": [
+    13,
+    13,
+    -12,
+    38,
+    13
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.595
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 1031,
+     "name": "Protection de corail",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Crabe de corail : 38 % Eau, faible au Feu ; se protège sous sa carapace."
+  },
+  "crustorail_malibout": {
+   "dofus": 1061,
+   "gfx": 1594,
+   "name": "Crustorail Malibout",
+   "family": "Plage de corail",
+   "role": "Carapace",
+   "hp": 420,
+   "speed": 48.4,
+   "res": [
+    13,
+    38,
+    13,
+    13,
+    -12
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.595
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 1031,
+     "name": "Protection de corail",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Crabe de corail : 38 % Terre, faible à l'Air."
+  },
+  "crustorail_passaoh": {
+   "dofus": 1062,
+   "gfx": 1593,
+   "name": "Crustorail Passaoh",
+   "family": "Plage de corail",
+   "role": "Carapace",
+   "hp": 420,
+   "speed": 48.4,
+   "res": [
+    13,
+    13,
+    38,
+    -12,
+    13
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.595
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 1031,
+     "name": "Protection de corail",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Crabe de corail : 38 % Feu, faible à l'Eau."
+  },
+  "crustorail_morito": {
+   "dofus": 1063,
+   "gfx": 1595,
+   "name": "Crustorail Morito",
+   "family": "Plage de corail",
+   "role": "Carapace",
+   "hp": 420,
+   "speed": 48.4,
+   "res": [
+    13,
+    -12,
+    13,
+    13,
+    38
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.595
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "dofus_spell": 1031,
+     "name": "Protection de corail",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Crabe de corail : 38 % Air, faible à la Terre."
+  },
+  "palmifleur_kouracao": {
+   "dofus": 1064,
+   "gfx": 1604,
+   "name": "Palmifleur Kouraçao",
+   "family": "Plage de corail",
+   "role": "Soigneur",
+   "hp": 560,
+   "speed": 44,
+   "res": [
+    25,
+    -1,
+    -11,
+    30,
+    -1
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 53,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "heal_allies",
+     "dofus_spell": 1032,
+     "name": "Fleur des îles",
+     "every": 10,
+     "radius": 220,
+     "heal_pct": 6
+    }
+   ],
+   "desc": "Palmier fleuri : ses Fleurs des îles soignent les monstres proches ; faible au Feu."
+  },
+  "palmifleur_malibout": {
+   "dofus": 1065,
+   "gfx": 1603,
+   "name": "Palmifleur Malibout",
+   "family": "Plage de corail",
+   "role": "Soigneur",
+   "hp": 560,
+   "speed": 44,
+   "res": [
+    25,
+    30,
+    -1,
+    -1,
+    -11
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 25,
+   "bounty": 53,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "heal_allies",
+     "dofus_spell": 1032,
+     "name": "Fleur des îles",
+     "every": 10,
+     "radius": 220,
+     "heal_pct": 6
+    }
+   ],
+   "desc": "Palmier fleuri : soigne les monstres proches ; faible à l'Air."
+  },
+  "corailleur": {
+   "dofus": 1022,
+   "gfx": 1587,
+   "name": "Corailleur",
+   "family": "Plage de corail",
+   "role": "Mini-boss",
+   "hp": 1500,
+   "speed": 37.4,
+   "res": [
+    25,
+    33,
+    2,
+    3,
+    24
+   ],
+   "dodge_ap": 45,
+   "dodge_mp": 45,
+   "bounty": 142,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     41.8,
+     53.2
+    ],
+    "rate": 0.42
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "dofus_spell": 1025,
+     "name": "Coraillement",
+     "every": 12,
+     "radius": 250,
+     "slow_pct": 45,
+     "dur": 3,
+     "label": "Coraillé !",
+     "color": "f08a8a"
+    },
+    {
+     "type": "carapace",
+     "name": "Peau de corail",
+     "every": 14,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Gardien de la plage : son Coraillement ralentit les tours proches.",
+   "scale": 1.15
+  },
+  "corailleur_magistral": {
+   "dofus": 1027,
+   "gfx": 1617,
+   "name": "Corailleur Magistral",
+   "family": "Plage de corail",
+   "role": "Boss",
+   "hp": 3000,
+   "speed": 33,
+   "res": [
+    23,
+    -6,
+    13,
+    18,
+    -7
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 285,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     114,
+     144.4
+    ],
+    "rate": 0.385
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "dofus_spell": 1026,
+     "name": "Coraillement Magistral",
+     "every": 12,
+     "radius": 300,
+     "slow_pct": 50,
+     "dur": 3,
+     "label": "Coraillé !",
+     "color": "f08a8a"
+    },
+    {
+     "type": "summon",
+     "name": "Appel du récif",
+     "every": 20,
+     "creature": "crustorail_kouracao",
+     "count": 1
+    },
+    {
+     "type": "shield_allies",
+     "name": "Corail protecteur",
+     "every": 16,
+     "radius": 260,
+     "dur": 4,
+     "reduce_pct": 35
+    }
+   ],
+   "desc": "Maître du récif : son Coraillement Magistral ralentit les tours, il appelle des Crustorails ; faible à la Terre et à l'Air.",
+   "boss": true,
+   "scale": 1.45
+  },
+  "bambouto": {
+   "dofus": 524,
+   "gfx": 1285,
+   "name": "Bambouto",
+   "family": "Plantes de Pandala",
+   "role": "Nuée",
+   "hp": 150,
+   "speed": 83.6,
+   "res": [
+    5,
+    35,
+    -10,
+    0,
+    15
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 14,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     11.4,
+     15.2
+    ],
+    "rate": 0.7
+   },
+   "abilities": [],
+   "desc": "Pousse de bambou armée d'un bokken : vient en nombre ; résiste à la Terre, craint le Feu."
+  },
+  "bulbiflore": {
+   "dofus": 515,
+   "gfx": 1265,
+   "name": "Bulbiflore",
+   "family": "Plantes de Pandala",
+   "role": "Rapide",
+   "hp": 170,
+   "speed": 96.8,
+   "res": [
+    10,
+    25,
+    35,
+    0,
+    0
+   ],
+   "dodge_ap": 5,
+   "dodge_mp": 0,
+   "bounty": 15,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     11.4,
+     17.1
+    ],
+    "rate": 0.7
+   },
+   "abilities": [
+    {
+     "type": "regen",
+     "name": "Bulbation",
+     "every": 6,
+     "heal_pct": 6
+    }
+   ],
+   "desc": "Bulbe fleuri, vif : sa Bulbation le soigne en marchant ; résiste au Feu et à la Terre."
+  },
+  "bulbambou": {
+   "dofus": 548,
+   "gfx": 1267,
+   "name": "Bulbambou",
+   "family": "Plantes de Pandala",
+   "role": "Ligne",
+   "hp": 300,
+   "speed": 52.8,
+   "res": [
+    0,
+    28,
+    -12,
+    58,
+    18
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 28,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.595
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "name": "Agacement",
+     "every": 14,
+     "radius": 260,
+     "dur": 2.0,
+     "label": "Agacé !"
+    }
+   ],
+   "desc": "Bulbe de bambou : son Agacement fige une tour proche ; très résistant à l'Eau, faible au Feu."
+  },
+  "bulbuisson": {
+   "dofus": 518,
+   "gfx": 1266,
+   "name": "Bulbuisson",
+   "family": "Plantes de Pandala",
+   "role": "Blindé",
+   "hp": 380,
+   "speed": 61.6,
+   "res": [
+    100,
+    45,
+    15,
+    60,
+    70
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 42,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.56
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Ronces Agressives",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 35
+    }
+   ],
+   "desc": "Buisson de ronces : insensible au Neutre, très résistant à l'Air et à l'Eau ; seul le Feu l'entame bien."
+  },
+  "araknawa": {
+   "dofus": 520,
+   "gfx": 1002,
+   "colors": {
+    "1": 7251481,
+    "2": 16708032,
+    "3": 2511380
+   },
+   "name": "Araknawa",
+   "family": "Araknes",
+   "role": "Ligne",
+   "hp": 440,
+   "speed": 66,
+   "res": [
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "dodge_ap": 10,
+   "dodge_mp": 0,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     30.4
+    ],
+    "rate": 0.63,
+    "effects": [
+     {
+      "type": "poison_blocker",
+      "dps": 8,
+      "dur": 4
+     }
+    ]
+   },
+   "abilities": [],
+   "desc": "Arakne de Pandala : résiste à tout (30 %), son Empoisonnement ronge les invocations qui la bloquent."
+  },
+  "cooleuvre": {
+   "dofus": 522,
+   "gfx": 1013,
+   "colors": {
+    "1": 1201170,
+    "2": 8371010
+   },
+   "name": "Cooleuvre",
+   "family": "Plantes de Pandala",
+   "role": "Fuyard",
+   "hp": 620,
+   "speed": 96.8,
+   "res": [
+    50,
+    -50,
+    -50,
+    -50,
+    -50
+   ],
+   "dodge_ap": 1,
+   "dodge_mp": 10,
+   "bounty": 60,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     26.6
+    ],
+    "rate": 0.7
+   },
+   "abilities": [
+    {
+     "type": "burrow",
+     "name": "Dissimulation",
+     "every": 12,
+     "dur": 1.2
+    }
+   ],
+   "desc": "Serpent rapide qui se dissimule ; tous les éléments le blessent fortement, le Neutre à moitié."
+  },
+  "bambouto_sacre": {
+   "dofus": 546,
+   "gfx": 1286,
+   "name": "Bambouto Sacré",
+   "family": "Plantes de Pandala",
+   "role": "Mini-boss",
+   "hp": 1900,
+   "speed": 37.4,
+   "res": [
+    5,
+    -50,
+    -50,
+    -50,
+    -50
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 38,
+   "bounty": 160,
+   "lives": 3,
+   "scale": 1.2,
+   "attack": {
+    "dmg": [
+     41.8,
+     53.2
+    ],
+    "rate": 0.42
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Invocation Bambouto",
+     "every": 20,
+     "creature": "bambouto",
+     "count": 1
+    },
+    {
+     "type": "fury",
+     "name": "Shinai",
+     "every": 14,
+     "dur": 3.5,
+     "speed_pct": 45,
+     "radius": 230
+    }
+   ],
+   "desc": "Grand bambou sacré : appelle un Bambouto de temps à autre et lance la troupe en avant ; tous les éléments le blessent fortement."
+  },
+  "bulbig": {
+   "dofus": 519,
+   "gfx": 1273,
+   "name": "Bulbig",
+   "family": "Plantes de Pandala",
+   "role": "Boss",
+   "hp": 3200,
+   "speed": 33,
+   "res": [
+    23,
+    58,
+    23,
+    23,
+    -5
+   ],
+   "dodge_ap": 58,
+   "dodge_mp": 75,
+   "bounty": 300,
+   "lives": 10,
+   "boss": true,
+   "attack": {
+    "dmg": [
+     114,
+     144.4
+    ],
+    "rate": 0.385
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Bulvocation",
+     "every": 20,
+     "creature": "bulbiflore",
+     "count": 1
+    },
+    {
+     "type": "sand",
+     "name": "Bultombe",
+     "every": 13,
+     "radius": 300,
+     "slow_pct": 45,
+     "dur": 3,
+     "label": "Enseveli !",
+     "color": "9bd36a"
+    },
+    {
+     "type": "regen",
+     "name": "Bulbation",
+     "every": 8,
+     "heal_pct": 3
+    }
+   ],
+   "desc": "Maître du Donjon des Bulbes : sa Bulvocation fait pousser des Bulbiflores, sa Bultombe ensevelit les tours ; très résistant à la Terre, faible à l'Air.",
+   "scale": 1.45
+  },
+  "kitsou_nakwa": {
+   "dofus": 523,
+   "gfx": 1271,
+   "name": "Kitsou Nakwa",
+   "family": "Kitsous",
+   "role": "Nuée",
+   "hp": 170,
+   "speed": 77,
+   "res": [
+    25,
+    25,
+    -10,
+    100,
+    15
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 22,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Renard d'eau : insensible à l'Eau, craint le Feu ; vient en nombre."
+  },
+  "kitsou_nae": {
+   "dofus": 531,
+   "gfx": 1268,
+   "name": "Kitsou Nae",
+   "family": "Kitsous",
+   "role": "Rapide",
+   "hp": 230,
+   "speed": 88,
+   "res": [
+    25,
+    25,
+    -10,
+    15,
+    100
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 30,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "burrow",
+     "name": "Illusion spectrale Nae",
+     "every": 10,
+     "dur": 1.4
+    }
+   ],
+   "desc": "Renard d'air, vif : insensible à l'Air ; son Illusion spectrale le dérobe aux tours."
+  },
+  "kitsou_nere": {
+   "dofus": 530,
+   "gfx": 1270,
+   "name": "Kitsou Nere",
+   "family": "Kitsous",
+   "role": "Blindé",
+   "hp": 420,
+   "speed": 66,
+   "res": [
+    25,
+    100,
+    -10,
+    15,
+    15
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 53,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     24.7,
+     32.3
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Ruse du Kitsoune",
+     "every": 11,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Renard de terre, trapu : insensible à la Terre ; sa Ruse réduit les dégâts reçus."
+  },
+  "kitsou_nufeu": {
+   "dofus": 532,
+   "gfx": 1269,
+   "name": "Kitsou Nufeu",
+   "family": "Kitsous",
+   "role": "Ligne",
+   "hp": 340,
+   "speed": 77,
+   "res": [
+    25,
+    25,
+    100,
+    -10,
+    15
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 44,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "name": "Kitsnition",
+     "every": 12,
+     "radius": 250,
+     "slow_pct": 35,
+     "dur": 3,
+     "label": "Embrasé !",
+     "color": "f08a3c"
+    }
+   ],
+   "desc": "Renard de feu : insensible au Feu, craint l'Eau ; sa Kitsnition ralentit la cadence des tours proches."
+  },
+  "tanuki_chan": {
+   "dofus": 569,
+   "gfx": 1284,
+   "name": "Tanuki Chan",
+   "family": "Kitsous",
+   "role": "Invoqué",
+   "hp": 200,
+   "speed": 66,
+   "res": [
+    20,
+    20,
+    80,
+    -10,
+    20
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 24,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Petit tanuki appelé par Tanukouï San ; craint l'Eau.",
+   "colors": {
+    "1": 15466496
+   }
+  },
+  "kitsoufre": {
+   "dofus": 2512,
+   "gfx": 1269,
+   "name": "Kitsoufre l'Explosif",
+   "family": "Archi-monstres",
+   "role": "Mini-boss",
+   "hp": 2000,
+   "speed": 57.2,
+   "res": [
+    35,
+    35,
+    100,
+    0,
+    25
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 30,
+   "bounty": 295,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     74.1,
+     96.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Ruse du Kitsoune",
+     "every": 14,
+     "dur": 3.5,
+     "speed_pct": 45,
+     "radius": 240
+    },
+    {
+     "type": "sand",
+     "name": "Kitsnition",
+     "every": 11,
+     "radius": 280,
+     "slow_pct": 40,
+     "dur": 3,
+     "label": "Embrasé !",
+     "color": "f08a3c"
+    }
+   ],
+   "desc": "Archi-monstre des Kitsous Nufeu : entraîne les renards et embrase les tours ; insensible au Feu.",
+   "scale": 1.3
+  },
+  "tanukoui_san": {
+   "dofus": 568,
+   "gfx": 1283,
+   "name": "Tanukouï San",
+   "family": "Kitsous",
+   "role": "Boss",
+   "hp": 3400,
+   "speed": 33,
+   "res": [
+    20,
+    20,
+    20,
+    20,
+    -9
+   ],
+   "dodge_ap": 50,
+   "dodge_mp": 60,
+   "bounty": 357,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     239.4,
+     311.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Tanushi",
+     "every": 17,
+     "creature": "tanuki_chan",
+     "count": 2
+    },
+    {
+     "type": "silence",
+     "name": "Phéromone",
+     "every": 13,
+     "radius": 300,
+     "dur": 2.5,
+     "label": "Charmé !"
+    },
+    {
+     "type": "charge",
+     "name": "Tanukick",
+     "every": 15,
+     "distance": 130,
+     "radius": 180
+    }
+   ],
+   "desc": "Maître du Donjon des Kitsounes : appelle ses Tanuki Chan, charme les tours avec sa Phéromone et balaie les invocations ; faible à l'Air.",
+   "boss": true,
+   "scale": 1.67
+  },
+  "chiendent": {
+   "dofus": 1076,
+   "gfx": 1612,
+   "name": "Chiendent",
+   "family": "Plantes de la jungle",
+   "role": "Nuée",
+   "hp": 180,
+   "speed": 77,
+   "res": [
+    10,
+    35,
+    -20,
+    9,
+    -10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 16,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Herbe à crocs, en meute : résiste à la Terre, craint le Feu."
+  },
+  "nerbe": {
+   "dofus": 1074,
+   "gfx": 1613,
+   "name": "Nerbe",
+   "family": "Plantes de la jungle",
+   "role": "Ligne",
+   "hp": 300,
+   "speed": 57.2,
+   "res": [
+    30,
+    5,
+    -22,
+    3,
+    25
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 28,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "regen",
+     "name": "Mauvaise Herbe",
+     "every": 6,
+     "heal_pct": 6
+    }
+   ],
+   "desc": "Mauvaise herbe qui repousse : se soigne en marchant ; craint le Feu."
+  },
+  "brouture": {
+   "dofus": 1073,
+   "gfx": 1614,
+   "name": "Brouture",
+   "family": "Plantes de la jungle",
+   "role": "Soigneur",
+   "hp": 360,
+   "speed": 57.2,
+   "res": [
+    -10,
+    -34,
+    9,
+    36,
+    10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 32,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     30.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "heal_allies",
+     "name": "Sève nourrissante",
+     "every": 8,
+     "radius": 260,
+     "heal_pct": 8
+    }
+   ],
+   "desc": "Sa Sève nourrissante soigne les plantes proches ; très faible à la Terre."
+  },
+  "floribonde": {
+   "dofus": 1029,
+   "gfx": 1615,
+   "name": "Floribonde",
+   "family": "Plantes de la jungle",
+   "role": "Perturbateur",
+   "hp": 360,
+   "speed": 66,
+   "res": [
+    10,
+    25,
+    10,
+    -30,
+    -5
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 32,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     24.7,
+     32.3
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "name": "Pistil ensorcelé",
+     "every": 13,
+     "radius": 260,
+     "dur": 2.2,
+     "label": "Ensorcelé !"
+    }
+   ],
+   "desc": "Fleur carnassière : son Pistil ensorcelé fige les tours proches ; faible à l'Eau."
+  },
+  "fecorce": {
+   "dofus": 1075,
+   "gfx": 1611,
+   "name": "Fécorce",
+   "family": "Plantes de la jungle",
+   "role": "Blindé",
+   "hp": 450,
+   "speed": 66,
+   "res": [
+    15,
+    8,
+    30,
+    40,
+    -7
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 47,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     28.5,
+     38
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Écorce Malsaine",
+     "every": 10,
+     "dur": 3,
+     "reduce_pct": 45
+    }
+   ],
+   "desc": "Écorce vivante : son Écorce Malsaine la protège ; résiste à l'Eau et au Feu, faible à l'Air."
+  },
+  "bitouf_sombre": {
+   "dofus": 1041,
+   "gfx": 1638,
+   "name": "Bitouf Sombre",
+   "family": "Plantes de la jungle",
+   "role": "Volant",
+   "hp": 300,
+   "speed": 101.2,
+   "res": [
+    5,
+    5,
+    5,
+    -33,
+    25
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 26,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Oiseau de la jungle, très rapide : vole au-dessus des invocations ; faible à l'Eau.",
+   "flying": true
+  },
+  "floanna": {
+   "dofus": 2565,
+   "gfx": 1615,
+   "name": "Floanna la Blonde",
+   "family": "Archi-monstres",
+   "role": "Mini-boss",
+   "hp": 2200,
+   "speed": 48.4,
+   "res": [
+    20,
+    35,
+    20,
+    -20,
+    5
+   ],
+   "dodge_ap": 25,
+   "dodge_mp": 30,
+   "bounty": 215,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     81.7,
+     106.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "name": "Pistil ensorcelé",
+     "every": 11,
+     "radius": 300,
+     "dur": 2.5,
+     "label": "Ensorcelé !"
+    },
+    {
+     "type": "heal_allies",
+     "name": "Étamines libertines",
+     "every": 9,
+     "radius": 280,
+     "heal_pct": 7
+    }
+   ],
+   "desc": "Archi-monstre des Floribondes : ensorcelle les tours et soigne les plantes ; faible à l'Eau.",
+   "scale": 1.3
+  },
+  "abrakleur_sombre": {
+   "dofus": 1077,
+   "gfx": 1599,
+   "name": "Abrakleur Sombre",
+   "family": "Plantes de la jungle",
+   "role": "Boss",
+   "hp": 3700,
+   "speed": 33,
+   "res": [
+    1,
+    1,
+    1,
+    -19,
+    19
+   ],
+   "dodge_ap": 55,
+   "dodge_mp": 60,
+   "bounty": 320,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     258.4,
+     334.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Plantage",
+     "every": 18,
+     "creature": "chiendent",
+     "count": 3
+    },
+    {
+     "type": "sand",
+     "name": "Écorce putride",
+     "every": 13,
+     "radius": 300,
+     "slow_pct": 45,
+     "dur": 3,
+     "label": "Putréfié !",
+     "color": "7a9a3a"
+    },
+    {
+     "type": "regen",
+     "name": "Nervure",
+     "every": 8,
+     "heal_pct": 3
+    }
+   ],
+   "desc": "Arbre noir de la Jungle Obscure : plante des Chiendents, empeste les tours et se régénère ; faible à l'Eau.",
+   "boss": true,
+   "scale": 1.74
+  },
+  "vampire": {
+   "dofus": 127,
+   "gfx": 1077,
+   "name": "Vampire",
+   "family": "Monstres de la nuit",
+   "role": "Nuée",
+   "hp": 150,
+   "speed": 66,
+   "res": [
+    14,
+    14,
+    -10,
+    -10,
+    10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 13,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     17.1,
+     22.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "regen",
+     "name": "Vol de Vie",
+     "every": 7,
+     "heal_pct": 7
+    }
+   ],
+   "desc": "Vampire des cryptes : son Vol de Vie le soigne ; faible au Feu et à l'Eau."
+  },
+  "chafer_lancier": {
+   "dofus": 290,
+   "gfx": 1189,
+   "name": "Chafer Lancier",
+   "family": "Chafers",
+   "role": "Ligne",
+   "hp": 320,
+   "speed": 66,
+   "res": [
+    15,
+    15,
+    20,
+    20,
+    0
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 32,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     24.7,
+     32.3
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "charge",
+     "name": "Empalement",
+     "every": 14,
+     "distance": 110,
+     "radius": 160
+    }
+   ],
+   "desc": "Squelette à la lance : son Empalement transperce les invocations ; faible à l'Air."
+  },
+  "chafer_archer": {
+   "dofus": 291,
+   "gfx": 1190,
+   "name": "Chafer Archer",
+   "family": "Chafers",
+   "role": "Perturbateur",
+   "hp": 260,
+   "speed": 66,
+   "res": [
+    -5,
+    0,
+    15,
+    10,
+    20
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 24,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "name": "Flèche d'huile",
+     "every": 12,
+     "radius": 250,
+     "slow_pct": 35,
+     "dur": 3,
+     "label": "Englué !",
+     "color": "8a7a4a"
+    }
+   ],
+   "desc": "Squelette archer : sa Flèche d'huile englue les tours proches ; faible au Neutre."
+  },
+  "chafer_elite": {
+   "dofus": 292,
+   "gfx": 1048,
+   "name": "Chafer d'élite",
+   "family": "Chafers",
+   "role": "Blindé",
+   "hp": 390,
+   "speed": 77,
+   "res": [
+    0,
+    15,
+    20,
+    5,
+    10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 37,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     28.5,
+     36.1
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Frénésie",
+     "every": 13,
+     "dur": 3.5,
+     "speed_pct": 40,
+     "radius": 230
+    }
+   ],
+   "desc": "L'élite des Chafers : sa Frénésie entraîne les morts proches."
+  },
+  "fantome_ardent": {
+   "dofus": 378,
+   "gfx": 1193,
+   "name": "Fantôme Ardent",
+   "family": "Fantômes",
+   "role": "Résistant",
+   "hp": 280,
+   "speed": 48.4,
+   "res": [
+    0,
+    100,
+    0,
+    100,
+    0
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     30.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Renvoi de Sort",
+     "every": 12,
+     "dur": 2.5,
+     "reduce_pct": 50
+    }
+   ],
+   "desc": "Âme d'un Iop torturé : insensible à la Terre et à l'Eau."
+  },
+  "fantome_brave": {
+   "dofus": 379,
+   "gfx": 1195,
+   "name": "Fantôme Brave",
+   "family": "Fantômes",
+   "role": "Résistant",
+   "hp": 270,
+   "speed": 48.4,
+   "res": [
+    10,
+    0,
+    100,
+    0,
+    100
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 40,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     30.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "name": "Désenvoûtement",
+     "every": 14,
+     "radius": 250,
+     "dur": 2.2,
+     "label": "Désenvoûté !"
+    }
+   ],
+   "desc": "Âme d'un Crâ torturé : insensible au Feu et à l'Air ; son Désenvoûtement fige les tours."
+  },
+  "fantome_arepo": {
+   "dofus": 380,
+   "gfx": 1194,
+   "name": "Fantôme Arepo",
+   "family": "Fantômes",
+   "role": "Invocateur",
+   "hp": 260,
+   "speed": 48.4,
+   "res": [
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 45,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     28.5
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Corbeau",
+     "every": 20,
+     "creature": "corbac",
+     "count": 1
+    }
+   ],
+   "desc": "Âme d'un Osamodas torturé : résiste à tout (50 %) et appelle des Corbacs."
+  },
+  "qil_bil": {
+   "dofus": 481,
+   "gfx": 1250,
+   "name": "Qil Bil",
+   "family": "Monstres de la nuit",
+   "role": "Mini-boss",
+   "hp": 2300,
+   "speed": 57.2,
+   "res": [
+    10,
+    12,
+    10,
+    -24,
+    0
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 200,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     83.6,
+     110.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Rage",
+     "every": 13,
+     "dur": 4,
+     "speed_pct": 50,
+     "radius": 250
+    },
+    {
+     "type": "charge",
+     "name": "Éventration",
+     "every": 15,
+     "distance": 120,
+     "radius": 170
+    }
+   ],
+   "desc": "Le bourreau des Torturés : sa Rage emporte les morts, son Éventration fauche les invocations ; faible à l'Eau.",
+   "scale": 1.25
+  },
+  "jorbak": {
+   "dofus": 2772,
+   "gfx": 8038,
+   "name": "Jorbak",
+   "family": "Boss",
+   "role": "Boss",
+   "hp": 4000,
+   "speed": 33,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 343,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     277.4,
+     361
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "steal",
+     "name": "Kleptomanie psychopathe",
+     "every": 7,
+     "amount": 6
+    },
+    {
+     "type": "summon",
+     "name": "La pelle du large",
+     "every": 18,
+     "creature": "chafer_lancier",
+     "count": 2
+    },
+    {
+     "type": "carapace",
+     "name": "La pierre philosophale",
+     "every": 14,
+     "dur": 3.5,
+     "reduce_pct": 50
+    }
+   ],
+   "desc": "Le fossoyeur : vole vos kamas, déterre des Chafers Lanciers et se pétrifie ; aucune résistance, aucune faiblesse.",
+   "boss": true,
+   "scale": 1.67,
+   "colors": {
+    "1": 9687236,
+    "2": 13037792,
+    "3": 13822951
+   }
+  },
+  "leopardo": {
+   "dofus": 535,
+   "gfx": 1278,
+   "name": "Léopardo",
+   "family": "Meute du Péki Garou",
+   "role": "Rapide",
+   "hp": 300,
+   "speed": 88,
+   "res": [
+    -9,
+    -9,
+    -9,
+    -9,
+    -9
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 23,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     20.9,
+     26.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Motivation",
+     "every": 12,
+     "dur": 3,
+     "speed_pct": 40,
+     "radius": 220
+    }
+   ],
+   "desc": "Fauve de la meute du Péki Garou : faible à tout, mais sa Motivation emporte les autres.",
+   "colors": {
+    "1": 15928086
+   }
+  },
+  "pandikaze": {
+   "dofus": 566,
+   "gfx": 1260,
+   "name": "Pandikaze",
+   "family": "Meute du Péki Garou",
+   "role": "Nuée",
+   "hp": 240,
+   "speed": 66,
+   "res": [
+    20,
+    18,
+    -20,
+    -9,
+    90
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 25,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "charge",
+     "name": "Banzaï",
+     "every": 13,
+     "distance": 120,
+     "radius": 150
+    }
+   ],
+   "desc": "Pandawa fanatique rallié à la meute : son Banzaï balaie les invocations ; presque insensible à l'Air, craint le Feu."
+  },
+  "peki_garou": {
+   "dofus": 2891,
+   "gfx": 1478,
+   "name": "Péki Garou",
+   "family": "Boss",
+   "role": "Boss",
+   "hp": 4400,
+   "speed": 35.8,
+   "res": [
+    0,
+    15,
+    15,
+    15,
+    15
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 50,
+   "bounty": 412,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     300.2,
+     391.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Appel de la Meute",
+     "every": 16,
+     "creature": "leopardo",
+     "count": 2
+    },
+    {
+     "type": "fury",
+     "name": "Cercle Lunaire",
+     "every": 14,
+     "dur": 4,
+     "speed_pct": 45,
+     "radius": 300
+    },
+    {
+     "type": "burrow",
+     "name": "Éclipse",
+     "every": 17,
+     "dur": 1.8
+    }
+   ],
+   "desc": "La bête de la pleine lune : appelle sa meute, l'enrage sous le Cercle Lunaire et disparaît dans l'Éclipse ; faible au Neutre.",
+   "boss": true,
+   "scale": 1.81
+  },
+  "fantome_tanuki": {
+   "dofus": 590,
+   "gfx": 1293,
+   "name": "Fantôme Tanuki Chan",
+   "family": "Fantômes de Pandala",
+   "role": "Nuée",
+   "hp": 160,
+   "speed": 77,
+   "res": [
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 16,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Petit spectre en nuée : insensible au Neutre."
+  },
+  "fantome_pandikaze": {
+   "dofus": 583,
+   "gfx": 1287,
+   "name": "Fantôme Pandikaze",
+   "family": "Fantômes de Pandala",
+   "role": "Ligne",
+   "hp": 300,
+   "speed": 57.2,
+   "res": [
+    80,
+    20,
+    1,
+    -9,
+    20
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 32,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     24.7,
+     32.3
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "charge",
+     "name": "Banzaï",
+     "every": 13,
+     "distance": 120,
+     "radius": 150
+    }
+   ],
+   "desc": "Spectre de Pandikaze : presque insensible au Neutre ; son Banzaï balaie les invocations."
+  },
+  "fantome_leopardo": {
+   "dofus": 586,
+   "gfx": 1290,
+   "name": "Fantôme Léopardo",
+   "family": "Fantômes de Pandala",
+   "role": "Rapide",
+   "hp": 330,
+   "speed": 88,
+   "res": [
+    15,
+    25,
+    10,
+    -15,
+    20
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 31,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     24.7,
+     34.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Motivation",
+     "every": 12,
+     "dur": 3,
+     "speed_pct": 40,
+     "radius": 220
+    }
+   ],
+   "desc": "Spectre de fauve, rapide : sa Motivation emporte les fantômes ; faible à l'Eau."
+  },
+  "fantome_pandule": {
+   "dofus": 589,
+   "gfx": 1294,
+   "name": "Fantôme Pandule",
+   "family": "Fantômes de Pandala",
+   "role": "Perturbateur",
+   "hp": 310,
+   "speed": 66,
+   "res": [
+    20,
+    5,
+    -9,
+    5,
+    5
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 26,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     28.5,
+     36.1
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "name": "Sablier de Xélor",
+     "every": 11,
+     "radius": 280,
+     "slow_pct": 45,
+     "dur": 3.5,
+     "label": "Ralenti !",
+     "color": "9fd8c8"
+    }
+   ],
+   "desc": "Spectre horloger : son Sablier freine la cadence des tours ; faible au Feu."
+  },
+  "fantome_maho": {
+   "dofus": 584,
+   "gfx": 1288,
+   "name": "Fantôme Maho Firefoux",
+   "family": "Fantômes de Pandala",
+   "role": "Soigneur",
+   "hp": 310,
+   "speed": 66,
+   "res": [
+    -9,
+    20,
+    40,
+    10,
+    70
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 33,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     26.6,
+     34.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "shield_allies",
+     "name": "Métamourphose Fantôme",
+     "every": 11,
+     "radius": 260,
+     "dur": 3.5,
+     "reduce_pct": 35
+    }
+   ],
+   "desc": "Spectre de mage : sa Métamourphose protège les fantômes ; résiste à l'Air, faible au Neutre."
+  },
+  "fantome_yokai": {
+   "dofus": 587,
+   "gfx": 1289,
+   "name": "Fantôme Yokai Firefoux",
+   "family": "Fantômes de Pandala",
+   "role": "Blindé",
+   "hp": 460,
+   "speed": 57.2,
+   "res": [
+    70,
+    -9,
+    10,
+    10,
+    35
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 47,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     36.1,
+     45.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Renforceumeuleux",
+     "every": 12,
+     "dur": 3,
+     "reduce_pct": 40
+    }
+   ],
+   "desc": "Spectre de démon : très résistant au Neutre, faible à la Terre."
+  },
+  "bouate_pandore": {
+   "dofus": 2977,
+   "gfx": 1298,
+   "name": "Bouate de Fantôme Pandore",
+   "family": "Fantômes de Pandala",
+   "role": "Invoqué",
+   "hp": 120,
+   "speed": 39.6,
+   "res": [
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 12,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     15.2,
+     20.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Boîte spectrale posée par Maître Pandore : presque insensible à tout, mais fragile (résistances du client ramenées de 150 à 80 %)."
+  },
+  "fantome_tanukoui": {
+   "dofus": 588,
+   "gfx": 1292,
+   "name": "Fantôme Tanukouï San",
+   "family": "Fantômes de Pandala",
+   "role": "Mini-boss",
+   "hp": 2600,
+   "speed": 66,
+   "res": [
+    15,
+    30,
+    40,
+    -9,
+    -9
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 50,
+   "bounty": 248,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     93.1,
+     121.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Tanushi",
+     "every": 16,
+     "creature": "fantome_tanuki",
+     "count": 2
+    },
+    {
+     "type": "silence",
+     "name": "Phéromone Fantôme",
+     "every": 13,
+     "radius": 290,
+     "dur": 2.5,
+     "label": "Charmé !"
+    }
+   ],
+   "desc": "Le spectre du maître des Kitsounes : appelle des Fantômes Tanuki Chan et charme les tours ; faible à l'Eau et à l'Air.",
+   "scale": 1.2
+  },
+  "maitre_pandore": {
+   "dofus": 2976,
+   "gfx": 1296,
+   "name": "Fantôme Maître Pandore",
+   "family": "Fantômes de Pandala",
+   "role": "Boss",
+   "hp": 4800,
+   "speed": 33,
+   "res": [
+    19,
+    13,
+    18,
+    9,
+    21
+   ],
+   "dodge_ap": 60,
+   "dodge_mp": 60,
+   "bounty": 448,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     326.8,
+     425.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Invocation de Bouate",
+     "every": 15,
+     "creature": "bouate_pandore",
+     "count": 2
+    },
+    {
+     "type": "silence",
+     "name": "Bambou Musical",
+     "every": 12,
+     "radius": 310,
+     "dur": 2.5,
+     "label": "Envoûté !"
+    },
+    {
+     "type": "fury",
+     "name": "Exaltation d'Aerdala",
+     "every": 15,
+     "dur": 4,
+     "speed_pct": 45,
+     "radius": 300
+    }
+   ],
+   "desc": "Le spectre du maître d'Aerdala : pose ses Bouates, envoûte les tours de son Bambou Musical et exalte les fantômes.",
+   "boss": true,
+   "scale": 1.74
+  },
+  "petit_demon": {
+   "dofus": 1218,
+   "gfx": 166401,
+   "name": "Petit Démon rapide",
+   "family": "Démons de Qu'Tan",
+   "role": "Nuée",
+   "hp": 140,
+   "speed": 101.2,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    55
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 12,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Diablotin très rapide, en nuée : résiste à l'Air.",
+   "gfx_src": 1664,
+   "colors": {
+    "1": 8845304,
+    "2": 14328029
+   },
+   "scale": 0.8
+  },
+  "chafer_maudit": {
+   "dofus": 1209,
+   "gfx": 1728,
+   "name": "Chafer Maudit",
+   "family": "Démons de Qu'Tan",
+   "role": "Ligne",
+   "hp": 310,
+   "speed": 88,
+   "res": [
+    30,
+    -20,
+    -20,
+    50,
+    0
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 25,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     28.5,
+     36.1
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Aura Noire",
+     "every": 13,
+     "dur": 3.5,
+     "speed_pct": 40,
+     "radius": 230
+    }
+   ],
+   "desc": "Squelette maudit, rapide : son Aura Noire entraîne les morts ; faible à la Terre et au Feu."
+  },
+  "chafer_archer_maudit": {
+   "dofus": 1210,
+   "gfx": 1729,
+   "name": "Chafer Archer Maudit",
+   "family": "Démons de Qu'Tan",
+   "role": "Perturbateur",
+   "hp": 260,
+   "speed": 57.2,
+   "res": [
+    10,
+    0,
+    50,
+    -20,
+    -20
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 20,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     24.7,
+     34.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "name": "Flèche Souillée",
+     "every": 11,
+     "radius": 270,
+     "slow_pct": 40,
+     "dur": 3,
+     "label": "Souillé !",
+     "color": "7a4a8a"
+    }
+   ],
+   "desc": "Archer maudit : sa Flèche Souillée freine les tours ; faible à l'Eau et à l'Air."
+  },
+  "sorcier_demon": {
+   "dofus": 1220,
+   "gfx": 166402,
+   "name": "Sorcier Démon",
+   "family": "Démons de Qu'Tan",
+   "role": "Soigneur",
+   "hp": 300,
+   "speed": 66,
+   "res": [
+    20,
+    25,
+    25,
+    -25,
+    10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 25,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     26.6,
+     36.1
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "name": "Malédiction de Faiblesse",
+     "every": 12,
+     "radius": 270,
+     "dur": 2.5,
+     "label": "Maudit !"
+    },
+    {
+     "type": "heal_allies",
+     "name": "Malédiction de Douleur",
+     "every": 10,
+     "radius": 250,
+     "heal_pct": 6
+    }
+   ],
+   "desc": "Sorcier démoniaque : maudit les tours et nourrit les démons de la douleur ; faible à l'Eau.",
+   "gfx_src": 1664,
+   "colors": {
+    "1": 7176254,
+    "2": 8622101
+   }
+  },
+  "envoye_abysses": {
+   "dofus": 1219,
+   "gfx": 166403,
+   "name": "Envoyé des Abysses",
+   "family": "Démons de Qu'Tan",
+   "role": "Blindé",
+   "hp": 490,
+   "speed": 57.2,
+   "res": [
+    40,
+    50,
+    0,
+    20,
+    10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 48,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     38,
+     49.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Miroir démoniaque",
+     "every": 11,
+     "dur": 3,
+     "reduce_pct": 50
+    },
+    {
+     "type": "summon",
+     "name": "Portail des Abysses",
+     "every": 22,
+     "creature": "petit_demon",
+     "count": 2
+    }
+   ],
+   "desc": "Démon des profondeurs : son Miroir le protège, son Portail vomit des diablotins ; résiste au Neutre et à la Terre.",
+   "gfx_src": 1664,
+   "colors": {
+    "1": 12808495,
+    "2": 14109697
+   },
+   "scale": 1.15
+  },
+  "sbire_qutan": {
+   "dofus": 1197,
+   "gfx": 1664,
+   "name": "Sbire de Qu'Tan",
+   "family": "Démons de Qu'Tan",
+   "role": "Vampire",
+   "hp": 420,
+   "speed": 57.2,
+   "res": [
+    10,
+    15,
+    20,
+    25,
+    50
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 42,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     34.2,
+     43.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "regen",
+     "name": "Étreinte vampirique",
+     "every": 6,
+     "heal_pct": 7
+    },
+    {
+     "type": "sand",
+     "name": "Lenteur",
+     "every": 13,
+     "radius": 260,
+     "slow_pct": 40,
+     "dur": 3,
+     "label": "Lent !",
+     "color": "a03030"
+    }
+   ],
+   "desc": "Lieutenant de Qu'Tan : se nourrit de ses victimes et ralentit les tours ; résiste à l'Air."
+  },
+  "chafer_lamicel": {
+   "dofus": 1217,
+   "gfx": 1730,
+   "name": "Chafer Lamicel",
+   "family": "Démons de Qu'Tan",
+   "role": "Mini-boss",
+   "hp": 2700,
+   "speed": 88,
+   "res": [
+    40,
+    0,
+    0,
+    100,
+    30
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 50,
+   "bounty": 308,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     96.9,
+     125.4
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "name": "Embourbement",
+     "every": 11,
+     "radius": 290,
+     "slow_pct": 50,
+     "dur": 3,
+     "label": "Embourbé !",
+     "color": "6a5a3a"
+    },
+    {
+     "type": "fury",
+     "name": "Autorité de Lamicel",
+     "every": 14,
+     "dur": 4,
+     "speed_pct": 45,
+     "radius": 280
+    }
+   ],
+   "desc": "Le capitaine maudit, rapide : embourbe les tours et commande aux morts ; insensible à l'Eau.",
+   "scale": 1.2
+  },
+  "qutan": {
+   "dofus": 1195,
+   "gfx": 1665,
+   "name": "Qu'Tan",
+   "family": "Boss",
+   "role": "Boss",
+   "hp": 5200,
+   "speed": 35.8,
+   "res": [
+    35,
+    35,
+    50,
+    20,
+    25
+   ],
+   "dodge_ap": 65,
+   "dodge_mp": 60,
+   "bounty": 584,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     353.4,
+     459.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Invocation de Diablotin",
+     "every": 14,
+     "creature": "petit_demon",
+     "count": 3
+    },
+    {
+     "type": "silence",
+     "name": "Malédiction de Qu'Tan",
+     "every": 12,
+     "radius": 320,
+     "dur": 2.8,
+     "label": "Maudit !"
+    },
+    {
+     "type": "charge",
+     "name": "Ici ou Là",
+     "every": 13,
+     "distance": 170,
+     "radius": 180
+    },
+    {
+     "type": "regen",
+     "name": "Captation Explosive",
+     "every": 9,
+     "heal_pct": 2
+    }
+   ],
+   "desc": "Le démon du Dofus Ébène : invoque ses Diablotins, maudit les tours, se déplace d'un bond et capte la vie ; résiste surtout au Feu.",
+   "boss": true,
+   "scale": 1.81
+  },
+  "disciple_turorte": {
+   "dofus": 1216,
+   "gfx": 1722,
+   "name": "Disciple de Turorte",
+   "family": "Gardes célestes",
+   "role": "Nuée",
+   "hp": 140,
+   "speed": 77,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    55
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 11,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     26.6
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Novice du Belvédère, en nombre : résiste à l'Air."
+  },
+  "garde_havou": {
+   "dofus": 1211,
+   "gfx": 1718,
+   "name": "Garde Havou",
+   "family": "Gardes célestes",
+   "role": "Ligne",
+   "hp": 340,
+   "speed": 77,
+   "res": [
+    30,
+    -20,
+    -20,
+    50,
+    0
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 27,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     28.5,
+     38
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "shield_allies",
+     "name": "Aura Blanche",
+     "every": 11,
+     "radius": 250,
+     "dur": 3.5,
+     "reduce_pct": 35
+    }
+   ],
+   "desc": "Garde céleste : son Aura Blanche protège ses voisins ; faible à la Terre et au Feu.",
+   "colors": {
+    "2": 16777215,
+    "3": 16777215
+   }
+  },
+  "tireur_elite": {
+   "dofus": 1212,
+   "gfx": 1719,
+   "name": "Tireur d'Élite",
+   "family": "Gardes célestes",
+   "role": "Perturbateur",
+   "hp": 280,
+   "speed": 57.2,
+   "res": [
+    10,
+    0,
+    50,
+    -20,
+    -20
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 21,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     26.6,
+     34.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "name": "Tir au flanc",
+     "every": 11,
+     "radius": 280,
+     "slow_pct": 40,
+     "dur": 3,
+     "label": "Touché !",
+     "color": "d8d8f0"
+    },
+    {
+     "type": "heal_allies",
+     "name": "Derniers Secours",
+     "every": 12,
+     "radius": 240,
+     "heal_pct": 6
+    }
+   ],
+   "desc": "Archer du Belvédère : gêne les tours et porte secours aux siens ; faible à l'Eau et à l'Air.",
+   "colors": {
+    "1": 16121677,
+    "2": 16777215,
+    "3": 16777215
+   }
+  },
+  "mage_celeste": {
+   "dofus": 1213,
+   "gfx": 1723,
+   "name": "Mage Céleste",
+   "family": "Gardes célestes",
+   "role": "Soigneur",
+   "hp": 310,
+   "speed": 66,
+   "res": [
+    20,
+    25,
+    25,
+    -25,
+    10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 25,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     28.5,
+     36.1
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "name": "Malédiction d'Imprudence",
+     "every": 12,
+     "radius": 280,
+     "dur": 2.5,
+     "label": "Imprudent !"
+    }
+   ],
+   "desc": "Mage du Belvédère : sa Malédiction fige les tours ; faible à l'Eau.",
+   "colors": {
+    "1": 16777215,
+    "2": 16777215,
+    "3": 16777215
+   }
+  },
+  "craqueleur_celeste": {
+   "dofus": 1215,
+   "gfx": 1721,
+   "name": "Craqueleur Céleste",
+   "family": "Gardes célestes",
+   "role": "Blindé",
+   "hp": 540,
+   "speed": 48.4,
+   "res": [
+    50,
+    35,
+    30,
+    10,
+    20
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 55,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     39.9,
+     53.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "carapace",
+     "name": "Armure Minérale",
+     "every": 10,
+     "dur": 3.5,
+     "reduce_pct": 50
+    },
+    {
+     "type": "charge",
+     "name": "Charge Brutale",
+     "every": 15,
+     "distance": 130,
+     "radius": 180
+    }
+   ],
+   "desc": "Colosse de pierre blanche : son Armure Minérale et sa Charge Brutale ouvrent la voie ; faible à l'Eau."
+  },
+  "yllib": {
+   "dofus": 1207,
+   "gfx": 1724,
+   "name": "Yllib",
+   "family": "Gardes célestes",
+   "role": "Gardien",
+   "hp": 600,
+   "speed": 57.2,
+   "res": [
+    20,
+    20,
+    25,
+    15,
+    15
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 54,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     43.7,
+     57
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "sand",
+     "name": "Chaîne d'éclairs",
+     "every": 10,
+     "radius": 300,
+     "slow_pct": 45,
+     "dur": 3,
+     "label": "Foudroyé !",
+     "color": "f0e060"
+    }
+   ],
+   "desc": "L'un des quatre gardiens d'Ilyzaelle : sa Chaîne d'éclairs foudroie les tours.",
+   "scale": 1.1,
+   "colors": {
+    "1": 5411243,
+    "2": 4287677
+   }
+  },
+  "haras": {
+   "dofus": 1206,
+   "gfx": 1725,
+   "name": "Haras",
+   "family": "Gardes célestes",
+   "role": "Gardien",
+   "hp": 630,
+   "speed": 66,
+   "res": [
+    20,
+    20,
+    20,
+    25,
+    45
+   ],
+   "dodge_ap": 30,
+   "dodge_mp": 30,
+   "bounty": 62,
+   "lives": 2,
+   "attack": {
+    "dmg": [
+     45.6,
+     58.9
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "silence",
+     "name": "Flèche d'entrave",
+     "every": 11,
+     "radius": 300,
+     "dur": 2.5,
+     "label": "Entravé !"
+    }
+   ],
+   "desc": "L'une des quatre gardiennes d'Ilyzaelle : sa Flèche d'entrave fige les tours ; résiste à l'Air.",
+   "scale": 1.1,
+   "colors": {
+    "1": 0,
+    "2": 9018970,
+    "3": 9018970
+   }
+  },
+  "palidane": {
+   "dofus": 1214,
+   "gfx": 1720,
+   "name": "Palidane le Platiné",
+   "family": "Gardes célestes",
+   "role": "Mini-boss",
+   "hp": 3000,
+   "speed": 77,
+   "res": [
+    35,
+    35,
+    35,
+    35,
+    35
+   ],
+   "dodge_ap": 45,
+   "dodge_mp": 50,
+   "bounty": 335,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     106.4,
+     138.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "fury",
+     "name": "Commandement",
+     "every": 13,
+     "dur": 4,
+     "speed_pct": 45,
+     "radius": 300
+    },
+    {
+     "type": "charge",
+     "name": "Lance Dragon",
+     "every": 14,
+     "distance": 150,
+     "radius": 180
+    }
+   ],
+   "desc": "Le chevalier platiné : commande la garde et charge à la lance ; résiste à tout (35 %).",
+   "scale": 1.2
+  },
+  "ilyzaelle": {
+   "dofus": 1170,
+   "gfx": 8036,
+   "name": "Ilyzaelle",
+   "family": "Boss",
+   "role": "Boss",
+   "hp": 5600,
+   "speed": 38.5,
+   "res": [
+    33,
+    33,
+    33,
+    33,
+    33
+   ],
+   "dodge_ap": 65,
+   "dodge_mp": 65,
+   "bounty": 607,
+   "lives": 10,
+   "attack": {
+    "dmg": [
+     376.2,
+     490.2
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Inspiration Céleste",
+     "every": 15,
+     "creature": "disciple_turorte",
+     "count": 3
+    },
+    {
+     "type": "silence",
+     "name": "Glace Disruptrice",
+     "every": 11,
+     "radius": 330,
+     "dur": 2.8,
+     "label": "Gelé !"
+    },
+    {
+     "type": "heal_allies",
+     "name": "Bénédiction",
+     "every": 10,
+     "radius": 320,
+     "heal_pct": 7
+    },
+    {
+     "type": "carapace",
+     "name": "Purification Céleste",
+     "every": 14,
+     "dur": 3.5,
+     "reduce_pct": 50
+    }
+   ],
+   "desc": "L'ange du Dofus Ivoire, dernier adversaire de la campagne : inspire ses disciples, gèle les tours, bénit la garde et se purifie ; résiste à tout (33 %).",
+   "boss": true,
+   "scale": 1.81
+  },
+  "fantome_bambouto": {
+   "dofus": 2991,
+   "gfx": 9362,
+   "name": "Fantôme Bambouto",
+   "family": "Fantômes de Pandala",
+   "role": "Nuée",
+   "hp": 170,
+   "speed": 66,
+   "res": [
+    20,
+    40,
+    20,
+    20,
+    -10
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 16,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     19,
+     24.7
+    ],
+    "rate": 0.63
+   },
+   "abilities": [],
+   "desc": "Spectre de bambou, en nuée : résiste à la Terre, faible à l'Air."
+  },
+  "fantome_kitsou_nae": {
+   "dofus": 2981,
+   "gfx": 9359,
+   "name": "Fantôme Kitsou Nae",
+   "family": "Fantômes de Pandala",
+   "role": "Rapide",
+   "hp": 230,
+   "speed": 88,
+   "res": [
+    25,
+    0,
+    25,
+    15,
+    100
+   ],
+   "dodge_ap": 0,
+   "dodge_mp": 0,
+   "bounty": 27,
+   "lives": 1,
+   "attack": {
+    "dmg": [
+     22.8,
+     28.5
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "burrow",
+     "name": "Illusion spectrale Nae",
+     "every": 10,
+     "dur": 1.4
+    }
+   ],
+   "desc": "Spectre de renard d'air : insensible à l'Air ; son Illusion spectrale le dérobe aux tours."
+  },
+  "fantome_bulbig": {
+   "dofus": 2996,
+   "gfx": 9366,
+   "name": "Fantôme Bulbig",
+   "family": "Fantômes de Pandala",
+   "role": "Mini-boss",
+   "hp": 2500,
+   "speed": 44,
+   "res": [
+    15,
+    15,
+    50,
+    15,
+    8
+   ],
+   "dodge_ap": 40,
+   "dodge_mp": 50,
+   "bounty": 247,
+   "lives": 3,
+   "attack": {
+    "dmg": [
+     91.2,
+     117.8
+    ],
+    "rate": 0.63
+   },
+   "abilities": [
+    {
+     "type": "summon",
+     "name": "Bulvocation",
+     "every": 17,
+     "creature": "fantome_bambouto",
+     "count": 2
+    },
+    {
+     "type": "regen",
+     "name": "Bulbation",
+     "every": 8,
+     "heal_pct": 3
+    }
+   ],
+   "desc": "Le spectre du maître des Bulbes : fait lever des Fantômes Bamboutos et se régénère ; résiste au Feu.",
+   "scale": 1.2
+  }
+ },
+ "summons": {
+  "tofu": {
+   "id": "tofu",
+   "gfx": 1558,
+   "name": "Tofu",
+   "hp": 55,
+   "dmg": [
+    5.6,
+    9.4
+   ],
+   "rate": 0.576,
+   "res": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "respawn": 8,
+   "dofus_spell": 34
+  },
+  "bouftou": {
+   "id": "bouftou",
+   "gfx": 1566,
+   "name": "Bouftou",
+   "hp": 120,
+   "dmg": [
+    9.4,
+    15
+   ],
+   "rate": 0.48,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "respawn": 9,
+   "dofus_spell": 35
+  },
+  "prespic": {
+   "id": "prespic",
+   "gfx": 1020,
+   "name": "Prespic",
+   "hp": 130,
+   "dmg": [
+    11.2,
+    15
+   ],
+   "rate": 0.48,
+   "res": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "thorns": 4,
+   "respawn": 9,
+   "dofus_spell": 37
+  },
+  "craqueleur": {
+   "id": "craqueleur",
+   "gfx": 1008,
+   "name": "Craqueleur",
+   "hp": 300,
+   "dmg": [
+    16.9,
+    24.4
+   ],
+   "rate": 0.384,
+   "res": [
+    20,
+    25,
+    15,
+    15,
+    15
+   ],
+   "respawn": 11,
+   "dofus_spell": 40
+  },
+  "dragonnet": {
+   "id": "dragonnet",
+   "gfx": 1165,
+   "name": "Dragonnet Rouge",
+   "hp": 220,
+   "dmg": [
+    30,
+    41.2
+   ],
+   "rate": 0.48,
+   "res": [
+    10,
+    10,
+    30,
+    10,
+    10
+   ],
+   "ranged": 160,
+   "el": "feu",
+   "respawn": 14,
+   "dofus_spell": 31
+  },
+  "pelle_animee": {
+   "id": "pelle_animee",
+   "gfx": 1143,
+   "name": "Pelle Animée",
+   "hp": 160,
+   "dmg": [
+    15,
+    20.6
+   ],
+   "rate": 0.48,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "respawn": 10,
+   "dofus_spell": 57
+  },
+  "bloqueuse": {
+   "id": "bloqueuse",
+   "gfx": 1184,
+   "name": "La Bloqueuse",
+   "hp": 420,
+   "dmg": [
+    0,
+    0
+   ],
+   "rate": 0,
+   "res": [
+    25,
+    25,
+    25,
+    25,
+    25
+   ],
+   "respawn": 12,
+   "dofus_spell": 193
+  },
+  "double": {
+   "id": "double",
+   "gfx": 40,
+   "name": "Double",
+   "hp": 200,
+   "dmg": [
+    11.2,
+    16.9
+   ],
+   "rate": 0.48,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "respawn": 12,
+   "colors": {
+    "1": 8934189,
+    "2": 10443178,
+    "3": 14739177
+   },
+   "dofus_spell": 74
+  },
+  "dopeul_feca": {
+   "id": "dopeul_feca",
+   "gfx": 1097,
+   "name": "Dopeul Féca",
+   "hp": 110,
+   "dmg": [
+    9.4,
+    15
+   ],
+   "rate": 0.48,
+   "res": [
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "dofus_spell": 1901
+  },
+  "dopeul_osamodas": {
+   "id": "dopeul_osamodas",
+   "gfx": 1098,
+   "name": "Dopeul Osamodas",
+   "hp": 100,
+   "dmg": [
+    9.4,
+    15
+   ],
+   "rate": 0.48,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "dofus_spell": 1902
+  },
+  "dopeul_enutrof": {
+   "id": "dopeul_enutrof",
+   "gfx": 1099,
+   "name": "Dopeul Énutrof",
+   "hp": 100,
+   "dmg": [
+    9.4,
+    15
+   ],
+   "rate": 0.48,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "dofus_spell": 1903
+  },
+  "dopeul_iop": {
+   "id": "dopeul_iop",
+   "gfx": 1104,
+   "name": "Dopeul Iop",
+   "hp": 120,
+   "dmg": [
+    13.1,
+    18.8
+   ],
+   "rate": 0.48,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "dofus_spell": 1908
+  },
+  "dopeul_cra": {
+   "id": "dopeul_cra",
+   "gfx": 1105,
+   "name": "Dopeul Crâ",
+   "hp": 90,
+   "dmg": [
+    11.2,
+    16.9
+   ],
+   "rate": 0.528,
+   "res": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "dofus_spell": 1909
+  }
+ },
+ "critters": {
+  "piou_jaune": {
+   "dofus": 493,
+   "gfx": 9202,
+   "name": "Piou Jaune",
+   "behaviour": "wander",
+   "speed": 55
+  },
+  "piou_rouge": {
+   "dofus": 489,
+   "gfx": 9204,
+   "name": "Piou Rouge",
+   "behaviour": "wander",
+   "speed": 55
+  },
+  "piou_bleu": {
+   "dofus": 491,
+   "gfx": 1212,
+   "name": "Piou Bleu",
+   "behaviour": "wander",
+   "speed": 55
+  },
+  "tofu_peureux": {
+   "dofus": 43,
+   "gfx": 1558,
+   "name": "Tofu",
+   "behaviour": "scared",
+   "speed": 70
+  },
+  "bouftou_paisible": {
+   "dofus": 36,
+   "gfx": 1566,
+   "name": "Bouftou",
+   "behaviour": "graze",
+   "speed": 35
+  },
+  "boufton_paisible": {
+   "dofus": 134,
+   "gfx": 1570,
+   "name": "Boufton",
+   "behaviour": "graze",
+   "speed": 40,
+   "scale": 0.8
+  },
+  "crabe_plage": {
+   "dofus": 63,
+   "gfx": 1009,
+   "name": "Crabe",
+   "behaviour": "scared",
+   "speed": 60,
+   "scale": 0.8
+  },
+  "etoile_plage": {
+   "dofus": 927,
+   "gfx": 1474,
+   "name": "Étoile de mer",
+   "behaviour": "graze",
+   "speed": 22,
+   "scale": 0.7
+  }
+ },
+ "_doc_critters": "critters : créatures d'ambiance sans combat (EX-107), apparaissent de temps en temps selon la carte (maps/*.json \"critters\"). behaviour : wander (se promène, picore), scared (fuit les monstres proches), graze (broute lentement)."
+}

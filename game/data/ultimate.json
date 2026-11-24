@@ -1,0 +1,248 @@
+{
+ "_doc": "Mode Ultime (EX-231 à EX-240, D80) : biomes des cartes procédurales, courbes de difficulté, affixes d'élite, modificateurs de vague, variantes de boss, étapes spéciales, pactes et paliers. Les sols et routes de chaque biome sont fabriqués par tools/build/ultimate_kits.py à partir des ressources du client.",
+ "field_sizes": [[2944, 1656], [3200, 1800], [3456, 1944], [3712, 2088]],
+ "ground_field": [3712, 2088],
+ "road_tile": [2048, 1152],
+ "stage": {
+  "waves": 9,
+  "wave_ref_ehp": 1450,
+  "wave_curve": [0.52, 1.9, 2.2],
+  "difficulty_start": 1.3,
+  "difficulty_per_stage": 0.1,
+  "difficulty_growth": 1.012,
+  "hp_mult_max": 1000000,
+  "count_per_stage": 0.03,
+  "count_max": 2.0,
+  "speed_per_stage": 0.012,
+  "speed_max": 1.4,
+  "gap_start": 16.0,
+  "gap_per_stage": 0.25,
+  "gap_min": 9.0,
+  "interval_per_stage": 0.012,
+  "interval_min": 0.6,
+  "start_kamas": 820,
+  "kamas_per_stage": 30,
+  "kamas_max": 1180,
+  "bounty_total": 4300,
+  "bounty_per_stage": 0.04,
+  "bounty_max": 2.0,
+  "boss_hp_share": 2.2,
+  "boss_escort_share": 1.0,
+  "lives": 20,
+  "lives_back": 2,
+  "lives_back_special": 5,
+  "monsters_per_wave_max": 70,
+  "special_every": 5
+ },
+ "biomes": {
+  "prairie": {
+   "name": "Prairies d'Astrub",
+   "bake": {"background": "g1_222", "background_exclude": [883, 885, 886, 887, 889, 891, 892], "road_fill": "g1_253"},
+   "fringe": true,
+   "decor": {
+    "trees": {"tiles": ["o1_219", "o1_229", "o1_230", "o1_234", "o1_232", "o1_233", "o1_235"], "count": 22, "clear": 240, "radius": 125},
+    "bushes": {"tiles": ["o1_207", "o1_216", "o1_220", "o1_221", "o2_545"], "count": 34, "clear": 150, "radius": 62},
+    "rocks": {"tiles": ["o2_544", "o2_550", "o2_556"], "count": 10, "clear": 170, "radius": 80},
+    "props": {"tiles": ["o2_752", "o2_755", "o1_160", "o1_205", "o2_548"], "count": 6, "clear": 160, "radius": 85},
+    "details": {"tiles": ["o2_541", "o2_543", "o1_24", "o1_225", "o2_562", "o2_543"], "count": 90, "clear": 130, "radius": 0}
+   },
+   "music": ["astrub_fields", "tainela", "scarafeuilles"],
+   "ambient": {"pollen": 46, "leaves": 1.2, "butterflies": 4},
+   "critters": {"pool": ["piou_jaune", "piou_rouge", "piou_bleu", "tofu_peureux", "boufton_paisible"], "max": 2, "every": [18, 36]},
+   "monsters": ["tofu", "larve_bleue", "moskito", "pissenlit", "rose", "champ_champ", "larve_verte", "larve_orange", "boufton_blanc", "boufton_noir", "bouftou", "scarafeuille_immature"],
+   "_note": "Les Scarafeuilles de couleur ne viennent pas ici : leurs Flammèches, invoquées près de la sortie, coûtaient des vies que rien ne permettait d'éviter (EX-235).",
+   "minibosses": ["tournesol", "chef_guerre_bouftou", "scarafeuille_noir"],
+   "bosses": ["tournesol_affame", "bouftou_royal", "scarabosse_dore"],
+   "interactives": ["scare", "slow_zone"]
+  },
+  "foret": {
+   "name": "Forêt d'Amakna",
+   "bake": {"background": "g1_222", "background_exclude": [883, 885, 886, 887, 889, 891, 892], "road_fill": "g1_253", "grass_tint": [0.86, 0.94, 0.8]},
+   "fringe": true,
+   "decor": {
+    "trees": {"tiles": ["o1_40", "o1_41", "o1_43", "o1_44", "o1_211", "o1_215", "o1_219", "o1_229", "o1_230", "o1_234"], "count": 40, "clear": 225, "radius": 120},
+    "bushes": {"tiles": ["o1_207", "o1_216", "o1_220", "o1_221", "o2_545"], "count": 42, "clear": 150, "radius": 60},
+    "rocks": {"tiles": ["o2_544", "o2_550", "o2_556"], "count": 14, "clear": 165, "radius": 72},
+    "props": {"tiles": ["o2_752", "o2_755", "o1_160"], "count": 9, "clear": 190, "radius": 70},
+    "details": {"tiles": ["o2_541", "o2_562", "o1_24", "o1_225"], "count": 100, "clear": 130, "radius": 0}
+   },
+   "music": ["foret_amakna"],
+   "ambient": {"pollen": 30, "leaves": 2.6, "butterflies": 5},
+   "critters": {"pool": ["piou_jaune", "piou_rouge", "piou_bleu", "tofu_peureux"], "max": 2, "every": [18, 36]},
+   "monsters": ["prespic", "arakne", "arakne_agressive", "larve_bleue", "larve_verte", "larve_orange", "sanglier"],
+   "minibosses": ["milimulou"],
+   "bosses": ["abraknyde"],
+   "interactives": ["slow_zone", "scare"]
+  },
+  "abraknydes": {
+   "name": "Sous-bois des Abraknydes",
+   "bake": {"background": "g1_222", "road_fill": "g1_253", "grass_tint": [0.58, 0.72, 0.5]},
+   "fringe": true,
+   "decor": {
+    "trees": {"tiles": ["o1_40", "o1_41", "o1_43", "o1_44", "o1_211", "o1_219", "o1_215", "o3_1057", "o2_666", "o2_667", "o2_668"], "count": 38, "clear": 230, "radius": 120},
+    "bushes": {"tiles": ["o1_207", "o1_216", "o4_1721", "o4_1722", "o2_545"], "count": 44, "clear": 150, "radius": 60},
+    "rocks": {"tiles": ["o2_544"], "count": 4, "clear": 190, "radius": 80},
+    "props": {"tiles": ["o3_1262", "o3_1085", "o1_160"], "count": 7, "clear": 190, "radius": 80},
+    "details": {"tiles": ["o2_541", "o2_541", "o2_543", "o1_204", "o1_221"], "count": 100, "clear": 130, "radius": 0}
+   },
+   "music": ["abraknydes"],
+   "ambient": {"pollen": 35, "leaves": 3.0, "butterflies": 4},
+   "critters": {"pool": ["piou_jaune", "piou_bleu", "piou_rouge"], "max": 2, "every": [18, 34]},
+   "monsters": ["arakne_agressive", "champa_vert", "champa_rouge", "champa_marron", "abrakne", "tronknyde", "araknotron"],
+   "minibosses": ["milimulou", "abraknyde_venerable"],
+   "bosses": ["abraknyde_ancestral"],
+   "interactives": ["slow_zone"]
+  },
+  "cimetiere": {
+   "name": "Cimetière d'Amakna",
+   "bake": {"background": "g1_222", "road_fill": "g1_253", "grass_tint": [0.74, 0.84, 0.64]},
+   "fringe": true,
+   "decor": {
+    "trees": {"tiles": ["o1_40", "o1_41", "o1_43", "o1_44", "o1_232", "o1_233"], "count": 18, "clear": 240, "radius": 130},
+    "bushes": {"tiles": ["o1_207", "o1_216", "o2_545", "o2_545"], "count": 30, "clear": 150, "radius": 60},
+    "rocks": {"tiles": ["o2_687", "o2_688", "o2_544"], "count": 10, "clear": 180, "radius": 80},
+    "props": {"tiles": ["o2_689", "o2_690", "o2_691", "o2_672", "o2_673", "o2_674", "o2_675", "o2_676"], "count": 26, "clear": 175, "radius": 78},
+    "details": {"tiles": ["o2_541", "o1_204", "o1_221"], "count": 80, "clear": 130, "radius": 0}
+   },
+   "music": ["cimetiere"],
+   "ambient": {"pollen": 10, "leaves": 1.5, "butterflies": 2},
+   "critters": {"pool": ["piou_jaune", "piou_bleu"], "max": 1, "every": [26, 44]},
+   "monsters": ["tofu_malefique", "chafer", "kwoan", "maitre_vampire", "chafer_invisible", "rib", "chafer_fantassin"],
+   "minibosses": ["chafemal_bagarreur"],
+   "bosses": ["chafrit_barbare"],
+   "interactives": ["scare", "slow_zone"]
+  },
+  "contreforts": {
+   "name": "Contreforts des Craqueleurs",
+   "bake": {"background": "g1_222", "road_fill": "g1_1", "grass_tint": [1.0, 1.0, 0.92]},
+   "fringe": true,
+   "decor": {
+    "trees": {"tiles": ["o1_228", "o1_229", "o1_232", "o1_233", "o1_215"], "count": 14, "clear": 240, "radius": 120},
+    "bushes": {"tiles": ["o1_216", "o1_207", "o1_220", "o1_221", "o1_204"], "count": 30, "clear": 140, "radius": 60},
+    "rocks": {"tiles": ["o2_580", "o2_577", "o2_550", "o2_544", "o2_556"], "count": 46, "clear": 165, "radius": 74},
+    "props": {"tiles": [], "count": 0, "clear": 200, "radius": 90},
+    "details": {"tiles": ["o1_204", "o1_221", "o2_543"], "count": 90, "clear": 130, "radius": 0}
+   },
+   "music": ["craqueleurs"],
+   "ambient": {"pollen": 20, "leaves": 0.6, "butterflies": 3},
+   "critters": {"pool": ["piou_jaune", "piou_bleu", "tofu_peureux"], "max": 1, "every": [24, 42]},
+   "monsters": ["gobelin", "chevaucheur_karne", "craqueboule", "bwork", "bwork_mage", "craqueleur", "larve_orange"],
+   "minibosses": ["mega_craqueleur"],
+   "bosses": ["craqueleur_legendaire"],
+   "interactives": ["scare", "slow_zone"]
+  },
+  "sidimote": {
+   "name": "Landes de Sidimote",
+   "slot_tint": [0.74, 0.7, 0.62],
+   "bake": {"background": "g1_284", "road_fill": "g1_252", "grass_tint": [0.85, 0.8, 0.62]},
+   "fringe": true,
+   "tint": {"fringe": [0.78, 0.62, 0.34], "details": [0.8, 0.66, 0.4], "bushes": [0.85, 0.72, 0.45]},
+   "decor": {
+    "trees": {"tiles": ["o3_1083", "o3_1084", "o3_1085"], "count": 18, "clear": 240, "radius": 120},
+    "bushes": {"tiles": ["o3_1221", "o3_1220", "o2_545"], "count": 24, "clear": 150, "radius": 60},
+    "rocks": {"tiles": ["o2_577", "o2_580", "o3_1226"], "count": 22, "clear": 180, "radius": 72},
+    "props": {"tiles": ["o3_1086", "o3_1262", "o3_1087", "o3_1089", "o3_1088"], "count": 8, "clear": 200, "radius": 85},
+    "details": {"tiles": ["o2_577", "o1_204", "o1_221"], "count": 55, "clear": 135, "radius": 0}
+   },
+   "music": ["sidimote"],
+   "ambient": {"pollen": 0, "leaves": 1.2, "butterflies": 0},
+   "critters": {"pool": ["piou_rouge"], "max": 1, "every": [30, 50]},
+   "monsters": ["kolerat", "corbac", "croc_gland", "mineur_sombre", "scorbute", "forgeron_sombre", "ouginak"],
+   "minibosses": ["scorpitene"],
+   "bosses": ["ougaould"],
+   "interactives": ["scare"]
+  },
+  "plage": {
+   "name": "Rivages d'Otomaï",
+   "bake": {"sand": "g1_73", "road_fill": "g1_253"},
+   "fringe": false,
+   "decor": {
+    "trees": {"tiles": ["o9_3935", "o9_3936", "o9_3937", "o9_3938", "o8_4209", "o8_4212"], "count": 22, "clear": 225, "radius": 120},
+    "bushes": {"tiles": ["o9_3741", "o9_3743", "o9_3744"], "count": 16, "clear": 150, "radius": 62},
+    "rocks": {"tiles": ["o9_3763", "o9_3764", "o9_3766", "o9_3768"], "count": 14, "clear": 170, "radius": 80},
+    "props": {"tiles": ["o10_4213", "o10_4214", "o10_4218"], "count": 10, "clear": 220, "radius": 110, "scale": [0.3, 0.42]},
+    "details": {"tiles": ["o8_3528", "o8_3552", "o8_3553"], "count": 30, "clear": 130, "radius": 0}
+   },
+   "music": ["otomai", "calanques"],
+   "ambient": {"pollen": 10, "leaves": 0.3, "butterflies": 3},
+   "critters": {"pool": ["crabe_plage", "etoile_plage", "piou_bleu"], "max": 1, "every": [26, 44]},
+   "monsters": ["crabe", "pichon_orange", "pichon_bleu", "pichon_vert", "pichon_blanc", "etoile_mer", "crustorail_morito", "crustorail_kouracao", "crustorail_malibout", "crustorail_passaoh", "palmifleur_kouracao", "palmifleur_malibout"],
+   "minibosses": ["mob_eponge", "pichon_kloune", "corailleur"],
+   "bosses": ["raul_mops", "corailleur_magistral"],
+   "interactives": ["slow_zone"]
+  }
+ },
+ "interactives": {
+  "scare": {"type": "scare", "name": "Épouvantail", "glyph": "!", "radius": 270, "dist": 150, "cd": 40, "desc": "Effraie les monstres proches : ils s'écartent et reculent."},
+  "slow_zone": {"type": "slow_zone", "name": "Terrain piégé", "glyph": "≈", "radius": 290, "pct": 60, "dur": 5, "cd": 45, "desc": "Ralentit 5 s les monstres qui s'y trouvent."}
+ },
+ "archetypes": {
+  "serpent": {"name": "Serpent", "desc": "Une seule longue route sinueuse.", "weight": 3, "budget": 1.12},
+  "fourche": {"name": "Fourche", "desc": "Deux entrées qui se rejoignent.", "weight": 3, "budget": 0.9},
+  "double": {"name": "Deux fronts", "desc": "Deux routes séparées, deux sorties.", "weight": 2, "from_stage": 2, "budget": 0.85},
+  "croisement": {"name": "Croisement", "desc": "Deux routes qui se croisent.", "weight": 2, "from_stage": 3, "budget": 0.92},
+  "delta": {"name": "Delta", "desc": "Une entrée, deux sorties.", "weight": 2, "from_stage": 2, "budget": 0.9}
+ },
+ "affixes": {
+  "colosse": {"name": "Colosse", "color": "ff8a4a", "hp": 2.4, "speed": 0.88, "scale": 1.22, "lives": 1},
+  "celerite": {"name": "Célérité", "color": "7fe0ff", "hp": 1.2, "speed": 1.35},
+  "cuirasse": {"name": "Cuirasse", "color": "c9d2e0", "hp": 1.3, "res": 22},
+  "regeneration": {"name": "Régénération", "color": "8ff09a", "hp": 1.4, "ability": {"type": "regen", "name": "Régénération", "every": 3, "heal_pct": 4}},
+  "garde": {"name": "Garde", "color": "8fc8ff", "hp": 1.4, "ability": {"type": "shield_allies", "name": "Garde", "every": 10, "radius": 230, "dur": 3.5, "reduce_pct": 35}},
+  "soin": {"name": "Soin", "color": "ffb3d9", "hp": 1.3, "ability": {"type": "heal_allies", "name": "Soin", "every": 8, "radius": 220, "heal_pct": 8}},
+  "ralliement": {"name": "Ralliement", "color": "ff6a5a", "hp": 1.4, "ability": {"type": "fury", "name": "Ralliement", "every": 11, "radius": 220, "speed_pct": 40, "dur": 3.5}},
+  "terrier": {"name": "Terrier", "color": "c9a070", "hp": 1.5, "ability": {"type": "burrow", "name": "Terrier", "every": 10, "dur": 1.6}, "ground_only": true},
+  "hydre": {"name": "Hydre", "color": "d9a0ff", "hp": 1.2, "ability": {"type": "split", "count": 2, "creature": "@swarm"}}
+ },
+ "wave_mods": {
+  "ruee": {"name": "Ruée", "desc": "Une nuée de petits monstres rapides.", "roles": ["swarm"], "count": 1.5, "interval": 0.55, "speed": 1.15, "weight": 3},
+  "colosses": {"name": "Colosses", "desc": "Peu de monstres, mais énormes.", "roles": ["heavy", "line"], "count": 0.45, "weight": 3},
+  "marche_forcee": {"name": "Marche forcée", "desc": "Tous les monstres avancent plus vite.", "speed": 1.25, "budget": 0.9, "weight": 2},
+  "carapaces": {"name": "Carapaces", "desc": "Monstres plus résistants à tous les éléments.", "res": 18, "budget": 0.9, "weight": 2},
+  "garde_elite": {"name": "Garde d'élite", "desc": "Deux fois plus d'élites.", "elites": 2.0, "weight": 2},
+  "deux_fronts": {"name": "Assaut simultané", "desc": "Toutes les routes attaquent en même temps.", "sync": true, "needs_paths": 2, "weight": 2},
+  "butin": {"name": "Butin", "desc": "Monstres plus robustes, primes plus généreuses.", "budget": 1.2, "bounty": 1.6, "weight": 2},
+  "nuee": {"name": "Nuée volante", "desc": "Des monstres volants que les invocations ne peuvent pas bloquer.", "roles": ["flying"], "count": 1.2, "weight": 2}
+ },
+ "boss_variants": {
+  "fureur": {"name": "Fureur", "speed": 1.22, "ability": {"type": "fury", "name": "Fureur", "every": 12, "radius": 240, "speed_pct": 45, "dur": 4}},
+  "colosse": {"name": "Colosse", "hp": 1.5, "scale": 1.15, "speed": 0.92},
+  "escorte": {"name": "Escorte", "escort": 2.0},
+  "regeneration": {"name": "Régénération", "ability": {"type": "regen", "name": "Régénération", "every": 5, "heal_pct": 3}},
+  "cuirasse": {"name": "Cuirasse", "res": 18},
+  "jumeaux": {"name": "Jumeaux", "twins": true, "hp": 0.62, "from_stage": 4}
+ },
+ "specials": {
+  "assaut_eclair": {"name": "Assaut éclair", "desc": "Les vagues s'enchaînent presque sans pause.", "gap": 0.45, "budget": 0.85},
+  "disette": {"name": "Disette", "desc": "Moins de dalles pour construire, mais plus de kamas au départ.", "slot_spacing": 1.45, "kamas": 1.3},
+  "gardiens": {"name": "Gardiens", "desc": "Deux boss ferment la marche.", "bosses": 2},
+  "champions": {"name": "Champions", "desc": "Chaque vague est menée par de nombreux élites.", "elites": 3.0},
+  "convoi": {"name": "Convoi", "desc": "Une seule route, très longue ; les monstres pressent le pas.", "archetype": "serpent", "speed": 1.12}
+ },
+ "pacts": {
+  "horde": {"name": "Horde", "desc": "30 % de monstres en plus.", "count": 1.3, "score": 20},
+  "celerite": {"name": "Célérité", "desc": "Monstres 15 % plus rapides.", "speed": 1.15, "score": 20},
+  "cuirasse": {"name": "Cuirasse", "desc": "Monstres 25 % plus résistants.", "hp": 1.25, "score": 20},
+  "disette": {"name": "Disette", "desc": "25 % de kamas de départ en moins.", "kamas": 0.75, "score": 15},
+  "fragile": {"name": "Fil du rasoir", "desc": "10 vies seulement, aucune vie regagnée entre les étapes.", "lives": 10, "no_lives_back": true, "score": 25},
+  "champions": {"name": "Champions", "desc": "Un élite de plus par vague, un affixe de plus par élite.", "elites_add": 1, "affix_add": 1, "score": 20}
+ },
+ "milestones": [
+  {"id": "etape_3", "name": "Premiers pas", "desc": "Atteindre l'étape 3.", "stat": "best_stage", "value": 3, "title": "Éclaireur de l'Ultime"},
+  {"id": "etape_5", "name": "Sans retour", "desc": "Atteindre l'étape 5.", "stat": "best_stage", "value": 5, "title": "Vétéran de l'Ultime"},
+  {"id": "etape_10", "name": "Dix de chute", "desc": "Atteindre l'étape 10.", "stat": "best_stage", "value": 10, "title": "Rempart d'Amakna"},
+  {"id": "etape_15", "name": "Inébranlable", "desc": "Atteindre l'étape 15.", "stat": "best_stage", "value": 15, "title": "Sentinelle des Douze"},
+  {"id": "etape_20", "name": "Vingt marches", "desc": "Atteindre l'étape 20.", "stat": "best_stage", "value": 20, "title": "Gardien du Krosmoz"},
+  {"id": "etape_30", "name": "Au-delà du raisonnable", "desc": "Atteindre l'étape 30.", "stat": "best_stage", "value": 30, "title": "Légende de l'Ultime"},
+  {"id": "etape_50", "name": "Cinquantenaire", "desc": "Atteindre l'étape 50.", "stat": "best_stage", "value": 50, "title": "Mythe vivant"},
+  {"id": "etape_100", "name": "Éternel", "desc": "Atteindre l'étape 100.", "stat": "best_stage", "value": 100, "title": "Éternel"},
+  {"id": "monstres_500", "name": "Faucheur", "desc": "Vaincre 500 monstres en Mode Ultime.", "stat": "kills", "value": 500},
+  {"id": "monstres_5000", "name": "Fléau des hordes", "desc": "Vaincre 5 000 monstres en Mode Ultime.", "stat": "kills", "value": 5000},
+  {"id": "elites_50", "name": "Chasseur d'élites", "desc": "Vaincre 50 monstres élites.", "stat": "elite_kills", "value": 50},
+  {"id": "boss_10", "name": "Tombeur de boss", "desc": "Vaincre 10 boss en Mode Ultime.", "stat": "boss_kills", "value": 10},
+  {"id": "boss_50", "name": "Régicide", "desc": "Vaincre 50 boss en Mode Ultime.", "stat": "boss_kills", "value": 50},
+  {"id": "defis_3", "name": "Amateur de défis", "desc": "Réussir 3 étapes spéciales.", "stat": "specials", "value": 3},
+  {"id": "biomes_tous", "name": "Globe-trotteur", "desc": "Réussir une étape dans chaque biome.", "stat": "biomes", "value": 7},
+  {"id": "pactes_3", "name": "Pacte de sang", "desc": "Atteindre l'étape 5 avec au moins 3 pactes.", "stat": "best_stage_pacts3", "value": 5, "title": "Pactisant"}
+ ]
+}

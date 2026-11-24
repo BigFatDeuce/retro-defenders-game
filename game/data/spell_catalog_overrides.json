@@ -1,0 +1,11 @@
+{
+ "693": {
+  "reason": "Karcham (porter) : le serveur n'envoie aucune animation (SpriteInfos 0,-1) car le client gère le portage par une action spéciale qui attache la cible dans le point « mcFix » du Pandawa et passe ses animations en variante « _C ». On joue donc la vraie posture de portage static_C (le repère mcFix n'est pas dessiné) pendant que la cible est soulevée puis reposée en arrière (effet push « lift »).",
+  "cast": {"anim": "static_C", "exists": true, "hold": 0.6, "source": "posture de portage du sprite (static_CR / static_CL)"}
+ },
+ "696": {
+  "reason": "Chamrak (jeter) : SpriteInfos 30,-1 ne donne pas d'animation ; le geste de lancer du sprite est anim8 (bras armé puis projection, son lance02). Le clip 1200 transporte un corps générique de joueur aux couleurs du Féca (pièce « move », rotation 50°/image) et pose la poussière d'atterrissage (pièce « shoot »). En tower defense la cible lancée est un monstre : c'est son propre sprite qui vole en tournoyant à la même vitesse ; seule la pièce « shoot » du clip est utilisée, à l'atterrissage.",
+  "cast": {"anim": "anim8", "exists": true, "source": "geste de lancer du sprite (anim8R / anim8L)"},
+  "visual": {"kind": "throw_target", "spin_deg_per_frame": 50}
+ }
+}

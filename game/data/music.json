@@ -1,0 +1,193 @@
+{
+ "_doc": "Deux modes : 'client' = musiques extraites de musics.swf (fichiers gen/audio/music_client/<id>.mp3), 'hd' = collection CD convertie en Ogg Vorbis sans métadonnées (gen/audio/music_hd/<id>.ogg). Chaque contexte (menu, carte, boss) référence une piste par mode.",
+ "contexts": {
+  "menu": {
+   "client": "loc_incarnam",
+   "hd": "hd_ouverture"
+  },
+  "campaign": {
+   "client": "loc_amakna",
+   "hd": "hd_amakna"
+  },
+  "astrub_fields": {
+   "client": "fig_amakna",
+   "hd": "hd_combat_amakna"
+  },
+  "astrub_fields_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_ivresse_combat"
+  },
+  "victory": {
+   "client": "loc_tower_gathering",
+   "hd": "hd_final"
+  },
+  "sidimote": {
+   "client": "fig_sidimote",
+   "hd": "hd_landes_sidimote"
+  },
+  "pandala": {
+   "client": "loc_pandawaforest",
+   "hd": "hd_foret_pandala"
+  },
+  "otomai": {
+   "client": "fig_otomai",
+   "hd": "hd_otomai"
+  },
+  "kutan": {
+   "client": "fig_kutan",
+   "hd": "hd_sidimote_infernale"
+  },
+  "ilyzaelle": {
+   "client": "fig_ilyzaelle",
+   "hd": "hd_belvedere"
+  },
+  "tainela": {
+   "client": "fig_amakna",
+   "hd": "hd_combat_amakna"
+  },
+  "tainela_boss": {
+   "client": "fig_tower_normal",
+   "hd": "hd_ivresse_combat"
+  },
+  "calanques": {
+   "client": "fig_amakna",
+   "hd": "hd_combat_amakna"
+  },
+  "calanques_boss": {
+   "client": "fig_tower_normal",
+   "hd": "hd_ivresse_combat"
+  },
+  "foret_amakna": {
+   "client": "fig_amakna",
+   "hd": "hd_amakna"
+  },
+  "foret_amakna_boss": {
+   "client": "fig_tower_normal",
+   "hd": "hd_ivresse_combat"
+  },
+  "scarafeuilles": {
+   "client": "fig_amakna",
+   "hd": "hd_amakna"
+  },
+  "scarafeuilles_boss": {
+   "client": "fig_tower_normal",
+   "hd": "hd_ivresse_combat"
+  },
+  "craqueleurs": {
+   "client": "fig_amakna",
+   "hd": "hd_combat_amakna"
+  },
+  "craqueleurs_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_ivresse_combat"
+  },
+  "cimetiere": {
+   "client": "fig_amakna",
+   "hd": "hd_combat_amakna"
+  },
+  "cimetiere_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_ivresse_combat"
+  },
+  "abraknydes": {
+   "client": "fig_amakna",
+   "hd": "hd_amakna"
+  },
+  "abraknydes_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_ivresse_combat"
+  },
+  "sidimote_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_sidimote_infernale"
+  },
+  "otomai_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_otomai"
+  },
+  "pandala_boss": {
+   "client": "loc_pandawafight",
+   "hd": "hd_ivresse_combat"
+  },
+  "kutan_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_sidimote_infernale"
+  },
+  "ilyzaelle_boss": {
+   "client": "fig_tower_final",
+   "hd": "hd_ivresse_combat"
+  }
+ },
+ "hd_tracks": {
+  "hd_ouverture": {
+   "id": "hd_ouverture",
+   "title": "Dofus Ouverture",
+   "album": "Dofus (OST, 2007)",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus/01 Dofus Ouverture.mp3"
+  },
+  "hd_amakna": {
+   "id": "hd_amakna",
+   "title": "Amakna",
+   "album": "Dofus (OST, 2007)",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus/04 Amakna.mp3"
+  },
+  "hd_combat_amakna": {
+   "id": "hd_combat_amakna",
+   "title": "Combat en Amakna",
+   "album": "Dofus (OST, 2007)",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus/05 Combat En Amakna.mp3"
+  },
+  "hd_ivresse_combat": {
+   "id": "hd_ivresse_combat",
+   "title": "L'ivresse du combat",
+   "album": "Dofus (OST, 2007)",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus/26 L'ivresse Du combat.mp3"
+  },
+  "hd_final": {
+   "id": "hd_final",
+   "title": "Dofus Final",
+   "album": "Dofus (OST, 2007)",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus/24 Dofus Final.mp3"
+  },
+  "hd_landes_sidimote": {
+   "id": "hd_landes_sidimote",
+   "title": "Les landes de Sidimote",
+   "album": "Dofus Oscura Vol. 1",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus Oscura Vol. 1/05 les landes de Sidimote.flac"
+  },
+  "hd_sidimote_infernale": {
+   "id": "hd_sidimote_infernale",
+   "title": "Sidimote infernale",
+   "album": "Dofus Oscura Vol. 1",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus Oscura Vol. 1/06 Sidimote infernale.flac"
+  },
+  "hd_belvedere": {
+   "id": "hd_belvedere",
+   "title": "Le belvédère d'Ilyzaelle",
+   "album": "Dofus Oscura Vol. 1",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus Oscura Vol. 1/16 Le belvédère d'Ilyzaelle.flac"
+  },
+  "hd_foret_pandala": {
+   "id": "hd_foret_pandala",
+   "title": "La Forêt de Pandala",
+   "album": "Dofus (OST, 2007)",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus/25 La Forêt De Pandala.mp3"
+  },
+  "hd_otomai": {
+   "id": "hd_otomai",
+   "title": "L'île d'Otomaï",
+   "album": "Dofus Oscura Vol. 2",
+   "composer": "Guillaume Pladys",
+   "source": "Dofus Oscura Vol. 2/03 L'île d'Otomaï.flac"
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "_doc": "Ordre de la campagne (cf. docs/DESIGN.md §8). 'playable' = carte construite. 'region' sert à la carte du monde.",
+ "maps": [
+  {
+   "id": "astrub_fields",
+   "name": "Champs d'Astrub",
+   "region": "Astrub",
+   "playable": true,
+   "waves": 10,
+   "size": 1.0
+  },
+  {
+   "id": "tainela",
+   "name": "Tainéla — Le berceau",
+   "region": "Tainéla",
+   "playable": true,
+   "waves": 11,
+   "size": 1.15
+  },
+  {
+   "id": "calanques_astrub",
+   "name": "Calanques d'Astrub",
+   "region": "Astrub",
+   "waves": 12,
+   "size": 1.21,
+   "playable": true
+  },
+  {
+   "id": "foret_amakna",
+   "name": "Forêt d'Amakna",
+   "region": "Amakna",
+   "waves": 13,
+   "size": 1.25,
+   "playable": true
+  },
+  {
+   "id": "scarafeuilles",
+   "name": "Plaine des Scarafeuilles",
+   "region": "Amakna",
+   "waves": 14,
+   "size": 1.29,
+   "playable": true
+  },
+  {
+   "id": "craqueleurs",
+   "name": "Montagne des Craqueleurs",
+   "region": "Amakna",
+   "waves": 14,
+   "size": 1.33,
+   "playable": true
+  },
+  {
+   "id": "cimetiere_amakna",
+   "name": "Le Cimetière d'Amakna",
+   "region": "Amakna",
+   "waves": 15,
+   "size": 1.36,
+   "playable": true
+  },
+  {
+   "id": "abraknydes",
+   "name": "Forêt des Abraknydes",
+   "region": "Forêt des Abraknydes",
+   "waves": 16,
+   "size": 1.39,
+   "playable": true
+  },
+  {
+   "id": "lande_sidimote",
+   "name": "Lande de Sidimote",
+   "region": "Lande de Sidimote",
+   "waves": 17,
+   "size": 1.41,
+   "playable": true
+  },
+  {
+   "id": "plage_corail",
+   "name": "Plage de Corail",
+   "region": "Île d'Otomaï",
+   "waves": 18,
+   "size": 1.44,
+   "playable": true
+  },
+  {
+   "id": "foret_pandala",
+   "name": "Forêt de Pandala",
+   "region": "Pandala",
+   "waves": 19,
+   "size": 1.46,
+   "playable": true
+  },
+  {
+   "id": "kitsounes",
+   "name": "Donjon des Kitsounes",
+   "region": "Pandala Terre",
+   "waves": 20,
+   "size": 1.48,
+   "playable": true
+  },
+  {
+   "id": "jungle_obscure",
+   "name": "Jungle Obscure",
+   "region": "Île d'Otomaï",
+   "waves": 21,
+   "size": 1.5,
+   "playable": true
+  },
+  {
+   "id": "cimetiere_tortures",
+   "name": "Cimetière des Torturés",
+   "region": "Lande de Sidimote",
+   "waves": 21,
+   "size": 1.52,
+   "playable": true
+  },
+  {
+   "id": "antre_peki_garou",
+   "name": "Antre du Péki Garou",
+   "region": "Pandala",
+   "waves": 22,
+   "size": 1.54,
+   "playable": true
+  },
+  {
+   "id": "sanctuaire_pandala",
+   "name": "Île de Grobe — Sanctuaire de Pandala",
+   "region": "Pandala",
+   "waves": 23,
+   "size": 1.56,
+   "playable": true
+  },
+  {
+   "id": "sanctuaire_kutan",
+   "name": "Sanctuaire de Qu'Tan",
+   "region": "Lande de Sidimote",
+   "waves": 24,
+   "size": 1.58,
+   "playable": true
+  },
+  {
+   "id": "belvedere",
+   "name": "Belvédère d'Ilyzaelle",
+   "region": "Cimes de Cania",
+   "waves": 25,
+   "size": 1.6,
+   "playable": true
+  }
+ ],
+ "_doc_progression": "EX-147 : nombre de vagues de 10 (1re carte) à 25 (18e) ; taille du champ de bataille de 1.0 à 1.6 × 2560×1440, croissance rapide au début (1 + 0,6·√(rang/17)) pour qu'elle se voie dès les premières cartes. Appliquée par tools/build/scale_map.py puis compose_map.py."
+}

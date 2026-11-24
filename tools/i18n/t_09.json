@@ -1,0 +1,41 @@
+{
+"Ah, un nouvel aventurier ! Je suis Ganymède. D'habitude, je fais visiter Incarnam, mais un Bouftou a mangé le panneau. Écoute bien, je ne le répéterai pas… enfin si, tant que tu n'auras pas gagné.": [
+ "Ah, a new adventurer! I'm Ganymede. I usually give tours of Incarnam, but a Gobball ate the signpost. Listen carefully, I won't say it twice… well, I will, until you win.",
+ "¡Ah, un nuevo aventurero! Soy Ganímedes. Normalmente enseño Incarnam, pero un Jalató se comió el cartel. Escucha bien, no lo repetiré… bueno, sí, hasta que ganes.",
+ "Ah, ein neuer Abenteurer! Ich bin Ganymed. Normalerweise führe ich durch Incarnam, aber ein Fresssack hat das Schild gefressen. Hör gut zu, ich sage es nicht zweimal… na gut, doch, bis du gewinnst.",
+ "Ah, um novo aventureiro! Eu sou Ganimedes. Normalmente mostro Incarnam, mas um Papatudo comeu a placa. Escuta bem, não vou repetir… bom, vou sim, até você vencer."],
+"Les monstres suivent le chemin jusqu'au bout de la carte. Chacun qui passe te coûte une vie : à zéro, c'est retour au Zaap le plus proche. En slip.": [
+ "Monsters follow the path to the end of the map. Each one that gets through costs you a life: at zero, it's back to the nearest Zaap. In your underpants.",
+ "Los monstruos siguen el camino hasta el final del mapa. Cada uno que pasa te cuesta una vida: a cero, vuelves al Zaap más cercano. En calzoncillos.",
+ "Die Monster folgen dem Weg bis ans Ende der Karte. Jedes, das durchkommt, kostet dich ein Leben: bei null geht's zurück zum nächsten Zaap. In Unterhosen.",
+ "Os monstros seguem o caminho até o fim do mapa. Cada um que passa te custa uma vida: no zero, é volta ao Zaap mais próximo. De cueca."],
+"Choisis une dalle pour y poster un aventurier : chaque classe a ses sorts. Les kamas des monstres vaincus paient les tours et leurs améliorations. Un Enutrof approuverait.": [
+ "Pick a slab to post an adventurer on: each class has its own spells. Kamas from defeated monsters pay for towers and their upgrades. An Enutrof would approve.",
+ "Elige una losa para apostar a un aventurero: cada clase tiene sus hechizos. Los kamas de los monstruos vencidos pagan las torres y sus mejoras. Un Anutrof lo aprobaría.",
+ "Wähle eine Platte, um einen Abenteurer aufzustellen: Jede Klasse hat ihre Zauber. Die Kamas besiegter Monster bezahlen Türme und Verbesserungen. Ein Enutrof wäre einverstanden.",
+ "Escolha uma laje para posicionar um aventureiro: cada classe tem seus feitiços. Os kamas dos monstros derrotados pagam as torres e suas melhorias. Um Enutrof aprovaria."],
+"Ton héros va où tu l'envoies, tes sorts (Dopeuls, Foudroiement) se lancent depuis le coin de l'écran, et la pause arrête le temps pour réfléchir. Même Bonta ne s'est pas bâtie en un tour.": [
+ "Your hero goes where you send them, your spells (Dopples, Lightning Strike) are cast from the corner of the screen, and pause stops time so you can think. Even Bonta wasn't built in one turn.",
+ "Tu héroe va adonde lo envíes, tus hechizos (Dopeuls, Fulminación) se lanzan desde la esquina de la pantalla, y la pausa detiene el tiempo para pensar. Ni Bonta se construyó en un turno.",
+ "Dein Held geht, wohin du ihn schickst, deine Zauber (Dubbels, Blitzschlag) wirkst du aus der Bildschirmecke, und die Pause hält die Zeit zum Nachdenken an. Auch Bonta wurde nicht in einem Zug erbaut.",
+ "Seu herói vai aonde você mandar, seus feitiços (Dopples, Fulminante) são lançados do canto da tela, e a pausa para o tempo para pensar. Nem Bonta foi construída em um turno."],
+"Quand tu es prêt, lance la bataille. Et si tu perds, on dira que c'était la faute du Tofu. Bonne chance !": [
+ "When you're ready, start the battle. And if you lose, we'll say it was the Tofu's fault. Good luck!",
+ "Cuando estés listo, lanza la batalla. Y si pierdes, diremos que fue culpa del Tofu. ¡Buena suerte!",
+ "Wenn du bereit bist, starte die Schlacht. Und wenn du verlierst, sagen wir, der Tofu war schuld. Viel Glück!",
+ "Quando estiver pronto, comece a batalha. E se perder, diremos que foi culpa do Tofu. Boa sorte!"],
+"Faire rouler les rondins sur le chemin : les monstres dessous sont assommés 3 s.": [
+ "Roll the logs onto the path: monsters underneath are stunned for 3 s.",
+ "Haz rodar los troncos por el camino: los monstruos debajo quedan aturdidos 3 s.",
+ "Rolle die Stämme auf den Weg: Monster darunter sind 3 s betäubt.",
+ "Role os troncos pelo caminho: os monstros embaixo ficam atordoados por 3 s."],
+"Ganymède": ["Ganymede", "Ganímedes", "Ganymed", "Ganimedes"],
+"Glissez le doigt sur le chemin, relâchez pour lancer le sort": ["Slide your finger onto the path, lift it to cast the spell", "Desliza el dedo hasta el camino y levántalo para lanzar el hechizo", "Zieh den Finger auf den Weg und lass los, um den Zauber zu wirken", "Deslize o dedo até o caminho e solte para lançar o feitiço"],
+"Menu": ["Menu", "Menú", "Menü", "Menu"],
+"Passer": ["Skip", "Saltar", "Überspringen", "Pular"],
+"Pause : le temps s'arrête, vous pouvez construire et préparer vos coups": ["Pause: time stops, you can build and plan your moves", "Pausa: el tiempo se detiene, puedes construir y preparar tus jugadas", "Pause: Die Zeit steht still, du kannst bauen und deine Züge planen", "Pausa: o tempo para, você pode construir e preparar suas jogadas"],
+"Placez vos tours, déplacez vos personnages, préparez vos sorts": ["Place your towers, move your characters, prepare your spells", "Coloca tus torres, mueve tus personajes, prepara tus hechizos", "Stell deine Türme auf, bewege deine Figuren, bereite deine Zauber vor", "Posicione suas torres, mova seus personagens, prepare seus feitiços"],
+"Rondins empilés": ["Stacked logs", "Troncos apilados", "Gestapelte Stämme", "Troncos empilhados"],
+"Suivant": ["Next", "Siguiente", "Weiter", "Próximo"],
+"À l'attaque !": ["Charge!", "¡Al ataque!", "Zum Angriff!", "Ao ataque!"]
+}

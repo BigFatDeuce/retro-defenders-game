@@ -1,0 +1,1304 @@
+{
+"  %s BOSS": [
+"  %s BOSS",
+"  %s JEFE",
+"  %s BOSS",
+"  %s CHEFE"
+],
+"  (+%d regagnées)": [
+"  (+%d regained)",
+"  (+%d recuperadas)",
+"  (+%d zurückgewonnen)",
+"  (+%d recuperadas)"
+],
+"  (au premier rang)": [
+"  (at rank 1)",
+"  (en el primer rango)",
+"  (auf Rang 1)",
+"  (no primeiro nível)"
+],
+"  Défi « %s » : %s": [
+"  Challenge “%s”: %s",
+"  Desafío «%s»: %s",
+"  Herausforderung „%s“: %s",
+"  Desafio “%s”: %s"
+],
+"  Objet": [
+"  Item",
+"  Objeto",
+"  Gegenstand",
+"  Item"
+],
+"  ·  %d monstre dans la zone": [
+"  ·  %d monster in the area",
+"  ·  %d monstruo en la zona",
+"  ·  %d Monster im Bereich",
+"  ·  %d monstro na área"
+],
+"  ·  %d monstres dans la zone": [
+"  ·  %d monsters in the area",
+"  ·  %d monstruos en la zona",
+"  ·  %d Monster im Bereich",
+"  ·  %d monstros na área"
+],
+"  ·  %d point !": [
+"  ·  %d point!",
+"  ·  ¡%d punto!",
+"  ·  %d Punkt!",
+"  ·  %d ponto!"
+],
+"  ·  %d points !": [
+"  ·  %d points!",
+"  ·  ¡%d puntos!",
+"  ·  %d Punkte!",
+"  ·  %d pontos!"
+],
+"  ·  Défi : %s": [
+"  ·  Challenge: %s",
+"  ·  Desafío: %s",
+"  ·  Herausforderung: %s",
+"  ·  Desafio: %s"
+],
+"  ·  Défi : %s — %s": [
+"  ·  Challenge: %s — %s",
+"  ·  Desafío: %s — %s",
+"  ·  Herausforderung: %s — %s",
+"  ·  Desafio: %s — %s"
+],
+"  ·  Titre : %s": [
+"  ·  Title: %s",
+"  ·  Título: %s",
+"  ·  Titel: %s",
+"  ·  Título: %s"
+],
+"  ·  aucun monstre dans la zone": [
+"  ·  no monster in the area",
+"  ·  ningún monstruo en la zona",
+"  ·  kein Monster im Bereich",
+"  ·  nenhum monstro na área"
+],
+"  ·  héros : ": [
+"  ·  hero: ",
+"  ·  héroe: ",
+"  ·  Held: ",
+"  ·  herói: "
+],
+"  ·  titre « %s »": [
+"  ·  title “%s”",
+"  ·  título «%s»",
+"  ·  Titel „%s“",
+"  ·  título “%s”"
+],
+"  —  BOSS": [
+"  —  BOSS",
+"  —  JEFE",
+"  —  BOSS",
+"  —  CHEFE"
+],
+" S'enfouit et ressort plus loin.": [
+" Burrows and resurfaces further on.",
+" Se entierra y reaparece más adelante.",
+" Gräbt sich ein und taucht weiter vorn wieder auf.",
+" Enterra-se e reaparece mais à frente."
+],
+"% Dommages": [
+"% Damage",
+"% Daños",
+"% Schaden",
+"% Dano"
+],
+"% Résistance Air": [
+"% Air Resistance",
+"% Resistencia Aire",
+"% Luftresistenz",
+"% Resistência Ar"
+],
+"% Résistance Eau": [
+"% Water Resistance",
+"% Resistencia Agua",
+"% Wasserresistenz",
+"% Resistência Água"
+],
+"% Résistance Feu": [
+"% Fire Resistance",
+"% Resistencia Fuego",
+"% Feuerresistenz",
+"% Resistência Fogo"
+],
+"% Résistance Neutre": [
+"% Neutral Resistance",
+"% Resistencia Neutral",
+"% Neutrale Resistenz",
+"% Resistência Neutra"
+],
+"% Résistance Terre": [
+"% Earth Resistance",
+"% Resistencia Tierra",
+"% Erdresistenz",
+"% Resistência Terra"
+],
+"%.2f/s  ·  portée %d": [
+"%.2f/s  ·  range %d",
+"%.2f/s  ·  alcance %d",
+"%.2f/s  ·  Reichweite %d",
+"%.2f/s  ·  alcance %d"
+],
+"%d / %d cartes  ·  %d ★": [
+"%d / %d maps  ·  %d ★",
+"%d / %d mapas  ·  %d ★",
+"%d / %d Karten  ·  %d ★",
+"%d / %d mapas  ·  %d ★"
+],
+"%d / %d débloqués": [
+"%d / %d unlocked",
+"%d / %d desbloqueados",
+"%d / %d freigeschaltet",
+"%d / %d desbloqueados"
+],
+"%d / %d monstres rencontrés": [
+"%d / %d monsters met",
+"%d / %d monstruos vistos",
+"%d / %d Monster getroffen",
+"%d / %d monstros encontrados"
+],
+"%d h %02d min": [
+"%d h %02d min",
+"%d h %02d min",
+"%d Std. %02d Min.",
+"%d h %02d min"
+],
+"%d kamas": [
+"%d kamas",
+"%d kamas",
+"%d Kamas",
+"%d kamas"
+],
+"%d min": [
+"%d min",
+"%d min",
+"%d Min.",
+"%d min"
+],
+"%d touché": [
+"%d hit",
+"%d alcanzado",
+"%d getroffen",
+"%d atingido"
+],
+"%d touchés": [
+"%d hit",
+"%d alcanzados",
+"%d getroffen",
+"%d atingidos"
+],
+"%d vagues": [
+"%d waves",
+"%d oleadas",
+"%d Wellen",
+"%d ondas"
+],
+"%d vagues  ·  %d vies  ·  %d kamas": [
+"%d waves  ·  %d lives  ·  %d kamas",
+"%d oleadas  ·  %d vidas  ·  %d kamas",
+"%d Wellen  ·  %d Leben  ·  %d Kamas",
+"%d ondas  ·  %d vidas  ·  %d kamas"
+],
+"%d ★ à dépenser": [
+"%d ★ to spend",
+"%d ★ por gastar",
+"%d ★ zu vergeben",
+"%d ★ para gastar"
+],
+"%d–%d dégâts autour de lui": [
+"%d–%d damage around it",
+"%d–%d de daño a su alrededor",
+"%d–%d Schaden um ihn herum",
+"%d–%d de dano ao redor"
+],
+"%d–%d dégâts en zone sur la cible": [
+"%d–%d area damage on the target",
+"%d–%d de daño en zona al objetivo",
+"%d–%d Flächenschaden am Ziel",
+"%d–%d de dano em área no alvo"
+],
+"%d–%d · portée %d": [
+"%d–%d · range %d",
+"%d–%d · alcance %d",
+"%d–%d · Reichweite %d",
+"%d–%d · alcance %d"
+],
+"%s   ·   %d point de héros à dépenser": [
+"%s   ·   %d hero point to spend",
+"%s   ·   %d punto de héroe por gastar",
+"%s   ·   %d Heldenpunkt zu vergeben",
+"%s   ·   %d ponto de herói para gastar"
+],
+"%s   ·   %d points de héros à dépenser": [
+"%s   ·   %d hero points to spend",
+"%s   ·   %d puntos de héroe por gastar",
+"%s   ·   %d Heldenpunkte zu vergeben",
+"%s   ·   %d pontos de herói para gastar"
+],
+"%s  Appel anticipé disponible !": [
+"%s  Early call available!",
+"%s  ¡Llamada anticipada disponible!",
+"%s  Frühruf verfügbar!",
+"%s  Chamada antecipada disponível!"
+],
+"%s  Campagne rétablie jusqu'à : %s": [
+"%s  Campaign restored up to: %s",
+"%s  Campaña restablecida hasta: %s",
+"%s  Kampagne wiederhergestellt bis: %s",
+"%s  Campanha restaurada até: %s"
+],
+"%s  Cible : %s": [
+"%s  Target: %s",
+"%s  Objetivo: %s",
+"%s  Ziel: %s",
+"%s  Alvo: %s"
+],
+"%s  Mode Dieu : tout est débloqué": [
+"%s  God mode: everything is unlocked",
+"%s  Modo Dios: todo desbloqueado",
+"%s  Gottmodus: alles freigeschaltet",
+"%s  Modo Deus: tudo desbloqueado"
+],
+"%s  Partie en cours : l'équipe et le héros ne peuvent plus changer": [
+"%s  Game in progress: the team and hero can no longer change",
+"%s  Partida en curso: el equipo y el héroe ya no pueden cambiar",
+"%s  Laufende Partie: Team und Held sind festgelegt",
+"%s  Partida em andamento: a equipe e o herói não podem mais mudar"
+],
+"%s  Ralliement": [
+"%s  Rally",
+"%s  Reunión",
+"%s  Sammelpunkt",
+"%s  Reunião"
+],
+"%s  Recharge %d s.": [
+"%s  Cooldown %d s.",
+"%s  Recarga %d s.",
+"%s  Abklingzeit %d s.",
+"%s  Recarga %d s."
+],
+"%s  Sauvegarde importée.": [
+"%s  Save imported.",
+"%s  Partida importada.",
+"%s  Spielstand importiert.",
+"%s  Progresso importado."
+],
+"%s  Vendre  +%d": [
+"%s  Sell  +%d",
+"%s  Vender  +%d",
+"%s  Verkaufen  +%d",
+"%s  Vender  +%d"
+],
+"%s  ·  niveau %d": [
+"%s  ·  level %d",
+"%s  ·  nivel %d",
+"%s  ·  Stufe %d",
+"%s  ·  nível %d"
+],
+"%s  ·  recharge %d s": [
+"%s  ·  cooldown %d s",
+"%s  ·  recarga %d s",
+"%s  ·  Abklingzeit %d s",
+"%s  ·  recarga %d s"
+],
+"%s  ·  titre « %s »": [
+"%s  ·  title “%s”",
+"%s  ·  título «%s»",
+"%s  ·  Titel „%s“",
+"%s  ·  título “%s”"
+],
+"%s  ·  vague %d / %d": [
+"%s  ·  wave %d / %d",
+"%s  ·  oleada %d / %d",
+"%s  ·  Welle %d / %d",
+"%s  ·  onda %d / %d"
+],
+"%s  Équipe de la course : %s%s": [
+"%s  Run team: %s%s",
+"%s  Equipo de la partida: %s%s",
+"%s  Team des Laufs: %s%s",
+"%s  Equipe da corrida: %s%s"
+],
+"%s  Évolutions": [
+"%s  Evolutions",
+"%s  Evoluciones",
+"%s  Entwicklungen",
+"%s  Evoluções"
+],
+"%s +%d kamas · sorts −%d s%s": [
+"%s +%d kamas · spells −%d s%s",
+"%s +%d kamas · hechizos −%d s%s",
+"%s +%d Kamas · Zauber −%d s%s",
+"%s +%d kamas · feitiços −%d s%s"
+],
+"%s Dopeuls": [
+"%s Dopples",
+"%s Dopeuls",
+"%s Dubbels",
+"%s Dopples"
+],
+"%s Envoyer le héros ici": [
+"%s Send the hero here",
+"%s Enviar al héroe aquí",
+"%s Held hierher schicken",
+"%s Enviar o herói aqui"
+],
+"%s Foudroiement": [
+"%s Lightning Strike",
+"%s Fulminación",
+"%s Blitzschlag",
+"%s Fulminante"
+],
+"%s Point de ralliement": [
+"%s Rally point",
+"%s Punto de reunión",
+"%s Sammelpunkt",
+"%s Ponto de reunião"
+],
+"%s approche...": [
+"%s approaches...",
+"%s se acerca...",
+"%s naht...",
+"%s se aproxima..."
+],
+"%s disponible !": [
+"%s available!",
+"¡%s disponible!",
+"%s verfügbar!",
+"%s disponível!"
+],
+"%s vaincu !": [
+"%s defeated!",
+"¡%s derrotado!",
+"%s besiegt!",
+"%s derrotado!"
+],
+"%s verrouillé": [
+"%s locked",
+"%s bloqueado",
+"%s gesperrt",
+"%s bloqueado"
+],
+"%s — clic pour retirer": [
+"%s — click to remove",
+"%s — clic para quitar",
+"%s — Klick zum Entfernen",
+"%s — clique para remover"
+],
+"%s — niveau %d\nCliquez puis cliquez sur la carte pour le déplacer.": [
+"%s — level %d\nClick, then click on the map to move it.",
+"%s — nivel %d\nHaz clic y luego clic en el mapa para moverlo.",
+"%s — Stufe %d\nKlicken, dann auf die Karte klicken, um ihn zu bewegen.",
+"%s — nível %d\nClique e depois clique no mapa para movê-lo."
+],
+"%s — sort spécial de %s  [F]\n%s\nRecharge : %d s": [
+"%s — special spell of %s  [F]\n%s\nCooldown: %d s",
+"%s — hechizo especial de %s  [F]\n%s\nRecarga: %d s",
+"%s — Spezialzauber von %s  [F]\n%s\nAbklingzeit: %d s",
+"%s — feitiço especial de %s  [F]\n%s\nRecarga: %d s"
+],
+"+%d %% PV des invocations": [
+"+%d %% summon HP",
+"+%d %% PDV de las invocaciones",
+"+%d %% LP der Beschwörungen",
+"+%d %% PV das invocações"
+],
+"+%d %% coups critiques": [
+"+%d %% critical hits",
+"+%d %% golpes críticos",
+"+%d %% kritische Treffer",
+"+%d %% golpes críticos"
+],
+"+%d %% de PV des invocations": [
+"+%d %% summon HP",
+"+%d %% de PDV de las invocaciones",
+"+%d %% LP der Beschwörungen",
+"+%d %% de PV das invocações"
+],
+"+%d %% de dégâts pour toutes les tours": [
+"+%d %% damage for every tower",
+"+%d %% de daño para todas las torres",
+"+%d %% Schaden für alle Türme",
+"+%d %% de dano para todas as torres"
+],
+"+%d %% de portée": [
+"+%d %% range",
+"+%d %% de alcance",
+"+%d %% Reichweite",
+"+%d %% de alcance"
+],
+"+%d %% dégâts": [
+"+%d %% damage",
+"+%d %% daño",
+"+%d %% Schaden",
+"+%d %% dano"
+],
+"+%d %% dégâts Air": [
+"+%d %% Air damage",
+"+%d %% daño Aire",
+"+%d %% Luftschaden",
+"+%d %% dano Ar"
+],
+"+%d %% dégâts Eau": [
+"+%d %% Water damage",
+"+%d %% daño Agua",
+"+%d %% Wasserschaden",
+"+%d %% dano Água"
+],
+"+%d %% dégâts Feu": [
+"+%d %% Fire damage",
+"+%d %% daño Fuego",
+"+%d %% Feuerschaden",
+"+%d %% dano Fogo"
+],
+"+%d %% dégâts Neutre": [
+"+%d %% Neutral damage",
+"+%d %% daño Neutral",
+"+%d %% neutraler Schaden",
+"+%d %% dano Neutro"
+],
+"+%d %% dégâts Terre": [
+"+%d %% Earth damage",
+"+%d %% daño Tierra",
+"+%d %% Erdschaden",
+"+%d %% dano Terra"
+],
+"+%d %% kamas sur ses éliminations": [
+"+%d %% kamas on its kills",
+"+%d %% kamas por sus eliminaciones",
+"+%d %% Kamas für seine Siege",
+"+%d %% kamas por suas eliminações"
+],
+"+%d %% résistance des invocations": [
+"+%d %% summon resistance",
+"+%d %% resistencia de las invocaciones",
+"+%d %% Resistenz der Beschwörungen",
+"+%d %% resistência das invocações"
+],
+"+%d %% vitesse d'attaque": [
+"+%d %% attack speed",
+"+%d %% velocidad de ataque",
+"+%d %% Angriffstempo",
+"+%d %% velocidade de ataque"
+],
+"+%d PV/s aux invocations": [
+"+%d HP/s to summons",
+"+%d PDV/s a las invocaciones",
+"+%d LP/s für Beschwörungen",
+"+%d PV/s às invocações"
+],
+"+%d dégâts par coup": [
+"+%d damage per hit",
+"+%d de daño por golpe",
+"+%d Schaden pro Treffer",
+"+%d de dano por golpe"
+],
+"+%d invocation": [
+"+%d summon",
+"+%d invocación",
+"+%d Beschwörung",
+"+%d invocação"
+],
+"+%d kamas": [
+"+%d kamas",
+"+%d kamas",
+"+%d Kamas",
+"+%d kamas"
+],
+"+%d kamas au début de chaque carte": [
+"+%d kamas at the start of each map",
+"+%d kamas al empezar cada mapa",
+"+%d Kamas zu Beginn jeder Karte",
+"+%d kamas no início de cada mapa"
+],
+"+%d points  ·  %d au total": [
+"+%d points  ·  %d in total",
+"+%d puntos  ·  %d en total",
+"+%d Punkte  ·  %d insgesamt",
+"+%d pontos  ·  %d no total"
+],
+"+%d portée": [
+"+%d range",
+"+%d alcance",
+"+%d Reichweite",
+"+%d alcance"
+],
+"+%d vies au début de chaque carte": [
+"+%d lives at the start of each map",
+"+%d vidas al empezar cada mapa",
+"+%d Leben zu Beginn jeder Karte",
+"+%d vidas no início de cada mapa"
+],
+"+%d%% cadence alliée": [
+"+%d%% allied attack rate",
+"+%d%% cadencia aliada",
+"+%d%% verbündetes Tempo",
+"+%d%% cadência aliada"
+],
+"+%d%% critiques": [
+"+%d%% criticals",
+"+%d%% críticos",
+"+%d%% kritische Treffer",
+"+%d%% críticos"
+],
+"+1 kama par monstre vaincu à portée.": [
+"+1 kama per monster defeated in range.",
+"+1 kama por monstruo derrotado a su alcance.",
+"+1 Kama pro besiegtem Monster in Reichweite.",
+"+1 kama por monstro derrotado ao alcance."
+],
+"+1 rang": [
+"+1 rank",
+"+1 rango",
+"+1 Rang",
+"+1 nível"
+],
+"+15 % de dégâts pour la tour posée ici": [
+"+15 % damage for the tower built here",
+"+15 % de daño para la torre construida aquí",
+"+15 % Schaden für den hier gebauten Turm",
+"+15 % de dano para a torre construída aqui"
+],
+"+20 % de portée pour la tour posée ici": [
+"+20 % range for the tower built here",
+"+20 % de alcance para la torre construida aquí",
+"+20 % Reichweite für den hier gebauten Turm",
+"+20 % de alcance para a torre construída aqui"
+],
+"+25 % dégâts, +10 % vitesse d'attaque par rang": [
+"+25 % damage, +10 % attack speed per rank",
+"+25 % daño, +10 % velocidad de ataque por rango",
+"+25 % Schaden, +10 % Angriffstempo pro Rang",
+"+25 % dano, +10 % velocidade de ataque por nível"
+],
+"+25 % dégâts, −15 % recharge par rang": [
+"+25 % damage, −15 % cooldown per rank",
+"+25 % daño, −15 % recarga por rango",
+"+25 % Schaden, −15 % Abklingzeit pro Rang",
+"+25 % dano, −15 % recarga por nível"
+],
+"+3 kamas par monstre vaincu à portée.": [
+"+3 kamas per monster defeated in range.",
+"+3 kamas por monstruo derrotado a su alcance.",
+"+3 Kamas pro besiegtem Monster in Reichweite.",
+"+3 kamas por monstro derrotado ao alcance."
+],
+", brûle": [
+", burns",
+", quema",
+", verbrennt",
+", queima"
+],
+", ralentit": [
+", slows",
+", ralentiza",
+", verlangsamt",
+", desacelera"
+],
+", repousse": [
+", pushes back",
+", repele",
+", stößt zurück",
+", repele"
+],
+", étourdit": [
+", stuns",
+", aturde",
+", betäubt",
+", atordoa"
+],
+"10 vies seulement, aucune vie regagnée entre les étapes.": [
+"Only 10 lives, none regained between stages.",
+"Solo 10 vidas, ninguna recuperada entre etapas.",
+"Nur 10 Leben, keine zwischen den Etappen zurück.",
+"Apenas 10 vidas, nenhuma recuperada entre etapas."
+],
+"25 % de kamas de départ en moins.": [
+"25 % fewer starting kamas.",
+"25 % menos kamas iniciales.",
+"25 % weniger Start-Kamas.",
+"25 % menos kamas iniciais."
+],
+"30 % de monstres en plus.": [
+"30 % more monsters.",
+"30 % más monstruos.",
+"30 % mehr Monster.",
+"30 % mais monstros."
+],
+"35 % de résistance Neutre, très faible à l'Air. Un Boufton s'en échappe à sa mort.": [
+"35 % Neutral resistance, very weak to Air. A Gobbly escapes from it when it dies.",
+"35 % de resistencia Neutral, muy débil al Aire. Un Jalatín escapa al morir.",
+"35 % neutrale Resistenz, sehr luftanfällig. Beim Tod entkommt ein Fresssäckchen.",
+"35 % de resistência Neutra, muito fraco ao Ar. Um Gobbly escapa ao morrer."
+],
+"60 % de résistance Air (100 % dans le client), faible au Terre. Invoque des Flammèches.": [
+"60 % Air resistance (100 % in the original game), weak to Earth. Summons Sparks.",
+"60 % de resistencia Aire (100 % en el juego original), débil a la Tierra. Invoca Chispas.",
+"60 % Luftresistenz (100 % im Originalspiel), erdanfällig. Beschwört Flämmchen.",
+"60 % de resistência Ar (100 % no jogo original), fraco à Terra. Invoca Faíscas."
+],
+"60 % de résistance Eau (100 % dans le client), faible au Feu. Invoque des Flammèches.": [
+"60 % Water resistance (100 % in the original game), weak to Fire. Summons Sparks.",
+"60 % de resistencia Agua (100 % en el juego original), débil al Fuego. Invoca Chispas.",
+"60 % Wasserresistenz (100 % im Originalspiel), feueranfällig. Beschwört Flämmchen.",
+"60 % de resistência Água (100 % no jogo original), fraco ao Fogo. Invoca Faíscas."
+],
+"60 % de résistance Feu (100 % dans le client), faible au Eau. Invoque des Flammèches.": [
+"60 % Fire resistance (100 % in the original game), weak to Water. Summons Sparks.",
+"60 % de resistencia Fuego (100 % en el juego original), débil al Agua. Invoca Chispas.",
+"60 % Feuerresistenz (100 % im Originalspiel), wasseranfällig. Beschwört Flämmchen.",
+"60 % de resistência Fogo (100 % no jogo original), fraco à Água. Invoca Faíscas."
+],
+"60 % de résistance Terre (100 % dans le client), faible au Air. Invoque des Flammèches.": [
+"60 % Earth resistance (100 % in the original game), weak to Air. Summons Sparks.",
+"60 % de resistencia Tierra (100 % en el juego original), débil al Aire. Invoca Chispas.",
+"60 % Erdresistenz (100 % im Originalspiel), luftanfällig. Beschwört Flämmchen.",
+"60 % de resistência Terra (100 % no jogo original), fraco ao Ar. Invoca Faíscas."
+],
+"Abandonner": [
+"Give up",
+"Abandonar",
+"Aufgeben",
+"Desistir"
+],
+"Abandonner cette partie": [
+"Give up this game",
+"Abandonar esta partida",
+"Diese Partie aufgeben",
+"Desistir desta partida"
+],
+"Abandonner la course": [
+"Give up the run",
+"Abandonar la partida",
+"Lauf aufgeben",
+"Desistir da corrida"
+],
+"Abandonner la partie": [
+"Give up the game",
+"Abandonar la partida",
+"Partie aufgeben",
+"Desistir da partida"
+],
+"Abattre l'arbre des pendus en travers de l'allée : les monstres dessous sont assommés 4 s.": [
+"Fell the hanging tree across the path: monsters beneath are knocked out for 4 s.",
+"Derriba el árbol de los ahorcados sobre el camino: los monstruos debajo quedan aturdidos 4 s.",
+"Fälle den Galgenbaum quer über den Weg: Monster darunter sind 4 s betäubt.",
+"Derrube a árvore dos enforcados sobre o caminho: os monstros embaixo ficam atordoados por 4 s."
+],
+"Abattre l'arbre en travers du sentier : les monstres dessous sont assommés 4 s.": [
+"Fell the tree across the trail: monsters beneath are knocked out for 4 s.",
+"Derriba el árbol sobre el sendero: los monstruos debajo quedan aturdidos 4 s.",
+"Fälle den Baum quer über den Pfad: Monster darunter sind 4 s betäubt.",
+"Derrube a árvore sobre a trilha: os monstros embaixo ficam atordoados por 4 s."
+],
+"Aboie et pousse la meute : +45 % de vitesse 4 s.": [
+"Barks and drives the pack: +45 % speed for 4 s.",
+"Ladra y empuja a la manada: +45 % de velocidad 4 s.",
+"Bellt und treibt das Rudel an: +45 % Tempo für 4 s.",
+"Late e empurra a matilha: +45 % de velocidade por 4 s."
+],
+"Affichage": [
+"Display",
+"Pantalla",
+"Anzeige",
+"Tela"
+],
+"Afficher les dégâts": [
+"Show damage",
+"Mostrar el daño",
+"Schaden anzeigen",
+"Mostrar o dano"
+],
+"Agacé !": [
+"Annoyed!",
+"¡Irritado!",
+"Genervt!",
+"Irritado!"
+],
+"Agilité": [
+"Agility",
+"Agilidad",
+"Flinkheit",
+"Agilidade"
+],
+"Agneau du berceau : court vite et arrive en troupeau.": [
+"Lamb of the cradle: runs fast and comes in flocks.",
+"Cordero de la cuna: corre rápido y llega en rebaño.",
+"Lamm der Wiege: läuft schnell und kommt in Herden.",
+"Cordeiro do berço: corre rápido e chega em rebanho."
+],
+"Air": [
+"Air",
+"Aire",
+"Luft",
+"Ar"
+],
+"Allumer la lanterne des esprits : les fantômes de la zone s'y attardent, ralentis 5 s.": [
+"Light the spirit lantern: ghosts in the area linger, slowed for 5 s.",
+"Enciende el farol de los espíritus: los fantasmas de la zona se demoran, ralentizados 5 s.",
+"Entzünde die Geisterlaterne: Geister im Bereich verweilen, 5 s verlangsamt.",
+"Acenda a lanterna dos espíritos: os fantasmas da área se demoram, lentos por 5 s."
+],
+"Amateur de défis": [
+"Challenge Lover",
+"Amante de los desafíos",
+"Herausforderungsfan",
+"Amante de desafios"
+],
+"Améliorations": [
+"Upgrades",
+"Mejoras",
+"Verbesserungen",
+"Melhorias"
+],
+"Améliorer   %d": [
+"Upgrade   %d",
+"Mejorar   %d",
+"Verbessern   %d",
+"Melhorar   %d"
+],
+"Améliorer pour %d étoile": [
+"Upgrade for %d star",
+"Mejorar por %d estrella",
+"Für %d Stern verbessern",
+"Melhorar por %d estrela"
+],
+"Améliorer pour %d étoiles": [
+"Upgrade for %d stars",
+"Mejorar por %d estrellas",
+"Für %d Sterne verbessern",
+"Melhorar por %d estrelas"
+],
+"Annuler": [
+"Cancel",
+"Cancelar",
+"Abbrechen",
+"Cancelar"
+],
+"Anti-élite": [
+"Anti-elite",
+"Antiélite",
+"Anti-Elite",
+"Antielite"
+],
+"Antre du Péki Garou": [
+"Peki Garou's Lair",
+"Guarida del Peki Lobo",
+"Höhle des Peki-Garou",
+"Covil do Peki Garou"
+],
+"Appel anticipé !": [
+"Early call!",
+"¡Llamada anticipada!",
+"Frühruf!",
+"Chamada antecipada!"
+],
+"Appel anticipé dans %s s%s": [
+"Early call in %s s%s",
+"Llamada anticipada en %s s%s",
+"Frühruf in %s s%s",
+"Chamada antecipada em %s s%s"
+],
+"Appel de la meute": [
+"Call of the Pack",
+"Llamada de la manada",
+"Ruf des Rudels",
+"Chamado da matilha"
+],
+"Appel du Roi": [
+"Call of the King",
+"Llamada del Rey",
+"Ruf des Königs",
+"Chamado do Rei"
+],
+"Appel du récif": [
+"Call of the Reef",
+"Llamada del arrecife",
+"Ruf des Riffs",
+"Chamado do recife"
+],
+"Appeler la vague %d  ▶": [
+"Call wave %d  ▶",
+"Llamar la oleada %d  ▶",
+"Welle %d rufen  ▶",
+"Chamar a onda %d  ▶"
+],
+"Appelez la vague maintenant : kamas en plus et sorts rechargés plus vite.": [
+"Call the wave now: extra kamas and faster spell cooldowns.",
+"Llama la oleada ahora: kamas extra y hechizos recargados más rápido.",
+"Rufe die Welle jetzt: mehr Kamas und schnellere Zauber.",
+"Chame a onda agora: kamas extras e feitiços recarregados mais rápido."
+],
+"Après la 1re vague": [
+"After the 1st wave",
+"Tras la 1.ª oleada",
+"Nach der 1. Welle",
+"Após a 1.ª onda"
+],
+"Araignée des prés, 6 PM : file entre les tours.": [
+"Meadow spider, 6 MP: slips between the towers.",
+"Araña de los prados, 6 PM: se cuela entre las torres.",
+"Wiesenspinne, 6 BP: huscht zwischen den Türmen hindurch.",
+"Aranha dos prados, 6 PM: passa entre as torres."
+],
+"Arakne de Pandala : résiste à tout (30 %), son Empoisonnement ronge les invocations qui la bloquent.": [
+"Pandala Arachnee: resists everything (30 %); its Poisoning eats away at summons blocking it.",
+"Arakna de Pandala: resiste a todo (30 %); su Envenenamiento corroe a las invocaciones que la bloquean.",
+"Pandala-Arachnee: widersteht allem (30 %); ihre Vergiftung zersetzt Beschwörungen, die sie blockieren.",
+"Arakne de Pandala: resiste a tudo (30 %); seu Envenenamento corrói as invocações que a bloqueiam."
+],
+"Arakne des Abraknydes : fait pousser des Champas Verts ; faible à la Terre.": [
+"Treechnid Arachnee: grows Green Mushds; weak to Earth.",
+"Arakna de los Abráknidos: hace crecer Champiñones Verdes; débil a la Tierra.",
+"Astaknyden-Arachnee: lässt Grüne Pilze wachsen; erdanfällig.",
+"Arakne dos Treechnid: faz crescer Cogumelos Verdes; fraca à Terra."
+],
+"Arakne géante faite de bois : bondit en avant ; faible à la Terre et à l'Eau.": [
+"Giant wooden Arachnee: leaps forward; weak to Earth and Water.",
+"Arakna gigante de madera: salta hacia delante; débil a la Tierra y al Agua.",
+"Riesige Holz-Arachnee: springt nach vorn; erd- und wasseranfällig.",
+"Arakne gigante de madeira: salta para a frente; fraca à Terra e à Água."
+],
+"Arbre ancien de la forêt : appelle des Araknes, se reconstitue et englue les tours de sève. Faible au Feu et à l'Air.": [
+"Ancient tree of the forest: calls Arachnees, regrows and glues towers with sap. Weak to Fire and Air.",
+"Árbol antiguo del bosque: llama a Araknas, se regenera y pega las torres con savia. Débil al Fuego y al Aire.",
+"Uralter Waldbaum: ruft Arachneen, wächst nach und verklebt Türme mit Harz. Feuer- und luftanfällig.",
+"Árvore antiga da floresta: chama Araknes, regenera-se e cola as torres com seiva. Fraca ao Fogo e ao Ar."
+],
+"Arbre des pendus": [
+"Hanging Tree",
+"Árbol de los ahorcados",
+"Galgenbaum",
+"Árvore dos enforcados"
+],
+"Arbre noir de la Jungle Obscure : plante des Chiendents, empeste les tours et se régénère ; faible à l'Eau.": [
+"Black tree of the Dark Jungle: plants Weeds, stinks out the towers and regenerates; weak to Water.",
+"Árbol negro de la Oscura Jungla: planta Gramas, apesta a las torres y se regenera; débil al Agua.",
+"Schwarzer Baum des Dunklen Dschungels: pflanzt Quecken, verpestet die Türme und regeneriert sich; wasseranfällig.",
+"Árvore negra da Selva Obscura: planta Ervas Daninhas, empesteia as torres e se regenera; fraca à Água."
+],
+"Arbre à abattre": [
+"Tree to Fell",
+"Árbol que derribar",
+"Baum zum Fällen",
+"Árvore a derrubar"
+],
+"Arc Ardent": [
+"Blazing Bow",
+"Arco Ardiente",
+"Glühender Bogen",
+"Arco Ardente"
+],
+"Arc Punitif": [
+"Punitive Bow",
+"Arco Punitivo",
+"Strafender Bogen",
+"Arco Punitivo"
+],
+"Archer du Belvédère : gêne les tours et porte secours aux siens ; faible à l'Eau et à l'Air.": [
+"Archer of the Belvedere: hinders towers and comes to its allies' aid; weak to Water and Air.",
+"Arquero del Belvedere: estorba a las torres y socorre a los suyos; débil al Agua y al Aire.",
+"Bogenschütze des Belvedere: behindert Türme und hilft den Seinen; wasser- und luftanfällig.",
+"Arqueiro do Belvedere: atrapalha as torres e socorre os seus; fraco à Água e ao Ar."
+],
+"Archer maudit : sa Flèche Souillée freine les tours ; faible à l'Eau et à l'Air.": [
+"Cursed archer: its Dirty Arrow slows towers down; weak to Water and Air.",
+"Arquero maldito: su Flecha Mancillada frena a las torres; débil al Agua y al Aire.",
+"Verfluchter Bogenschütze: sein Besudelter Pfeil bremst Türme; wasser- und luftanfällig.",
+"Arqueiro amaldiçoado: sua Flecha Imunda freia as torres; fraco à Água e ao Ar."
+],
+"Archi-monstre des Chafers : mène ses frères à la charge.": [
+"Chafer archmonster: leads its brothers into the charge.",
+"Archimonstruo de los Chafers: lleva a sus hermanos a la carga.",
+"Archmonster der Chafer: führt seine Brüder in den Angriff.",
+"Arquimonstro dos Chafers: leva seus irmãos à carga."
+],
+"Archi-monstre des Floribondes : ensorcelle les tours et soigne les plantes ; faible à l'Eau.": [
+"Floribond archmonster: bewitches towers and heals plants; weak to Water.",
+"Archimonstruo de las Floribundas: hechiza a las torres y cura a las plantas; débil al Agua.",
+"Archmonster der Floribunden: verhext Türme und heilt Pflanzen; wasseranfällig.",
+"Arquimonstro das Floribundas: enfeitiça as torres e cura as plantas; fraco à Água."
+],
+"Archi-monstre des Kitsous Nufeu : entraîne les renards et embrase les tours ; insensible au Feu.": [
+"Fire Kitsou archmonster: leads the foxes and sets towers ablaze; immune to Fire.",
+"Archimonstruo de los Kitsus de Fuego: guía a los zorros e incendia las torres; inmune al Fuego.",
+"Archmonster der Feuer-Kitsus: führt die Füchse und setzt Türme in Brand; feuerimmun.",
+"Arquimonstro dos Kitsus de Fogo: guia as raposas e incendeia as torres; imune ao Fogo."
+],
+"Archi-monstre des Scorbutes : poison virulent, carapace épaisse.": [
+"Scurvion archmonster: virulent poison, thick shell.",
+"Archimonstruo de los Escorbutos: veneno virulento, caparazón grueso.",
+"Archmonster der Skorbute: tückisches Gift, dicker Panzer.",
+"Arquimonstro dos Escorbutos: veneno virulento, carapaça grossa."
+],
+"Archère d'élite : portée immense, monocible.": [
+"Elite archer: huge range, single target.",
+"Arquera de élite: alcance enorme, un solo objetivo.",
+"Elite-Bogenschützin: riesige Reichweite, Einzelziel.",
+"Arqueira de elite: alcance imenso, alvo único."
+],
+"Arsenal d'Astrub": [
+"Astrub Arsenal",
+"Arsenal de Astrub",
+"Arsenal von Astrub",
+"Arsenal de Astrub"
+],
+"Assassin : piège le chemin et frappe les monstres affaiblis.": [
+"Assassin: traps the path and strikes weakened monsters.",
+"Asesino: pone trampas en el camino y golpea a los monstruos debilitados.",
+"Assassine: legt Fallen auf den Weg und trifft geschwächte Monster.",
+"Assassino: arma armadilhas no caminho e golpeia os monstros enfraquecidos."
+],
+"Assaut simultané": [
+"Simultaneous Assault",
+"Asalto simultáneo",
+"Gleichzeitiger Angriff",
+"Assalto simultâneo"
+],
+"Assaut à grande cadence ; Attirance ramène les fuyards en arrière.": [
+"Rapid-fire assault; Attraction pulls runaways back.",
+"Asalto a gran cadencia; Atracción hace retroceder a los fugitivos.",
+"Schnellfeuer-Angriff; Anziehung holt Flüchtende zurück.",
+"Assalto em alta cadência; Atração puxa os fugitivos de volta."
+],
+"Assaut éclair": [
+"Lightning Assault",
+"Asalto relámpago",
+"Blitzangriff",
+"Assalto relâmpago"
+],
+"Attaque": [
+"Attack",
+"Ataque",
+"Angriff",
+"Ataque"
+],
+"Attaques rapides d'Air ; la Roue de la Fortune offre des bonus aléatoires aux tours voisines.": [
+"Fast Air attacks; Wheel of Fortune gives random bonuses to nearby towers.",
+"Ataques rápidos de Aire; la Rueda de la Fortuna da bonificaciones aleatorias a las torres vecinas.",
+"Schnelle Luftangriffe; das Glücksrad gibt benachbarten Türmen zufällige Boni.",
+"Ataques rápidos de Ar; a Roda da Fortuna dá bônus aleatórios às torres vizinhas."
+],
+"Atteindre l'étape 10.": [
+"Reach stage 10.",
+"Llega a la etapa 10.",
+"Erreiche Etappe 10.",
+"Alcance a etapa 10."
+],
+"Atteindre l'étape 100.": [
+"Reach stage 100.",
+"Llega a la etapa 100.",
+"Erreiche Etappe 100.",
+"Alcance a etapa 100."
+],
+"Atteindre l'étape 15.": [
+"Reach stage 15.",
+"Llega a la etapa 15.",
+"Erreiche Etappe 15.",
+"Alcance a etapa 15."
+],
+"Atteindre l'étape 20.": [
+"Reach stage 20.",
+"Llega a la etapa 20.",
+"Erreiche Etappe 20.",
+"Alcance a etapa 20."
+],
+"Atteindre l'étape 3.": [
+"Reach stage 3.",
+"Llega a la etapa 3.",
+"Erreiche Etappe 3.",
+"Alcance a etapa 3."
+],
+"Atteindre l'étape 30.": [
+"Reach stage 30.",
+"Llega a la etapa 30.",
+"Erreiche Etappe 30.",
+"Alcance a etapa 30."
+],
+"Atteindre l'étape 5 avec au moins 3 pactes.": [
+"Reach stage 5 with at least 3 pacts.",
+"Llega a la etapa 5 con al menos 3 pactos.",
+"Erreiche Etappe 5 mit mindestens 3 Pakten.",
+"Alcance a etapa 5 com pelo menos 3 pactos."
+],
+"Atteindre l'étape 5.": [
+"Reach stage 5.",
+"Llega a la etapa 5.",
+"Erreiche Etappe 5.",
+"Alcance a etapa 5."
+],
+"Atteindre l'étape 50.": [
+"Reach stage 50.",
+"Llega a la etapa 50.",
+"Erreiche Etappe 50.",
+"Alcance a etapa 50."
+],
+"Au sommet des Cimes de Cania, le belvédère de l'ange du Dofus Ivoire : herbe claire, balustrades blanches, tours et kiosque. Disciples, Gardes Havou, Tireurs d'Élite, Mages et Craqueleurs Célestes, puis les gardiens Yllib et Haras et Palidane le Platiné ; Ilyzaelle livre le dernier combat de la campagne.": [
+"At the top of the Cania Heights, the belvedere of the Ivory Dofus's angel: pale grass, white balustrades, towers and a kiosk. Disciples, Havou Guards, Sharpshooters, Mages and Celestial Cracklers, then the guardians Yllib and Haras and the Captain of the Avenging Order; Ilyzaelle fights the campaign's final battle.",
+"En la cima de los Cimas de Cania, el belvedere del ángel del Dofus Marfil: hierba clara, balaustradas blancas, torres y quiosco. Discípulos, Guardias Havou, Tiradores de Élite, Magos y Crujidores Celestes, luego los guardianes Yllib y Haras y el Capitán del Orden de la Venganza; Ilyzaelle libra el último combate de la campaña.",
+"Auf den Gipfeln von Cania liegt das Belvedere des Engels des Elfenbein-Dofus: helles Gras, weiße Balustraden, Türme und ein Pavillon. Jünger, Havou-Wachen, Scharfschützen, Magier und Himmlische Krachler, dann die Wächter Yllib und Haras und der Hauptmann des Ordens der Rächer; Ilyzaelle liefert den letzten Kampf der Kampagne.",
+"No alto dos Cumes de Cania, o belvedere do anjo do Dofus Marfim: grama clara, balaustradas brancas, torres e quiosque. Discípulos, Guardas Havou, Atiradores de Elite, Magos e Smagadores Celestes, depois os guardiões Yllib e Haras e o Capitão da Ordem Vingativa; Ilyzaelle trava o último combate da campanha."
+],
+"Au-delà du raisonnable": [
+"Beyond Reason",
+"Más allá de lo razonable",
+"Jenseits der Vernunft",
+"Além do razoável"
+],
+"Aucun": [
+"None",
+"Ninguno",
+"Keiner",
+"Nenhum"
+],
+"Aucun héros": [
+"No hero",
+"Ningún héroe",
+"Kein Held",
+"Nenhum herói"
+],
+"Aucun monstre touché": [
+"No monster hit",
+"Ningún monstruo alcanzado",
+"Kein Monster getroffen",
+"Nenhum monstro atingido"
+],
+"Autel sanglant": [
+"Bloody Altar",
+"Altar sangriento",
+"Blutiger Altar",
+"Altar sangrento"
+],
+"Aventurier": [
+"Adventurer",
+"Aventurero",
+"Abenteurer",
+"Aventureiro"
+],
+"Bagarre": [
+"Brawl",
+"Pelea",
+"Rauferei",
+"Briga"
+],
+"Bagarreur": [
+"Brawler",
+"Pendenciero",
+"Raufbold",
+"Brigão"
+],
+"Bandit de Brâkmar : son Arnaque vole des kamas.": [
+"Brakmar bandit: its Con steals kamas.",
+"Bandido de Brakmar: su Estafa roba kamas.",
+"Bandit aus Brâkmar: sein Betrug stiehlt Kamas.",
+"Bandido de Brakmar: sua Trapaça rouba kamas."
+],
+"Banzaï": [
+"Banzai",
+"Banzai",
+"Banzai",
+"Banzai"
+],
+"Battre les tambours : les monstres de la zone prennent peur et reculent.": [
+"Beat the drums: monsters in the area take fright and back off.",
+"Toca los tambores: los monstruos de la zona se asustan y retroceden.",
+"Schlag die Trommeln: Monster im Bereich erschrecken und weichen zurück.",
+"Toque os tambores: os monstros da área se assustam e recuam."
+],
+"Berserker : plus le carnage est grand, plus il frappe fort.": [
+"Berserker: the greater the carnage, the harder it hits.",
+"Berserker: cuanto mayor la carnicería, más fuerte golpea.",
+"Berserker: je größer das Gemetzel, desto härter schlägt er zu.",
+"Berserker: quanto maior a carnificina, mais forte ele bate."
+],
+"Bestiaire": [
+"Bestiary",
+"Bestiario",
+"Bestiarium",
+"Bestiário"
+],
+"Bestiaire — %d / %d": [
+"Bestiary — %d / %d",
+"Bestiario — %d / %d",
+"Bestiarium — %d / %d",
+"Bestiário — %d / %d"
+],
+"Blindé": [
+"Armoured",
+"Blindado",
+"Gepanzert",
+"Blindado"
+],
+"Blindée ; s'enfouit et ressort plus loin.": [
+"Armoured; burrows and resurfaces further on.",
+"Blindada; se entierra y reaparece más adelante.",
+"Gepanzert; gräbt sich ein und taucht weiter vorn auf.",
+"Blindada; enterra-se e reaparece mais à frente."
+],
+"Bloque le passage": [
+"Blocks the way",
+"Bloquea el paso",
+"Versperrt den Weg",
+"Bloqueia a passagem"
+],
+"Bondisseur": [
+"Leaper",
+"Saltador",
+"Springer",
+"Saltador"
+],
+"Bondit en avant par-dessus ce qui le bloque.": [
+"Leaps forward over whatever blocks it.",
+"Salta hacia delante por encima de lo que lo bloquea.",
+"Springt über alles, was ihn blockiert, nach vorn.",
+"Salta para a frente por cima do que o bloqueia."
+],
+"Bonus aléatoires aux voisins (Bluff)": [
+"Random bonuses to neighbours (Bluff)",
+"Bonificaciones aleatorias a los vecinos (Farol)",
+"Zufällige Boni für Nachbarn (Bluff)",
+"Bônus aleatórios aos vizinhos (Blefe)"
+],
+"Boss très résistants aux retraits": [
+"Bosses very resistant to removals",
+"Jefes muy resistentes a las reducciones",
+"Bosse sehr resistent gegen Abzüge",
+"Chefes muito resistentes a remoções"
+],
+"Boss vaincus": [
+"Bosses defeated",
+"Jefes derrotados",
+"Besiegte Bosse",
+"Chefes derrotados"
+],
+"Boucher des Bouftous": [
+"Gobball Butcher",
+"Carnicero de Jalatós",
+"Fresssack-Metzger",
+"Açougueiro de Gobballs"
+],
+"Bouclier": [
+"Shield",
+"Escudo",
+"Schild",
+"Escudo"
+],
+"Bouclier de 40 PV sur les invocations alliées proches.": [
+"40 HP shield on nearby allied summons.",
+"Escudo de 40 PDV a las invocaciones aliadas cercanas.",
+"40-LP-Schild auf nahe verbündete Beschwörungen.",
+"Escudo de 40 PV nas invocações aliadas próximas."
+],
+"Boufton": [
+"Gobbly",
+"Jalatín",
+"Fresssäckchen",
+"Gobbly"
+],
+"Bourse d'Enutrof": [
+"Enutrof's Purse",
+"Bolsa de Anutrof",
+"Enutrofs Geldbeutel",
+"Bolsa de Enutrof"
+],
+"Boîte spectrale posée par Maître Pandore : presque insensible à tout, mais fragile (résistances du client ramenées de 150 à 80 %).": [
+"Spectral box set down by Pandora Master: almost immune to everything, but fragile (original resistances brought down from 150 to 80 %).",
+"Caja espectral colocada por el Maestro Pandora: casi inmune a todo, pero frágil (resistencias originales reducidas de 150 a 80 %).",
+"Geisterkiste von Meister Pandoar: fast gegen alles immun, aber zerbrechlich (Originalresistenzen von 150 auf 80 % gesenkt).",
+"Caixa espectral colocada pelo Mestre Pandora: quase imune a tudo, mas frágil (resistências originais reduzidas de 150 para 80 %)."
+],
+"Briser l'autel sanglant : son éclat frappe la voie, les monstres dessous sont assommés 4 s.": [
+"Break the bloody altar: its blast strikes the road, monsters beneath are knocked out for 4 s.",
+"Rompe el altar sangriento: su estallido golpea el camino, los monstruos debajo quedan aturdidos 4 s.",
+"Zerschlage den blutigen Altar: sein Splitterregen trifft den Weg, Monster darunter sind 4 s betäubt.",
+"Quebre o altar sangrento: seu estilhaço atinge o caminho, os monstros embaixo ficam atordoados por 4 s."
+],
+"Brocanteur": [
+"Bargain Hunter",
+"Chamarilero",
+"Trödler",
+"Belchior"
+],
+"Brute": [
+"Brute",
+"Bruto",
+"Rohling",
+"Bruto"
+],
+"Brute de la montagne basse ; faible à l'Eau.": [
+"Brute of the lower mountain; weak to Water.",
+"Bruto de la montaña baja; débil al Agua.",
+"Rohling der unteren Berge; wasseranfällig.",
+"Bruto da montanha baixa; fraco à Água."
+],
+"Buisson de ronces : insensible au Neutre, très résistant à l'Air et à l'Eau ; seul le Feu l'entame bien.": [
+"Bramble bush: immune to Neutral, very resistant to Air and Water; only Fire really hurts it.",
+"Zarzal: inmune al Neutral, muy resistente al Aire y al Agua; solo el Fuego lo daña de verdad.",
+"Dornbusch: neutralimmun, sehr luft- und wasserresistent; nur Feuer setzt ihm richtig zu.",
+"Arbusto de espinhos: imune ao Neutro, muito resistente ao Ar e à Água; só o Fogo o fere de verdade."
+],
+"Bulbe de bambou : son Agacement fige une tour proche ; très résistant à l'Eau, faible au Feu.": [
+"Bamboo bulb: its Irritation freezes a nearby tower; very resistant to Water, weak to Fire.",
+"Bulbo de bambú: su Molestia paraliza una torre cercana; muy resistente al Agua, débil al Fuego.",
+"Bambusknolle: ihr Nerv lähmt einen nahen Turm; sehr wasserresistent, feueranfällig.",
+"Bulbo de bambu: sua Irritação paralisa uma torre próxima; muito resistente à Água, fraco ao Fogo."
+],
+"Bulbe fleuri, vif : sa Bulbation le soigne en marchant ; résiste au Feu et à la Terre.": [
+"Lively flowering bulb: its Bulbation heals it as it walks; resists Fire and Earth.",
+"Bulbo florido y vivo: su Bulbación lo cura al caminar; resiste al Fuego y a la Tierra.",
+"Lebhafte Blütenknolle: ihre Bulbatur heilt sie beim Gehen; feuer- und erdresistent.",
+"Bulbo florido e ágil: sua Bulbição o cura enquanto anda; resiste ao Fogo e à Terra."
+],
+"Butin": [
+"Loot",
+"Botín",
+"Beute",
+"Espólio"
+],
+"Bénédiction de Pandawa": [
+"Pandawa's Blessing",
+"Bendición de Pandawa",
+"Pandawas Segen",
+"Bênção de Pandawa"
+],
+"Bêta %s": [
+"Beta %s",
+"Beta %s",
+"Beta %s",
+"Beta %s"
+],
+"Cadence": [
+"Attack rate",
+"Cadencia",
+"Tempo",
+"Cadência"
+],
+"Cadence %.2f  ·  Portée %d": [
+"Rate %.2f  ·  Range %d",
+"Cadencia %.2f  ·  Alcance %d",
+"Tempo %.2f  ·  Reichweite %d",
+"Cadência %.2f  ·  Alcance %d"
+],
+"Cadence des tours voisines": [
+"Attack rate of nearby towers",
+"Cadencia de las torres vecinas",
+"Tempo benachbarter Türme",
+"Cadência das torres vizinhas"
+],
+"Cadence régulière": [
+"Steady rate",
+"Cadencia regular",
+"Gleichmäßiges Tempo",
+"Cadência regular"
+],
+"Camouflage : devient invisible 2 s, les tours ne peuvent plus le viser.": [
+"Camouflage: turns invisible for 2 s; towers can no longer target it.",
+"Camuflaje: se vuelve invisible 2 s; las torres ya no pueden apuntarle.",
+"Tarnung: wird 2 s unsichtbar; Türme können es nicht mehr anvisieren.",
+"Camuflagem: fica invisível por 2 s; as torres não podem mais mirá-lo."
+]
+}

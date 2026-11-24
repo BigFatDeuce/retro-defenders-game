@@ -1,0 +1,13 @@
+# Rebuilt from your own Dofus Retro install by tools/build, or specific to a machine
+game/.godot/
+game/assets/gen/
+/extract/
+/audit/
+tools/bin/
+tools/.venv/
+tools/publish_denylist.txt
+/build/
+/.wrangler/
+__pycache__/
+*.pyc
+*.tmp

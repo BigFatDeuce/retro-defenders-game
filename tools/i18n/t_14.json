@@ -1,0 +1,320 @@
+{
+ "%d tirs": [
+  "%d shots",
+  "%d disparos",
+  "%d Schüsse",
+  "%d disparos"
+ ],
+ "%d à la fois": [
+  "%d at a time",
+  "%d a la vez",
+  "%d gleichzeitig",
+  "%d de cada vez"
+ ],
+ "%d–%d dégâts": [
+  "%d–%d damage",
+  "%d–%d de daño",
+  "%d–%d Schaden",
+  "%d–%d de dano"
+ ],
+ "%s coups/s": [
+  "%s hits/s",
+  "%s golpes/s",
+  "%s Treffer/s",
+  "%s golpes/s"
+ ],
+ "%s/s (1 toutes les %s s)": [
+  "%s/s (1 every %s s)",
+  "%s/s (1 cada %s s)",
+  "%s/s (1 alle %s s)",
+  "%s/s (1 a cada %s s)"
+ ],
+ "+%d%% dégâts": [
+  "+%d%% damage",
+  "+%d%% de daño",
+  "+%d%% Schaden",
+  "+%d%% de dano"
+ ],
+ "+%d%% dégâts des invocations": [
+  "+%d%% summon damage",
+  "+%d%% de daño de las invocaciones",
+  "+%d%% Schaden der Beschwörungen",
+  "+%d%% de dano das invocações"
+ ],
+ "Au niveau 5 : %s, portée %d, %s attaques/s": [
+  "At level 5: %s, range %d, %s attacks/s",
+  "En el nivel 5: %s, alcance %d, %s ataques/s",
+  "Auf Stufe 5: %s, Reichweite %d, %s Angriffe/s",
+  "No nível 5: %s, alcance %d, %s ataques/s"
+ ],
+ "Au niveau 5, chaque sort se maîtrise en 3 rangs (%d, %d puis %d kamas) : +10 %% de cadence par rang pour l'attaque de base ; pour les autres sorts, +25 %% de dégâts et 15 %% de recharge en moins par rang.": [
+  "At level 5, each spell can be mastered in 3 ranks (%d, %d then %d kamas): +10 %% attack speed per rank for the basic attack; for the other spells, +25 %% damage and 15 %% less cooldown per rank.",
+  "En el nivel 5, cada hechizo se domina en 3 rangos (%d, %d y luego %d kamas): +10 %% de velocidad de ataque por rango para el ataque básico; para los demás hechizos, +25 %% de daño y 15 %% menos de recarga por rango.",
+  "Auf Stufe 5 lässt sich jeder Zauber in 3 Rängen meistern (%d, %d, dann %d Kamas): +10 %% Angriffstempo pro Rang für den Grundangriff; für die anderen Zauber +25 %% Schaden und 15 %% weniger Abklingzeit pro Rang.",
+  "No nível 5, cada feitiço domina-se em 3 níveis (%d, %d e depois %d kamas): +10 %% de cadência por nível para o ataque básico; para os outros feitiços, +25 %% de dano e 15 %% menos de recarga por nível."
+ ],
+ "Bonus des invocations": [
+  "Summon boost",
+  "Bonificación de invocaciones",
+  "Beschwörungsbonus",
+  "Bónus das invocações"
+ ],
+ "Bonus des tours proches": [
+  "Boost for nearby towers",
+  "Bonificación de las torres cercanas",
+  "Bonus für Türme in der Nähe",
+  "Bónus das torres próximas"
+ ],
+ "Bonus personnel": [
+  "Self boost",
+  "Bonificación personal",
+  "Eigener Bonus",
+  "Bónus pessoal"
+ ],
+ "Bouclier des alliés": [
+  "Shield on allies",
+  "Escudo de los aliados",
+  "Schild für Verbündete",
+  "Escudo dos aliados"
+ ],
+ "Chaque monstre vaincu près de lui ajoute +4 % de dégâts, jusqu'à 15 fois (+60 %).": [
+  "Each monster beaten near him adds +4 % damage, up to 15 times (+60 %).",
+  "Cada monstruo vencido cerca de él añade +4 % de daño, hasta 15 veces (+60 %).",
+  "Jedes in seiner Nähe besiegte Monster gibt +4 % Schaden, bis zu 15-mal (+60 %).",
+  "Cada monstro vencido perto dele acrescenta +4 % de dano, até 15 vezes (+60 %)."
+ ],
+ "Dégâts/s : dégâts moyens de l'attaque de base par seconde, hors sorts, objets, runes et arbre d'étoiles. Portée en unités de la carte.": [
+  "Damage/s: average damage of the basic attack per second, without spells, items, runes or the star tree. Range in map units.",
+  "Daño/s: daño medio del ataque básico por segundo, sin hechizos, objetos, runas ni árbol de estrellas. Alcance en unidades del mapa.",
+  "Schaden/s: durchschnittlicher Schaden des Grundangriffs pro Sekunde, ohne Zauber, Gegenstände, Runen und Sternenbaum. Reichweite in Karteneinheiten.",
+  "Dano/s: dano médio do ataque básico por segundo, sem feitiços, objetos, runas nem árvore de estrelas. Alcance em unidades do mapa."
+ ],
+ "Frappe directe": [
+  "Direct strike",
+  "Golpe directo",
+  "Direkter Treffer",
+  "Golpe direto"
+ ],
+ "Glyphe au sol": [
+  "Glyph on the ground",
+  "Glifo en el suelo",
+  "Glyphe am Boden",
+  "Glifo no chão"
+ ],
+ "Invocations": [
+  "Summons",
+  "Invocaciones",
+  "Beschwörungen",
+  "Invocações"
+ ],
+ "Malus de zone": [
+  "Area debuff",
+  "Penalización de zona",
+  "Flächen-Schwächung",
+  "Penalização de zona"
+ ],
+ "Maîtrises (niveau 5)": [
+  "Masteries (level 5)",
+  "Maestrías (nivel 5)",
+  "Meisterschaften (Stufe 5)",
+  "Mestrias (nível 5)"
+ ],
+ "Niveau": [
+  "Level",
+  "Nivel",
+  "Stufe",
+  "Nível"
+ ],
+ "Niveaux et caractéristiques": [
+  "Levels and stats",
+  "Niveles y características",
+  "Stufen und Werte",
+  "Níveis e características"
+ ],
+ "Nouveautés": [
+  "New",
+  "Novedades",
+  "Neu",
+  "Novidades"
+ ],
+ "Panoplies portées": [
+  "Sets worn",
+  "Sets que lleva",
+  "Getragene Sets",
+  "Conjuntos usados"
+ ],
+ "Passif": [
+  "Passive",
+  "Pasivo",
+  "Passiv",
+  "Passivo"
+ ],
+ "Passif : %s": [
+  "Passive: %s",
+  "Pasivo: %s",
+  "Passiv: %s",
+  "Passivo: %s"
+ ],
+ "Piège": [
+  "Trap",
+  "Trampa",
+  "Falle",
+  "Armadilha"
+ ],
+ "Points faibles": [
+  "Weaknesses",
+  "Puntos débiles",
+  "Schwächen",
+  "Pontos fracos"
+ ],
+ "Points forts": [
+  "Strengths",
+  "Puntos fuertes",
+  "Stärken",
+  "Pontos fortes"
+ ],
+ "Poussée": [
+  "Push",
+  "Empuje",
+  "Stoß",
+  "Empurrão"
+ ],
+ "Projectile": [
+  "Projectile",
+  "Proyectil",
+  "Geschoss",
+  "Projétil"
+ ],
+ "Soin des alliés": [
+  "Heals allies",
+  "Cura de los aliados",
+  "Heilt Verbündete",
+  "Cura dos aliados"
+ ],
+ "Sorts": [
+  "Spells",
+  "Hechizos",
+  "Zauber",
+  "Feitiços"
+ ],
+ "Total": [
+  "Total",
+  "Total",
+  "Gesamt",
+  "Total"
+ ],
+ "Voies (au niveau 4)": [
+  "Paths (at level 4)",
+  "Vías (en el nivel 4)",
+  "Wege (ab Stufe 4)",
+  "Vias (no nível 4)"
+ ],
+ "Zone": [
+  "Area",
+  "Zona",
+  "Fläche",
+  "Zona"
+ ],
+ "Zone autour de soi": [
+  "Area around itself",
+  "Zona a su alrededor",
+  "Fläche um sich herum",
+  "Zona à sua volta"
+ ],
+ "attaque %s": [
+  "attack %s",
+  "ataque %s",
+  "Angriff %s",
+  "ataque %s"
+ ],
+ "attaque de base": [
+  "basic attack",
+  "ataque básico",
+  "Grundangriff",
+  "ataque básico"
+ ],
+ "bonus au hasard : %s": [
+  "random boost: %s",
+  "bonificación al azar: %s",
+  "zufälliger Bonus: %s",
+  "bónus aleatório: %s"
+ ],
+ "dès %s": [
+  "from %s",
+  "desde %s",
+  "ab %s",
+  "desde %s"
+ ],
+ "dégâts": [
+  "damage",
+  "daño",
+  "Schaden",
+  "dano"
+ ],
+ "invoque %d %s": [
+  "summons %d %s",
+  "invoca %d %s",
+  "beschwört %d %s",
+  "invoca %d %s"
+ ],
+ "ligne de %d": [
+  "line of %d",
+  "línea de %d",
+  "Linie von %d",
+  "linha de %d"
+ ],
+ "passif %s": [
+  "passive %s",
+  "pasivo %s",
+  "Passiv %s",
+  "passivo %s"
+ ],
+ "portée": [
+  "range",
+  "alcance",
+  "Reichweite",
+  "alcance"
+ ],
+ "posé sur le chemin, devant les monstres": [
+  "laid on the path, ahead of the monsters",
+  "colocado en el camino, delante de los monstruos",
+  "auf den Weg gelegt, vor die Monster",
+  "colocado no caminho, à frente dos monstros"
+ ],
+ "relève une invocation tombée": [
+  "brings a fallen summon back",
+  "levanta una invocación caída",
+  "holt eine gefallene Beschwörung zurück",
+  "levanta uma invocação caída"
+ ],
+ "renvoie %d dégâts": [
+  "reflects %d damage",
+  "devuelve %d de daño",
+  "wirft %d Schaden zurück",
+  "devolve %d de dano"
+ ],
+ "revient en %d s": [
+  "back in %d s",
+  "vuelve en %d s",
+  "kehrt nach %d s zurück",
+  "volta em %d s"
+ ],
+ "vise le groupe le plus serré": [
+  "aims at the tightest group",
+  "apunta al grupo más compacto",
+  "zielt auf die dichteste Gruppe",
+  "visa o grupo mais compacto"
+ ],
+ "vise le monstre le plus avancé": [
+  "aims at the monster furthest ahead",
+  "apunta al monstruo más avanzado",
+  "zielt auf das vorderste Monster",
+  "visa o monstro mais avançado"
+ ],
+ "vise le monstre le plus robuste": [
+  "aims at the toughest monster",
+  "apunta al monstruo más resistente",
+  "zielt auf das robusteste Monster",
+  "visa o monstro mais resistente"
+ ]
+}

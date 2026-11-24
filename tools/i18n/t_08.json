@@ -1,0 +1,16 @@
+{
+"Performances": ["Performance", "Rendimiento", "Leistung", "Desempenho"],
+"Résolution": ["Resolution", "Resolución", "Auflösung", "Resolução"],
+"plus basse : plus fluide, moins nette": ["lower: smoother, less sharp", "más baja: más fluido, menos nítido", "niedriger: flüssiger, weniger scharf", "mais baixa: mais fluido, menos nítido"],
+"Qualité des effets": ["Effects quality", "Calidad de los efectos", "Effektqualität", "Qualidade dos efeitos"],
+"Basse": ["Low", "Baja", "Niedrig", "Baixa"],
+"Moyenne": ["Medium", "Media", "Mittel", "Média"],
+"Élevée": ["High", "Alta", "Hoch", "Alta"],
+"Basse : sans particules d'ambiance, vignettage ni animaux": ["Low: no ambient particles, vignette or animals", "Baja: sin partículas, viñeta ni animales", "Niedrig: ohne Partikel, Vignette und Tiere", "Baixa: sem partículas, vinheta nem animais"],
+"Images par seconde": ["Frames per second", "Imágenes por segundo", "Bilder pro Sekunde", "Quadros por segundo"],
+"30 : économise la batterie": ["30: saves battery", "30: ahorra batería", "30: spart Akku", "30: poupa bateria"],
+"Max": ["Max", "Máx.", "Max.", "Máx."],
+"Rejoindre le Discord": ["Join the Discord", "Únete al Discord", "Tritt dem Discord bei", "Entre no Discord"],
+"Nouvelles, notes de version, bugs à signaler, idées": ["News, patch notes, bug reports, ideas", "Noticias, notas de versión, errores, ideas", "News, Patchnotes, Fehlermeldungen, Ideen", "Novidades, notas de versão, bugs, ideias"],
+"✕  Annuler": ["✕  Cancel", "✕  Cancelar", "✕  Abbrechen", "✕  Cancelar"]
+}

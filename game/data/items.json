@@ -1,0 +1,2137 @@
+{
+ "_doc": "Objets du client lâchés par les mini-boss (EX-162). stats = caractéristiques d'origine (codes cNN, voir tools/build/items.py) ; bonus = traduction en défense de tours.",
+ "items": {
+  "2419": {
+   "name": "Anneau de Bouze le Clerc",
+   "slot": "Anneau",
+   "level": 10,
+   "stats": {
+    "c11": 30
+   },
+   "bonus": {
+    "summon_hp_pct": 18
+   },
+   "droppers": [
+    "boufton_blanc"
+   ],
+   "desc": "Cet anneau provient du fameux Bouze le Clerc, sauveur des temps modernes. Sa phrase culte parlait d'un fin Eni et d'au-delà."
+  },
+  "2420": {
+   "name": "Anobra",
+   "slot": "Anneau",
+   "level": 40,
+   "stats": {
+    "c80": 5
+   },
+   "bonus": {
+    "dmg_flat": 10
+   },
+   "droppers": [
+    "abraknyde",
+    "abraknyde_venerable"
+   ],
+   "desc": "Travailler la Branche d'Abraknyde n'est pas chose aisée. Mais avec de la persévérance, on peut finir par obtenir un anneau à la fois sobre, élégant et raffiné. Tout le contraire d'un Sadida dans une taverne."
+  },
+  "2422": {
+   "name": "Boufbottes",
+   "slot": "Bottes",
+   "level": 10,
+   "stats": {
+    "c11": 35,
+    "c17": 15
+   },
+   "bonus": {
+    "dmg_pct": 8
+   },
+   "droppers": [
+    "bouftou"
+   ],
+   "desc": "Ces Bottes sont d'un confort inégalé, l'intérieur a l'air d'être doublé en laine de Bouftou, mais on peut ressentir également comme un liquide circulant entre les orteils. Reste à savoir si c'est de la Bave ou du Sang de Bouftou. Peu importe."
+  },
+  "2423": {
+   "name": "Abrabottes",
+   "slot": "Bottes",
+   "level": 45,
+   "stats": {
+    "c10": 50
+   },
+   "bonus": {
+    "dmg_terre": 25,
+    "dmg_neutre": 25
+   },
+   "droppers": [
+    "abraknyde",
+    "abraknyde_venerable"
+   ],
+   "desc": "Les effets de cette paire de Bottes peuvent aussi parfaitement être retrouvés en se rendant dans une taverne. Il faut ensuite consommer un peu, voire beaucoup pour un effet optimum. Le lendemain vous aurez des jambes aussi lourdes que ces bottes."
+  },
+  "2425": {
+   "name": "Amulette du Bouftou",
+   "slot": "Amulette",
+   "level": 3,
+   "stats": {
+    "c15": 10,
+    "c10": 10
+   },
+   "bonus": {
+    "dmg_terre": 5,
+    "dmg_feu": 5,
+    "dmg_neutre": 5
+   },
+   "droppers": [
+    "bouftou"
+   ],
+   "desc": "Une bonne Corne de Bouftou, c'est une Corne qui procure calme et sagesse. Un Bon pendentif de Bouftou vous procurera donc sagesse et calme. Ou l'inverse. Ou autre chose. Ou alors rien."
+  },
+  "2426": {
+   "name": "L'Araknamu",
+   "slot": "Amulette",
+   "level": 20,
+   "stats": {
+    "c19": 1
+   },
+   "bonus": {
+    "range": 35
+   },
+   "droppers": [
+    "abraknyde",
+    "abraknyde_venerable"
+   ],
+   "desc": "Cette petite Arakne est la preuve vivante que l'on est pas obligé d'empailler un animal pour en faire une Amulette. Elle vous chatouillera le cou, et tissera peut-être une toile devant votre bouche, si vous baillez trop souvent, ou si vous avez trop mauvaise haleine."
+  },
+  "2429": {
+   "name": "Abrature",
+   "slot": "Ceinture",
+   "level": 45,
+   "stats": {
+    "c10": 30,
+    "c37": 6,
+    "c96": 150
+   },
+   "bonus": {
+    "dmg_terre": 15,
+    "dmg_neutre": 15
+   },
+   "droppers": [
+    "abraknyde",
+    "abraknyde_venerable"
+   ],
+   "desc": "Cette ceinture vous apportera assurance et abdominaux en bois. Un traitement anti-Arakne est néanmoins recommandé tous les ans. Un peu comme la coiffure d'un Sadida, avec heureusement trois fois moins d'anti-parasites."
+  },
+  "2441": {
+   "name": "Anneau Royal du Bouftou",
+   "slot": "Anneau",
+   "level": 30,
+   "stats": {
+    "c11": 60
+   },
+   "bonus": {
+    "summon_hp_pct": 36
+   },
+   "droppers": [
+    "bouftou_royal"
+   ],
+   "desc": "Cet anneau augmente la vie de son porteur, tout comme l'odeur de la femelle du Bouftou Royal augmente son charme."
+  },
+  "2442": {
+   "name": "Boufbottes Royales",
+   "slot": "Bottes",
+   "level": 50,
+   "stats": {
+    "c80": 8,
+    "c11": 70
+   },
+   "bonus": {
+    "dmg_flat": 16
+   },
+   "droppers": [
+    "bouftou_royal"
+   ],
+   "desc": "Elles brillent, elles respirent la puissance, ces bottes sont en tous points royales."
+  },
+  "2443": {
+   "name": "Amulette Royale du Bouftou",
+   "slot": "Amulette",
+   "level": 50,
+   "stats": {
+    "c15": 30,
+    "c10": 30
+   },
+   "bonus": {
+    "dmg_terre": 15,
+    "dmg_feu": 15,
+    "dmg_neutre": 15
+   },
+   "droppers": [
+    "bouftou_royal"
+   ],
+   "desc": "Cette amulette augmente la force et l'intelligence de son porteur."
+  },
+  "2444": {
+   "name": "Ceinture Royale du Bouftou",
+   "slot": "Ceinture",
+   "level": 52,
+   "stats": {
+    "c80": 2,
+    "c18": 5,
+    "c11": 70,
+    "c96": 800
+   },
+   "bonus": {
+    "dmg_flat": 4,
+    "crit": 5
+   },
+   "droppers": [
+    "bouftou_royal"
+   ],
+   "desc": "Cette magnifique ceinture augmente la vitalité de son porteur et lui permet de porter plus facilement ses objets. Elle si douce qu'elle permet même de ligoter sa dulcinée lorsque celle-ci refuse de rester à la maison."
+  },
+  "2476": {
+   "name": "Bottes de l'Aventurier",
+   "slot": "Bottes",
+   "level": 1,
+   "stats": {
+    "c15": 2,
+    "c12": 2,
+    "c14": 2,
+    "c10": 2,
+    "c13": 2
+   },
+   "bonus": {
+    "dmg_terre": 1,
+    "dmg_feu": 1,
+    "dmg_eau": 1,
+    "dmg_air": 1,
+    "dmg_neutre": 1,
+    "cooldown_pct": 1
+   },
+   "droppers": [
+    "tofu"
+   ],
+   "desc": "Bottes de simple facture mais idéales pour les jeunes se lançant sur le dur chemin de l'aventure."
+  },
+  "2477": {
+   "name": "Ceinture de l'aventurier",
+   "slot": "Ceinture",
+   "level": 1,
+   "stats": {
+    "c15": 2,
+    "c12": 2,
+    "c14": 2,
+    "c10": 2,
+    "c13": 2
+   },
+   "bonus": {
+    "dmg_terre": 1,
+    "dmg_feu": 1,
+    "dmg_eau": 1,
+    "dmg_air": 1,
+    "dmg_neutre": 1,
+    "cooldown_pct": 1
+   },
+   "droppers": [
+    "moskito"
+   ],
+   "desc": "Une petite ceinture pour les aventuriers en herbe."
+  },
+  "2478": {
+   "name": "Amulette de l'Aventurier",
+   "slot": "Amulette",
+   "level": 1,
+   "stats": {
+    "c15": 2,
+    "c12": 2,
+    "c14": 2,
+    "c10": 2,
+    "c13": 2
+   },
+   "bonus": {
+    "dmg_terre": 1,
+    "dmg_feu": 1,
+    "dmg_eau": 1,
+    "dmg_air": 1,
+    "dmg_neutre": 1,
+    "cooldown_pct": 1
+   },
+   "droppers": [
+    "arakne",
+    "arakne_agressive"
+   ],
+   "desc": "Pas très classe, pas très efficace, mais sympathique lorsque l'on possède la panoplie."
+  },
+  "2498": {
+   "name": "Vegamu",
+   "slot": "Amulette",
+   "level": 40,
+   "stats": {
+    "c19": 2,
+    "c11": 70
+   },
+   "bonus": {
+    "range": 70
+   },
+   "droppers": [
+    "pissenlit",
+    "rose"
+   ],
+   "desc": "La Vegamu a parfois tendance à attirer les Moskitos, qui de loin la prennent pour une copine. Ils sont souvent déçus une fois qu'ils tombent sur le porteur de l'amulette."
+  },
+  "2545": {
+   "name": "Corbottes",
+   "slot": "Bottes",
+   "level": 45,
+   "stats": {
+    "c17": 15,
+    "c18": 5,
+    "c14": 30
+   },
+   "bonus": {
+    "dmg_air": 15,
+    "dmg_pct": 8,
+    "crit": 5
+   },
+   "droppers": [
+    "corbac"
+   ],
+   "desc": "Ces bottes donnent à leur porteur une impression d'incroyable légèreté, mais aussi un air stupide."
+  },
+  "6908": {
+   "name": "Sanglature",
+   "slot": "Ceinture",
+   "level": 18,
+   "stats": {
+    "c18": 1,
+    "c11": 20
+   },
+   "bonus": {
+    "crit": 1
+   },
+   "droppers": [
+    "sanglier"
+   ],
+   "desc": "Poilue mais élégante, cette ceinture devrait parfois vous faire penser à votre dulcinée."
+  },
+  "6909": {
+   "name": "Pieds du Sanglier",
+   "slot": "Bottes",
+   "level": 22,
+   "stats": {
+    "c49": 1,
+    "c14": 15
+   },
+   "bonus": {
+    "dmg_air": 8
+   },
+   "droppers": [
+    "sanglier"
+   ],
+   "desc": "Ces bottes sont parfaites pour marcher dans la boue et rayer les parquets. Elles sont généralement interdites sur toutes les pistes de danse."
+  },
+  "6910": {
+   "name": "Anneau du Sanglier",
+   "slot": "Anneau",
+   "level": 19,
+   "stats": {
+    "c12": 10
+   },
+   "bonus": {
+    "cooldown_pct": 4
+   },
+   "droppers": [
+    "sanglier"
+   ],
+   "desc": "Cet anneau était placé sur les pattes des sangliers en rut, pour que les éleveurs puissent facilement les reconnaître. Aujourd'hui, c'est vous qui portez cet anneau. Toutes les interprétations sont possibles."
+  },
+  "6911": {
+   "name": "Araknoton",
+   "slot": "Anneau",
+   "level": 5,
+   "stats": {
+    "c14": 10
+   },
+   "bonus": {
+    "dmg_air": 5
+   },
+   "droppers": [
+    "arakne"
+   ],
+   "desc": "Ce ridicule petit anneau vous permettra de combattre plus facilement votre phobie des Araknes."
+  },
+  "6915": {
+   "name": "Mos Kitano",
+   "slot": "Anneau",
+   "level": 21,
+   "stats": {
+    "c49": 1,
+    "c13": 15
+   },
+   "bonus": {
+    "dmg_eau": 8
+   },
+   "droppers": [
+    "moskito"
+   ],
+   "desc": "Cet anneau est si léger qu'il vous permettra de réaliser n'importe quelle acrobatie avec vos doigts. Très pratique pour humilier un adversaire dix fois plus petit que vous, en lui écrasant la tête avec le pouce."
+  },
+  "6918": {
+   "name": "Amulette du Moskito",
+   "slot": "Amulette",
+   "level": 15,
+   "stats": {
+    "c11": 10,
+    "c13": 20
+   },
+   "bonus": {
+    "dmg_eau": 10
+   },
+   "droppers": [
+    "moskito"
+   ],
+   "desc": "Moins efficace et moins prisée que la célèbre Araknamu, cette petite amulette a pourtant beaucoup de charme lorsqu'elle est portée toute seule, sur un corps très poilu."
+  },
+  "6928": {
+   "name": "Anneau du Prespic",
+   "slot": "Anneau",
+   "level": 38,
+   "stats": {
+    "c50": 3
+   },
+   "bonus": {
+    "reflect_pct": 15
+   },
+   "droppers": [
+    "prespic"
+   ],
+   "desc": "A la fois sobre et tout de même original, cet anneau saura séduire les aventuriers avides d'apparat de luxes mais complètement fauchés, au point d'aller dépouiller de ridicules petites créatures sauvages pour s'orner de bijoux. La mesquinerie ne connaît aucune limite."
+  },
+  "6929": {
+   "name": "Ceinture du Prespic",
+   "slot": "Ceinture",
+   "level": 33,
+   "stats": {
+    "c50": 2
+   },
+   "bonus": {
+    "reflect_pct": 10
+   },
+   "droppers": [
+    "prespic"
+   ],
+   "desc": "Idéale pour garder ses hanches au chaud, cette ceinture a tout de même l'inconvénient d'irriter et de démanger les peaux douces. A réserver aux durs à cuir."
+  },
+  "6933": {
+   "name": "Bottes du Craqueleur",
+   "slot": "Bottes",
+   "level": 47,
+   "stats": {
+    "c33": 5,
+    "c87": 8,
+    "c83": 8,
+    "c17": 10,
+    "c11": 30
+   },
+   "bonus": {
+    "dmg_pct": 5
+   },
+   "droppers": [
+    "craqueleur",
+    "craqueleur_legendaire"
+   ],
+   "desc": "Incroyablement lourdes, mais néanmoins assez efficaces, ces bottes en pierre vous permettront enfin d'avoir une excuse, lorsque vous traînez des pieds pour défendre votre percepteur dans un combat perdu d'avance."
+  },
+  "6934": {
+   "name": "Craquamulette",
+   "slot": "Amulette",
+   "level": 46,
+   "stats": {
+    "c33": 5,
+    "c84": 8,
+    "c86": 8,
+    "c85": 8,
+    "c14": 20,
+    "c10": 20
+   },
+   "bonus": {
+    "dmg_terre": 10,
+    "dmg_air": 10,
+    "dmg_neutre": 10
+   },
+   "droppers": [
+    "craqueleur",
+    "craqueleur_legendaire"
+   ],
+   "desc": "Cette amulette est aussi lourde qu'un Blop boulimique, voilà qui devrait décourager les aventuriers un peu trop fragiles de la porter. En revanche, une fois son poids supporté, il faut reconnaître qu'elle vous donne fière allure."
+  },
+  "6935": {
+   "name": "Ceinture du Craqueleur",
+   "slot": "Ceinture",
+   "level": 45,
+   "stats": {
+    "c36": 5,
+    "c87": 5,
+    "c83": 5,
+    "c96": 300,
+    "c12": 15
+   },
+   "bonus": {
+    "cooldown_pct": 6
+   },
+   "droppers": [
+    "craqueleur",
+    "craqueleur_legendaire"
+   ],
+   "desc": "Porter cette ceinture autour des hanches fera de vous un aventurier respecté. La porter sur la tête en guise de bandeau fera de vous la risée du village d'Astrub."
+  },
+  "6944": {
+   "name": "Scaranneau Vert",
+   "slot": "Anneau",
+   "level": 43,
+   "stats": {
+    "c33": 5,
+    "c44": 100,
+    "c17": 10,
+    "c18": 4,
+    "c10": 20
+   },
+   "bonus": {
+    "dmg_terre": 10,
+    "dmg_neutre": 10,
+    "dmg_pct": 5,
+    "crit": 4
+   },
+   "droppers": [
+    "scarafeuille_vert"
+   ],
+   "desc": "Porter cet anneau autour du doigt vous permettra d'avoir une pensée émue pour tous les Scarafeuilles que vous avez exterminés. Alors peut-être, vous vous demanderez si tout cela en valait réellement la peine."
+  },
+  "6945": {
+   "name": "Scaranneau Rouge",
+   "slot": "Anneau",
+   "level": 43,
+   "stats": {
+    "c34": 5,
+    "c44": 100,
+    "c17": 10,
+    "c18": 4,
+    "c15": 20
+   },
+   "bonus": {
+    "dmg_feu": 10,
+    "dmg_pct": 5,
+    "crit": 4
+   },
+   "droppers": [
+    "scarafeuille_rouge"
+   ],
+   "desc": "Porter cet anneau autour du doigt vous permettra d'avoir une pensée émue pour tous les Scarafeuilles que vous avez exterminés. Alors peut-être, vous vous demanderez si tout cela en valait réellement la peine."
+  },
+  "6946": {
+   "name": "Scaranneau Blanc",
+   "slot": "Anneau",
+   "level": 43,
+   "stats": {
+    "c36": 5,
+    "c44": 100,
+    "c17": 10,
+    "c18": 4,
+    "c14": 20
+   },
+   "bonus": {
+    "dmg_air": 10,
+    "dmg_pct": 5,
+    "crit": 4
+   },
+   "droppers": [
+    "scarafeuille_blanc"
+   ],
+   "desc": "Porter cet anneau autour du doigt vous permettra d'avoir une pensée émue pour tous les Scarafeuilles que vous avez exterminés. Alors peut-être, vous vous demanderez si tout cela en valait réellement la peine."
+  },
+  "6947": {
+   "name": "Scaranneau Bleu",
+   "slot": "Anneau",
+   "level": 43,
+   "stats": {
+    "c35": 5,
+    "c44": 100,
+    "c17": 10,
+    "c18": 4,
+    "c13": 20
+   },
+   "bonus": {
+    "dmg_eau": 10,
+    "dmg_pct": 5,
+    "crit": 4
+   },
+   "droppers": [
+    "scarafeuille_bleu"
+   ],
+   "desc": "Porter cet anneau autour du doigt vous permettra d'avoir une pensée émue pour tous les Scarafeuilles que vous avez exterminés. Alors peut-être, vous vous demanderez si tout cela en valait réellement la peine."
+  },
+  "6948": {
+   "name": "Scarature Verte",
+   "slot": "Ceinture",
+   "level": 46,
+   "stats": {
+    "c33": 5,
+    "c84": 5,
+    "c86": 5,
+    "c85": 5,
+    "c12": 15,
+    "c11": 20
+   },
+   "bonus": {
+    "cooldown_pct": 6
+   },
+   "droppers": [
+    "scarafeuille_vert"
+   ],
+   "desc": "La Scarature servait autrefois à donner une indication sur votre niveau en combat à mains nues. Posséder une Scarature verte signifiait que vous étiez un débutant, une rouge, signifiait que vous léchiez le sang de vos ennemis une fois ceux-ci exterminés, une blanche, signifiait que vous étiez une véritable machine à exterminer les ennemis, et une bleue signifiait que vous n'aviez pas assez de kamas pour vous acheter une des trois autres Scaratures."
+  },
+  "6949": {
+   "name": "Scarature Blanche",
+   "slot": "Ceinture",
+   "level": 46,
+   "stats": {
+    "c36": 5,
+    "c84": 5,
+    "c86": 5,
+    "c85": 5,
+    "c12": 15,
+    "c11": 20
+   },
+   "bonus": {
+    "cooldown_pct": 6
+   },
+   "droppers": [
+    "scarafeuille_blanc"
+   ],
+   "desc": "La Scarature servait autrefois à donner une indication sur votre niveau en combat à mains nues. Posséder une Scarature verte signifiait que vous étiez un débutant, une rouge, signifiait que vous léchiez le sang de vos ennemis une fois ceux-ci exterminés, une blanche, signifiait que vous étiez une véritable machine à exterminer les ennemis, et une bleue signifiait que vous n'aviez pas assez de kamas pour vous acheter une des trois autres Scaratures."
+  },
+  "6950": {
+   "name": "Scarature Rouge",
+   "slot": "Ceinture",
+   "level": 46,
+   "stats": {
+    "c34": 5,
+    "c84": 5,
+    "c86": 5,
+    "c85": 5,
+    "c12": 15,
+    "c11": 20
+   },
+   "bonus": {
+    "cooldown_pct": 6
+   },
+   "droppers": [
+    "scarafeuille_rouge"
+   ],
+   "desc": "La Scarature servait autrefois à donner une indication sur votre niveau en combat à mains nues. Posséder une Scarature verte signifiait que vous étiez un débutant, une rouge, signifiait que vous léchiez le sang de vos ennemis une fois ceux-ci exterminés, une blanche, signifiait que vous étiez une véritable machine à exterminer les ennemis, et une bleue signifiait que vous n'aviez pas assez de kamas pour vous acheter une des trois autres Scaratures."
+  },
+  "6951": {
+   "name": "Scarature Bleue",
+   "slot": "Ceinture",
+   "level": 46,
+   "stats": {
+    "c35": 5,
+    "c84": 5,
+    "c86": 5,
+    "c85": 5,
+    "c12": 15,
+    "c11": 20
+   },
+   "bonus": {
+    "cooldown_pct": 6
+   },
+   "droppers": [
+    "scarafeuille_bleu"
+   ],
+   "desc": "La Scarature servait autrefois à donner une indication sur votre niveau en combat à mains nues. Posséder une Scarature verte signifiait que vous étiez un débutant, une rouge, signifiait que vous léchiez le sang de vos ennemis une fois ceux-ci exterminés, une blanche, signifiait que vous étiez une véritable machine à exterminer les ennemis, et une bleue signifiait que vous n'aviez pas assez de kamas pour vous acheter une des trois autres Scaratures."
+  },
+  "7239": {
+   "name": "Ceinture Terrdala",
+   "slot": "Ceinture",
+   "level": 49,
+   "stats": {
+    "c69": 15,
+    "c96": 400,
+    "c26": 1,
+    "c18": 4,
+    "c10": 35
+   },
+   "bonus": {
+    "dmg_terre": 18,
+    "dmg_neutre": 18,
+    "crit": 4,
+    "summons": 1
+   },
+   "droppers": [
+    "bulbuisson"
+   ],
+   "desc": "Les Pandawas du village de Terrdala ont toujours voulu garder la taille fine. En serrant au maximum cette ceinture, vous devriez arriver au même résultat."
+  },
+  "7241": {
+   "name": "Ceinture Aerdala",
+   "slot": "Ceinture",
+   "level": 70,
+   "stats": {
+    "c34": 5,
+    "c36": 5,
+    "c14": 35,
+    "c12": 20,
+    "c11": 50
+   },
+   "bonus": {
+    "dmg_air": 18,
+    "cooldown_pct": 8
+   },
+   "droppers": [
+    "pandikaze"
+   ],
+   "desc": "Les Pandawas du village d'Aerdala ont toujours voulu garder la taille fine. En serrant au maximum cette ceinture, vous devriez arriver au même résultat."
+  },
+  "7250": {
+   "name": "Amulette Akwadala",
+   "slot": "Amulette",
+   "level": 41,
+   "stats": {
+    "c80": 2,
+    "c18": 3,
+    "c13": 30,
+    "c11": 30
+   },
+   "bonus": {
+    "dmg_eau": 15,
+    "dmg_flat": 4,
+    "crit": 3
+   },
+   "droppers": [
+    "bulbuisson"
+   ],
+   "desc": "Seuls les habitants du village d'Akwadala avaient l'autorisation de porter cette amulette, qui est censée être un des éléments les plus importants de leur costume traditionnel. En y regardant de plus près, on se demande bien pourquoi."
+  },
+  "7253": {
+   "name": "Amulette Aerdala",
+   "slot": "Amulette",
+   "level": 62,
+   "stats": {
+    "c1": 1,
+    "c80": 3,
+    "c14": 30,
+    "c11": 30
+   },
+   "bonus": {
+    "dmg_air": 15,
+    "dmg_flat": 6,
+    "rate_pct": 15
+   },
+   "droppers": [
+    "bulbig"
+   ],
+   "desc": "Seuls les habitants du village d'Aerdala avaient l'autorisation de porter cette amulette, qui est censée être un des éléments les plus importants de leur costume traditionnel. En y regardant de plus près, on se demande bien pourquoi."
+  },
+  "7341": {
+   "name": "Anneau du Kitsou",
+   "slot": "Anneau",
+   "level": 55,
+   "stats": {
+    "c33": 5,
+    "c85": 6,
+    "c86": 6,
+    "c11": 50
+   },
+   "bonus": {
+    "summon_hp_pct": 30,
+    "summon_res": 5
+   },
+   "droppers": [
+    "kitsou_nakwa"
+   ],
+   "desc": "Ce petit anneau du Kitsou devrait vous protéger des petits tracas de la vie de tous les jours."
+  },
+  "7342": {
+   "name": "Amulette du Kitsou",
+   "slot": "Amulette",
+   "level": 26,
+   "stats": {
+    "c44": 50,
+    "c11": 40
+   },
+   "bonus": {
+    "summon_hp_pct": 24
+   },
+   "droppers": [
+    "kitsou_nae"
+   ],
+   "desc": "Cette amulette du Kitsou attirera l'attention sur votre double menton."
+  },
+  "8119": {
+   "name": "Scarature Dorée",
+   "slot": "Ceinture",
+   "level": 51,
+   "stats": {
+    "c83": 3,
+    "c84": 3,
+    "c86": 3,
+    "c85": 3,
+    "c49": 3,
+    "c14": 30,
+    "c11": 55
+   },
+   "bonus": {
+    "dmg_air": 15
+   },
+   "droppers": [
+    "scarabosse_dore"
+   ],
+   "desc": "Si vous aimez parader entièrement nu sur les plages de l'île de Moon, vous devriez rapidement tomber amoureux de cette ceinture, réputée pour être un excellent cache-misère."
+  },
+  "8120": {
+   "name": "Amulette Scarabosse Doré",
+   "slot": "Amulette",
+   "level": 45,
+   "stats": {
+    "c49": 3,
+    "c15": 15,
+    "c12": 15,
+    "c11": 45
+   },
+   "bonus": {
+    "dmg_feu": 8,
+    "cooldown_pct": 6
+   },
+   "droppers": [
+    "scarabosse_dore"
+   ],
+   "desc": "Portée sur un torse velu, cette amulette a tout pour plaire tant elle se marie bien avec les touffes de poils."
+  },
+  "8121": {
+   "name": "Anneau du Scarabosse Doré",
+   "slot": "Anneau",
+   "level": 43,
+   "stats": {
+    "c80": 4,
+    "c49": 4
+   },
+   "bonus": {
+    "dmg_flat": 8
+   },
+   "droppers": [
+    "scarabosse_dore"
+   ],
+   "desc": "Le Sacrabosse est une étrange créature. Bossue et laide depuis sa naissance, elle s'est retrouvée être la risée des autres Scarafeuilles. C'est peut-être pour cela que vous vous sentez si proche de cette créature."
+  },
+  "8122": {
+   "name": "Scarabottes Dorées",
+   "slot": "Bottes",
+   "level": 54,
+   "stats": {
+    "c85": 3,
+    "c83": 3,
+    "c84": 3,
+    "c86": 3,
+    "c23": 1,
+    "c12": 10
+   },
+   "bonus": {
+    "rate_pct": 8,
+    "cooldown_pct": 4
+   },
+   "droppers": [
+    "scarabosse_dore"
+   ],
+   "desc": "Ces bottes crochues permettent d'escalader facilement les falaises les plus abruptes, ou de labourer les champs sans charrue."
+  },
+  "8123": {
+   "name": "Amulette Paysanne",
+   "slot": "Amulette",
+   "level": 20,
+   "stats": {
+    "c44": 50,
+    "c80": 1
+   },
+   "bonus": {
+    "dmg_flat": 2
+   },
+   "droppers": [
+    "tournesol_affame"
+   ],
+   "desc": "Cette amulette est parfumée à l'huile de Tournesol Sauvage et aux fines herbes. Elle peut donc servir d'appât pour les ruminants dangereux que vous voudrez piéger, comme les Bouftous, ou les belles-mères par exemple."
+  },
+  "8124": {
+   "name": "Ceinturemuda du Paysan",
+   "slot": "Ceinture",
+   "level": 20,
+   "stats": {
+    "c13": 15,
+    "c11": 15
+   },
+   "bonus": {
+    "dmg_eau": 8
+   },
+   "droppers": [
+    "tournesol_affame"
+   ],
+   "desc": "Cette ceinture est franchement exceptionnelle, puisqu'un bermuda en fibre de lin y est attaché. C'est la ceinture idéale pour ceux qui aiment se délester de leurs vêtements rapidement, et passer à l'action sur le champ. Attention cependant, pour des raisons d'hygiène, cette ceinture est interdite dans les piscines municipales."
+  },
+  "8126": {
+   "name": "Mitaines Mitées du Paysan",
+   "slot": "Anneau",
+   "level": 12,
+   "stats": {
+    "c26": 1,
+    "c49": 1
+   },
+   "bonus": {
+    "summons": 1,
+    "summon_regen": 1
+   },
+   "droppers": [
+    "tournesol_affame"
+   ],
+   "desc": "Ces mitaines mitées sont de véritables bijoux. On raconte qu'elles sont recouvertes de poussière de diamant, ce qui leur confère une résistance extraordinaire. Elles disposent d'une face abrasive, idéale pour frotter le derrière des Bouftous, ou celui de votre épouse."
+  },
+  "8128": {
+   "name": "Bottes Paysannes",
+   "slot": "Bottes",
+   "level": 18,
+   "stats": {
+    "c12": 5,
+    "c11": 15
+   },
+   "bonus": {
+    "cooldown_pct": 2
+   },
+   "droppers": [
+    "tournesol_affame"
+   ],
+   "desc": "Ces bottes sont rembourrées avec de la paille de blé, ce qui permet d'absorber la transpiration et de cultiver des champignons toxiques à moindre frais. Grâce à leur semelle molle, ces bottes sont recommandées par les arbitres de la fédération de Boufball."
+  },
+  "8132": {
+   "name": "Scarature Noire",
+   "slot": "Ceinture",
+   "level": 43,
+   "stats": {
+    "c48": 10,
+    "c44": 100,
+    "c26": 1,
+    "c18": 4
+   },
+   "bonus": {
+    "crit": 4,
+    "kamas_pct": 15,
+    "summons": 1
+   },
+   "droppers": [
+    "scarafeuille_noir"
+   ],
+   "desc": "Cette ceinture manque cruellement d'originalité. Elle semble cependant assortie à votre coiffure."
+  },
+  "8136": {
+   "name": "Scaranneau Noir",
+   "slot": "Anneau",
+   "level": 48,
+   "stats": {
+    "c37": 3,
+    "c49": 4,
+    "c18": 3,
+    "c11": 30
+   },
+   "bonus": {
+    "crit": 3
+   },
+   "droppers": [
+    "scarafeuille_noir"
+   ],
+   "desc": "Cet anneau magnifique peut être porté autour du gros orteil. Idéal pour cacher vos verrues et vos ongles incarnés."
+  },
+  "8253": {
+   "name": "Amulette en Mousse",
+   "slot": "Amulette",
+   "level": 11,
+   "stats": {
+    "c11": 15
+   },
+   "bonus": {
+    "summon_hp_pct": 9
+   },
+   "droppers": [
+    "mob_eponge"
+   ],
+   "desc": "Cette amulette est souvent confondue avec un jouet à trouver dans des pochettes surprises, alors qu'en fait elle se gagne au stand de tir."
+  },
+  "8254": {
+   "name": "Anneau en Mousse",
+   "slot": "Anneau",
+   "level": 10,
+   "stats": {
+    "c26": 1
+   },
+   "bonus": {
+    "summons": 1
+   },
+   "droppers": [
+    "mob_eponge"
+   ],
+   "desc": "Offert en alliance, cet anneau permet de faire passer deux messages à l'être aimé : \"Je t'aime\" et \"Va faire la vaisselle\". Idéal pour ne pas perdre son temps en répétant tous les soirs la même chose."
+  },
+  "8256": {
+   "name": "Bottes en Mousse",
+   "slot": "Bottes",
+   "level": 11,
+   "stats": {
+    "c14": 15
+   },
+   "bonus": {
+    "dmg_air": 8
+   },
+   "droppers": [
+    "mob_eponge"
+   ],
+   "desc": "Avec ces bottes, un Eniripsa peut marcher sur l'eau, ce qui ne sert à rien puisqu'il peut voler, mais ça impressionne toujours les foules. Les autres pourront toujours se servir de ces bottes pour se gratter les pieds en marchant, ou tout simplement pour les nettoyer."
+  },
+  "74": {
+   "name": "Petite Amulette de l'Ours",
+   "slot": "Amulette",
+   "level": 1,
+   "stats": {
+    "c10": 2
+   },
+   "bonus": {
+    "dmg_terre": 1,
+    "dmg_neutre": 1
+   },
+   "droppers": [],
+   "desc": "Cette amulette augmente la force de son porteur"
+  },
+  "2475": {
+   "name": "Anneau de l'Aventurier",
+   "slot": "Anneau",
+   "level": 1,
+   "stats": {
+    "c12": 2,
+    "c15": 2,
+    "c14": 2,
+    "c10": 2,
+    "c13": 2
+   },
+   "bonus": {
+    "dmg_terre": 1,
+    "dmg_feu": 1,
+    "dmg_eau": 1,
+    "dmg_air": 1,
+    "dmg_neutre": 1,
+    "cooldown_pct": 1
+   },
+   "droppers": [],
+   "desc": "Un petit anneau sympathique pour les débutants, et qui amusera les jeunes enfants, ou les Ecaflips."
+  },
+  "76": {
+   "name": "Belle Amulette de l'Ours",
+   "slot": "Amulette",
+   "level": 6,
+   "stats": {
+    "c10": 6
+   },
+   "bonus": {
+    "dmg_terre": 3,
+    "dmg_neutre": 3
+   },
+   "droppers": [],
+   "desc": "Cette amulette augmente la force de son porteur"
+  },
+  "785": {
+   "name": "Anneau Fortifiant",
+   "slot": "Anneau",
+   "level": 11,
+   "stats": {
+    "c10": 15
+   },
+   "bonus": {
+    "dmg_terre": 8,
+    "dmg_neutre": 8
+   },
+   "droppers": [],
+   "desc": "Cet anneau, transmis de Grand père Enutrof en Père Enutrof, procure à son porteur une formidable force. Celui-ci n'en est qu'une pâle copie, mais il saura tout de même satisfaire les collectionneurs, qu'ils soient Enutrof ou non."
+  },
+  "6925": {
+   "name": "Ceinture du Bandit",
+   "slot": "Ceinture",
+   "level": 15,
+   "stats": {
+    "c18": 1,
+    "c80": 3,
+    "c11": 20
+   },
+   "bonus": {
+    "dmg_flat": 6,
+    "crit": 1
+   },
+   "droppers": [],
+   "desc": "Cette ceinture saillante vous ira à ravir si vous rejoignez un jour la cause des bandits de grand chemin. En attendant, elle ne vous rendra que plus ridicule."
+  },
+  "6721": {
+   "name": "Bottes de l'Homme Ours",
+   "slot": "Bottes",
+   "level": 20,
+   "stats": {
+    "c18": 2,
+    "c14": 15
+   },
+   "bonus": {
+    "dmg_air": 8,
+    "crit": 2
+   },
+   "droppers": [],
+   "desc": "Ces bottes sont rembourrées avec de la fourrure d'ours. De quoi garder les pieds au chaud même pour ceux qui ont le sang froid."
+  },
+  "1485": {
+   "name": "La Reinette",
+   "slot": "Amulette",
+   "level": 22,
+   "stats": {
+    "c14": 10,
+    "c13": 20
+   },
+   "bonus": {
+    "dmg_eau": 10,
+    "dmg_air": 5
+   },
+   "droppers": [],
+   "desc": "Cette amulette, est une amélioration de La Destinée Dorée. Étrangement, elles n'ont rien en commun, excepté leur aspect assez ridicule, il faut le reconnaître."
+  },
+  "8113": {
+   "name": "Ceinture du Tofu",
+   "slot": "Ceinture",
+   "level": 22,
+   "stats": {
+    "c96": 200,
+    "c14": 15,
+    "c15": 15
+   },
+   "bonus": {
+    "dmg_feu": 8,
+    "dmg_air": 8
+   },
+   "droppers": [],
+   "desc": "Idéale pour étrangler les Tofus, cette ceinture permet également aux chasseurs de fouetter les aventuriers qui s'aventurent sur leur domaine en période de chasse. Il est donc déconseillé de plaisanter pas avec nos amis les chasseurs, ce ne sont pas forcément les Tofus qui ont un coup dans l'aile."
+  },
+  "7106": {
+   "name": "Larvamulette",
+   "slot": "Amulette",
+   "level": 26,
+   "stats": {
+    "c14": 20,
+    "c15": 20,
+    "c11": 20
+   },
+   "bonus": {
+    "dmg_feu": 10,
+    "dmg_air": 10
+   },
+   "droppers": [],
+   "desc": "Avec cette tête de larve autour du cou, vous ressemblez à Ulrik Holgan célèbre dompteur de larves des temps modernes."
+  },
+  "2689": {
+   "name": "Ceinture Banisation",
+   "slot": "Ceinture",
+   "level": 29,
+   "stats": {
+    "c18": 5,
+    "c14": 20
+   },
+   "bonus": {
+    "dmg_air": 10,
+    "crit": 5
+   },
+   "droppers": [],
+   "desc": "Le cordonnier qui a créé cette ceinture avec les restes d'un Dragodinde devait vraiment manquer d'imagination, pour lui donner un nom aussi stupide."
+  },
+  "156": {
+   "name": "Ceinture de Puissance",
+   "slot": "Ceinture",
+   "level": 31,
+   "stats": {
+    "c80": 1,
+    "c18": 2,
+    "c13": 35
+   },
+   "bonus": {
+    "dmg_eau": 18,
+    "dmg_flat": 2,
+    "crit": 2
+   },
+   "droppers": [],
+   "desc": "La Ceinture de Puissance rend son porteur particulièrement puissant lors des combats, mais son poids réduit de manière conséquente son agilité."
+  },
+  "2710": {
+   "name": "Ceinture Banisation Sauvage",
+   "slot": "Ceinture",
+   "level": 32,
+   "stats": {
+    "c44": 65,
+    "c18": 5,
+    "c14": 20
+   },
+   "bonus": {
+    "dmg_air": 10,
+    "crit": 5
+   },
+   "droppers": [],
+   "desc": "Comportant des renforts en fer, c'est une version améliorée de la classique Ceinture Banisation, elle a été spécialement conçue pour chasser les Dragodindes Sauvages dans les contrées sauvages."
+  },
+  "907": {
+   "name": "Bottes de Poursuite",
+   "slot": "Bottes",
+   "level": 34,
+   "stats": {
+    "c13": 20,
+    "c23": 1
+   },
+   "bonus": {
+    "dmg_eau": 10,
+    "rate_pct": 8
+   },
+   "droppers": [],
+   "desc": "Ces bottes permettaient à Hogmeiser de poursuivre les seuls êtres vivants qu'il ne supportait pas, les enfants. Heureusement pour eux, la lourdeur de ces bottes l'empêchait de leur botter le derrière."
+  },
+  "7885": {
+   "name": "Ceinture du Boufcoul",
+   "slot": "Ceinture",
+   "level": 37,
+   "stats": {
+    "c96": 500,
+    "c18": 3,
+    "c13": 15,
+    "c14": 15
+   },
+   "bonus": {
+    "dmg_eau": 8,
+    "dmg_air": 8,
+    "crit": 3
+   },
+   "droppers": [],
+   "desc": "Portée autour des hanches, cette ceinture vous permettra de passer pour un aventurier pacifiste et ainsi de mieux surprendre vos adversaires en leur assenant un coup d'épée dans le dos."
+  },
+  "9409": {
+   "name": "Ceinture Lardière",
+   "slot": "Ceinture",
+   "level": 39,
+   "stats": {
+    "c69": 10,
+    "c18": 2,
+    "c14": 25,
+    "c10": 25,
+    "c11": 25
+   },
+   "bonus": {
+    "dmg_terre": 12,
+    "dmg_air": 12,
+    "dmg_neutre": 12,
+    "crit": 2
+   },
+   "droppers": [],
+   "desc": "Votre petite queue en tire-bouchon fera plus d'un jaloux parmi votre entourage."
+  },
+  "2370": {
+   "name": "La Végète Hâtif",
+   "slot": "Ceinture",
+   "level": 41,
+   "stats": {
+    "c10": 25,
+    "c14": 30,
+    "c36": 5
+   },
+   "bonus": {
+    "dmg_terre": 12,
+    "dmg_air": 15,
+    "dmg_neutre": 12
+   },
+   "droppers": [],
+   "desc": "Equipement d'une légèreté incompararable, la Végéte Hâtif vous apporte quelques grammes de finesses dans ce monde de Bwork en rût."
+  },
+  "10181": {
+   "name": "Anneau solaire",
+   "slot": "Anneau",
+   "level": 41,
+   "stats": {
+    "c19": 1,
+    "c13": 15
+   },
+   "bonus": {
+    "dmg_eau": 8,
+    "range": 35
+   },
+   "droppers": [],
+   "desc": "Cet anneau a été retrouvé dans une mystérieuse cité dont personne ne soupçonnait réellement l'existence jusqu'à ce que l'on commence à soupçonner son existence."
+  },
+  "10635": {
+   "name": "Amulette de Laikteur",
+   "slot": "Amulette",
+   "level": 41,
+   "stats": {
+    "c19": 1,
+    "c80": 2,
+    "c13": 25
+   },
+   "bonus": {
+    "dmg_eau": 12,
+    "dmg_flat": 4,
+    "range": 35
+   },
+   "droppers": [],
+   "desc": "Lorsque les deux petites boules accrochées à cette amulette s'entrechoquent, elles produisent un léger bruit de claquement qui vous permet d'être informé de l'arrivée d'un Kanniboul. Lorsque vous entendez ce bruit, il est généralement trop tard pour vous enfuir, mais il est encore temps de choisir à quelle sauce vous voulez être dévoré."
+  },
+  "2424": {
+   "name": "Amukwak de Flammes",
+   "slot": "Amulette",
+   "level": 42,
+   "stats": {
+    "c18": 2,
+    "c15": 20,
+    "c34": 5
+   },
+   "bonus": {
+    "dmg_feu": 10,
+    "crit": 2
+   },
+   "droppers": [],
+   "desc": "Avec toutes ces plumes autour du cou, vous ressemblerez à Aldo Rado, grand Sacrieur aventurier en quête d'une cité d'or."
+  },
+  "6747": {
+   "name": "Amukwak du Vent",
+   "slot": "Amulette",
+   "level": 42,
+   "stats": {
+    "c18": 2,
+    "c14": 20,
+    "c36": 5
+   },
+   "bonus": {
+    "dmg_air": 10,
+    "crit": 2
+   },
+   "droppers": [],
+   "desc": "Lorsque le vent souffle dans ses plumes, le Kwak du Vent se sent libre comme l'air, et se laisse planer tel une vieille feuille morte emportée par une bourrasque. Contrairement aux idées reçues, c'est assez impressionnant."
+  },
+  "10172": {
+   "name": "Collertue",
+   "slot": "Amulette",
+   "level": 42,
+   "stats": {
+    "c80": 4,
+    "c15": 35
+   },
+   "bonus": {
+    "dmg_feu": 18,
+    "dmg_flat": 8
+   },
+   "droppers": [],
+   "desc": "Cette amulette peut nourrir une limace vorpale pendant deux jours, ou trois jours si elle l'accompagne d'une purée de votre tête."
+  },
+  "10628": {
+   "name": "Bottes de Kocksis",
+   "slot": "Bottes",
+   "level": 42,
+   "stats": {
+    "c80": 3,
+    "c10": 25,
+    "c11": 30
+   },
+   "bonus": {
+    "dmg_terre": 12,
+    "dmg_neutre": 12,
+    "dmg_flat": 6
+   },
+   "droppers": [],
+   "desc": "Rien de plus bruyant que le claquement des os sur un parquet en orme. Grâce à ces bottes, Kocksis le Chafer Fantassin pouvait danser l'Ankarmagniole toute la nuit sans craindre de réveiller les voisins, les morts, ni même les voisins morts."
+  },
+  "2521": {
+   "name": "Mégabottes",
+   "slot": "Bottes",
+   "level": 43,
+   "stats": {
+    "c35": 5,
+    "c44": 100,
+    "c17": 10,
+    "c18": 4,
+    "c13": 20
+   },
+   "bonus": {
+    "dmg_eau": 10,
+    "dmg_pct": 5,
+    "crit": 4
+   },
+   "droppers": [],
+   "desc": "Roll, la gentille sœur du propriétaire de ces bottes, était spécialisée en taxidermie astrale. Jadis, personne n'était capable de comprendre la différence entre la taxidermie, et la taxidermie astrale. Mais on peut sans peine, imaginer de nos jours, que la taxidermie astrale permet de confectionner des créatures empaillées astrales. Si ça vous paraît évident maintenant, c'est peut-être parce que vos ancêtres étaient stupides."
+  },
+  "9667": {
+   "name": "Bottes de Slait",
+   "slot": "Bottes",
+   "level": 43,
+   "stats": {
+    "c49": 4,
+    "c14": 20,
+    "c15": 20
+   },
+   "bonus": {
+    "dmg_feu": 10,
+    "dmg_air": 10
+   },
+   "droppers": [],
+   "desc": "Ces bottes permettaient à l'illustre Slait de courir sans rayer les parquets avec ses griffes."
+  },
+  "10637": {
+   "name": "Bottes de Laikteur",
+   "slot": "Bottes",
+   "level": 43,
+   "stats": {
+    "c19": 1,
+    "c13": 25,
+    "c11": 50
+   },
+   "bonus": {
+    "dmg_eau": 12,
+    "range": 35
+   },
+   "droppers": [],
+   "desc": "Le Kanniboul Laikteur a utilisé ces bottes pendant plusieurs années avant de les échanger contre un touriste de l'île de Moon. La faim justifie les moyens."
+  },
+  "6463": {
+   "name": "Anneau Forain",
+   "slot": "Anneau",
+   "level": 44,
+   "stats": {
+    "c36": 3,
+    "c84": 3,
+    "c86": 3,
+    "c85": 3,
+    "c17": 5,
+    "c11": 30,
+    "c13": 25
+   },
+   "bonus": {
+    "dmg_eau": 12,
+    "dmg_pct": 2
+   },
+   "droppers": [],
+   "desc": "Cet anneau a été créé par un célèbre forain, dont personne ne se rappelle le nom. Il est mort lors du concours de tir à l'arc, en mettant comme cible sur sa tête, une Graine de Tournesol Sauvage à la place de la traditionnelle Citrouille."
+  },
+  "10055": {
+   "name": "Amulette du Vampyre",
+   "slot": "Amulette",
+   "level": 45,
+   "stats": {
+    "c26": 2,
+    "c12": 15,
+    "c11": 30,
+    "c10": 30
+   },
+   "bonus": {
+    "dmg_terre": 15,
+    "dmg_neutre": 15,
+    "cooldown_pct": 6,
+    "summons": 2
+   },
+   "droppers": [],
+   "desc": "Cette amulette est censée prévenir les Vampyres qui voudraient vous mordre dans le cou, qu'il est tout simplement inutile d'essayer de vous sucer le sang, puisque vous êtes vous-même un Vampyre."
+  },
+  "1478": {
+   "name": "Harmonie",
+   "slot": "Amulette",
+   "level": 47,
+   "stats": {
+    "c15": 15,
+    "c13": 15,
+    "c11": 15,
+    "c12": 15,
+    "c14": 15,
+    "c10": 15
+   },
+   "bonus": {
+    "dmg_terre": 8,
+    "dmg_feu": 8,
+    "dmg_eau": 8,
+    "dmg_air": 8,
+    "dmg_neutre": 8,
+    "cooldown_pct": 6
+   },
+   "droppers": [],
+   "desc": "Ce pendentif aide son porteur à se retrouver en paix avec le monde qui l'entoure."
+  },
+  "9549": {
+   "name": "Caleçon à bretelles du Parrain",
+   "slot": "Ceinture",
+   "level": 48,
+   "stats": {
+    "c18": 5,
+    "c13": 25,
+    "c14": 25,
+    "c12": 20
+   },
+   "bonus": {
+    "dmg_eau": 12,
+    "dmg_air": 12,
+    "crit": 5,
+    "cooldown_pct": 8
+   },
+   "droppers": [],
+   "desc": "Le slogan du couturier à l'origine de cette merveille était : \"Même dans le feu de l'action, ce caleçon restera solidement accroché à votre postérieur, grâce à ses bretelles en lin d'une qualité supérieure\". Avant d'être couturier, il était mauvais poète."
+  },
+  "127": {
+   "name": "Bottes de Bowisse",
+   "slot": "Bottes",
+   "level": 50,
+   "stats": {
+    "c48": 5,
+    "c13": 30,
+    "c23": 1
+   },
+   "bonus": {
+    "dmg_eau": 15,
+    "rate_pct": 8,
+    "kamas_pct": 7
+   },
+   "droppers": [],
+   "desc": "Ces bottes exceptionnelles vous permettront de gagner un point de mouvement durant les combats. \nAttention cependant aux odeurs qu'elles dégagent, car elles ont appartenu au tristement célèbre Bowisse."
+  },
+  "9122": {
+   "name": "Blopanneau Griotte",
+   "slot": "Anneau",
+   "level": 50,
+   "stats": {
+    "c26": 1,
+    "c19": 1,
+    "c80": 4,
+    "c15": 25
+   },
+   "bonus": {
+    "dmg_feu": 12,
+    "dmg_flat": 8,
+    "range": 35,
+    "summons": 1
+   },
+   "droppers": [],
+   "desc": "Une fois enfilé au bout d'un doigt, il n'est plus possible de se débarrasser de cet anneau. Plus vous y pensez, et plus il vous rappelle quelqu'un."
+  },
+  "9150": {
+   "name": "Amublop Reinette",
+   "slot": "Amulette",
+   "level": 50,
+   "stats": {
+    "c18": 5,
+    "c10": 25,
+    "c12": 15,
+    "c11": 40
+   },
+   "bonus": {
+    "dmg_terre": 12,
+    "dmg_neutre": 12,
+    "crit": 5,
+    "cooldown_pct": 6
+   },
+   "droppers": [],
+   "desc": "Quand Lorkos voulut pénétrer dans le Labyrinthe du Minotoror, il n'hésita pas une seconde à équiper son Amublop. Personne n'a jamais su pourquoi."
+  },
+  "9160": {
+   "name": "Bloptes Coco",
+   "slot": "Bottes",
+   "level": 50,
+   "stats": {
+    "c48": 5,
+    "c44": 150,
+    "c26": 1,
+    "c17": 15,
+    "c14": 15,
+    "c11": 35
+   },
+   "bonus": {
+    "dmg_air": 8,
+    "dmg_pct": 8,
+    "kamas_pct": 7,
+    "summons": 1
+   },
+   "droppers": [],
+   "desc": "Inutile de râler parce que le nom de ces bottes est imprononçable, cette particularité vous sauvera la vie, quand un brigand de grand chemin vous demandera : \"Donne-moi tes Blopetes, non tes Blotpes, non tes Plobtes, non...\". Vous aurez alors tout le temps nécessaire pour vous enfuir en courant."
+  },
+  "9170": {
+   "name": "Blopture Indigo",
+   "slot": "Ceinture",
+   "level": 50,
+   "stats": {
+    "c96": 300,
+    "c80": 2,
+    "c13": 15,
+    "c12": 15,
+    "c11": 35
+   },
+   "bonus": {
+    "dmg_eau": 8,
+    "dmg_flat": 4,
+    "cooldown_pct": 6
+   },
+   "droppers": [],
+   "desc": "Derrière ce nom stupide, se cache en réalité une ceinture originale, dont on ne connaît pas vraiment les défauts, ni les qualités. On sait tout de même qu'elle est reconnue d'utilité publique grâce à la protection exceptionnelle qu'elle confère aux poignées d'amour."
+  },
+  "10851": {
+   "name": "Ceinture de Kloug",
+   "slot": "Ceinture",
+   "level": 51,
+   "stats": {
+    "c96": 300,
+    "c19": 1,
+    "c13": 30,
+    "c11": 50
+   },
+   "bonus": {
+    "dmg_eau": 15,
+    "range": 35
+   },
+   "droppers": [],
+   "desc": "Cette ceinture est encore recouverte de farine. Peut-être parce qu'elle servait de tablier à Kloug le Boulanger Sombre. A moins que ce ne soit la farine qu'il utilisait pour se poudrer le postérieur."
+  },
+  "4684": {
+   "name": "Amulette du Craqueleur des Plaines",
+   "slot": "Amulette",
+   "level": 52,
+   "stats": {
+    "c87": 8,
+    "c83": 8,
+    "c13": 25,
+    "c14": 25,
+    "c15": 25,
+    "c11": 25
+   },
+   "bonus": {
+    "dmg_feu": 12,
+    "dmg_eau": 12,
+    "dmg_air": 12
+   },
+   "droppers": [],
+   "desc": "Cette amulette renferme une partie de l'histoire des Craqueleurs des Plaines qui pourrait se résumer en deux lignes si quelqu'un la connaissait. Malheureusement, les Craqueleurs eux-mêmes ne la connaissent pas."
+  },
+  "7117": {
+   "name": "Alliance Ethnique",
+   "slot": "Anneau",
+   "level": 53,
+   "stats": {
+    "c86": 4,
+    "c84": 4,
+    "c48": 5,
+    "c13": 35,
+    "c15": 35
+   },
+   "bonus": {
+    "dmg_feu": 18,
+    "dmg_eau": 18,
+    "kamas_pct": 7
+   },
+   "droppers": [],
+   "desc": "Un groupe de Ménestrels cosmopolites, mais particulièrement mauvais, avaient décidé d'utiliser cette alliance pour se reconnaître dans la foule qui venait assister à leurs représentations. Finalement, cette alliance ne leur fut d'aucune utilité car ils n'eurent aucun succès. Selon certaines mauvaises langues ou bonnes oreilles, c'était bien mérité."
+  },
+  "7128": {
+   "name": "Anneau Karina",
+   "slot": "Anneau",
+   "level": 54,
+   "stats": {
+    "c33": 3,
+    "c36": 3,
+    "c14": 30,
+    "c11": 35,
+    "c10": 30
+   },
+   "bonus": {
+    "dmg_terre": 15,
+    "dmg_air": 15,
+    "dmg_neutre": 15
+   },
+   "droppers": [],
+   "desc": "Contrairement à ce que certains pensent, cet anneau n'a aucun rapport avec la sulfureuse Karina, qui s'est à maintes reprises, mise en scène d'une façon assez exotique dans le bar des pirates de Sufokia. En réalité, c'est un musicien éleveur de Tofus, qui a donné ce nom à cet anneau, capable une fois porté autour du pouce, d'émettre un son proche de celui que l'on peut entendre lorsque l'on tord le cou d'un Tofu."
+  },
+  "8129": {
+   "name": "Amuloumulette",
+   "slot": "Amulette",
+   "level": 57,
+   "stats": {
+    "c48": 10,
+    "c80": 5,
+    "c18": 5,
+    "c14": 30
+   },
+   "bonus": {
+    "dmg_air": 15,
+    "dmg_flat": 10,
+    "crit": 5,
+    "kamas_pct": 15
+   },
+   "droppers": [],
+   "desc": "Derrière ce surnom stupide, se cache en réalité une amulette relativement puissante, confectionnée à partir de crocs, de dents et d'ossements de Mulous, ce qui explique la terrible odeur qui s'en dégage. A défaut d'être assortie à votre cou, elle sera assortie à votre haleine."
+  },
+  "2681": {
+   "name": "Ceinture Tortue Jaune",
+   "slot": "Ceinture",
+   "level": 60,
+   "stats": {
+    "c19": 1,
+    "c44": 100,
+    "c48": 6,
+    "c14": 35,
+    "c11": 30
+   },
+   "bonus": {
+    "dmg_air": 18,
+    "range": 35,
+    "kamas_pct": 9
+   },
+   "droppers": [],
+   "desc": "Cette petite ceinture est idéale pour protéger les parties sensibles, des coups critiques. \nVérifiez tout de même que le cordonnier a bien retiré le propriétaire de la carapace avant que vous ne l'essayez."
+  },
+  "6499": {
+   "name": "Amulette \"Dents de Wabbits\"",
+   "slot": "Amulette",
+   "level": 60,
+   "stats": {
+    "c44": 200,
+    "c26": 1,
+    "c19": 1,
+    "c17": 5,
+    "c13": 30,
+    "c14": 30,
+    "c11": 30,
+    "c10": 30
+   },
+   "bonus": {
+    "dmg_terre": 15,
+    "dmg_eau": 15,
+    "dmg_air": 15,
+    "dmg_neutre": 15,
+    "dmg_pct": 2,
+    "range": 35,
+    "summons": 1
+   },
+   "droppers": [],
+   "desc": "Les dents de cette amulette ont rongé plus de Cawottes que Brouce Boulgoure n'a déraciné d'arbres, ne vous étonnez donc pas si vous sentez la Cawotte, et si les Tiwabbits cherchent à vous faire des bisous dans le cou."
+  },
+  "10836": {
+   "name": "Boufbamu",
+   "slot": "Amulette",
+   "level": 64,
+   "stats": {
+    "c1": 1,
+    "c19": 1,
+    "c80": 3,
+    "c13": 30
+   },
+   "bonus": {
+    "dmg_eau": 15,
+    "dmg_flat": 6,
+    "rate_pct": 15,
+    "range": 35
+   },
+   "droppers": [],
+   "desc": "Vous portez fièrement cette amulette, symbole de votre participation à cette grande manifestation sportive. Il faut ça pour rester fier après être passé sous la mêlée du B.C Trool."
+  },
+  "7244": {
+   "name": "Geta Feudala",
+   "slot": "Bottes",
+   "level": 68,
+   "stats": {
+    "c48": 10,
+    "c23": 1,
+    "c18": 3,
+    "c14": 40,
+    "c15": 25
+   },
+   "bonus": {
+    "dmg_feu": 12,
+    "dmg_air": 20,
+    "rate_pct": 8,
+    "crit": 3,
+    "kamas_pct": 15
+   },
+   "droppers": [],
+   "desc": "Ces Getas en bois ont été confectionnées par les meilleurs cordonniers du village de Feudala. Très aérées, elles permettront à vos verrues de prendre l'air et de profiter du paysage."
+  },
+  "910": {
+   "name": "Bottes d'Hogmeiser",
+   "slot": "Bottes",
+   "level": 76,
+   "stats": {
+    "c11": 40,
+    "c26": 1,
+    "c80": 4,
+    "c18": 6,
+    "c14": 40,
+    "c12": 40
+   },
+   "bonus": {
+    "dmg_air": 20,
+    "dmg_flat": 8,
+    "crit": 6,
+    "cooldown_pct": 16,
+    "summons": 1
+   },
+   "droppers": [],
+   "desc": "Ces bottes ont appartenu à Hogmeiser pendant des années, avant qu'il ne les perdent lors d'un pari stupide avec Grizmine. La morale de l'histoire, c'est qu'il ne faut jamais jouer avec un Ecaflip."
+  },
+  "2369": {
+   "name": "Puissante Ceinture Fulgurante",
+   "slot": "Ceinture",
+   "level": 80,
+   "stats": {
+    "c80": 5,
+    "c12": 40,
+    "c11": 40,
+    "c1": 1
+   },
+   "bonus": {
+    "dmg_flat": 10,
+    "rate_pct": 15,
+    "cooldown_pct": 16
+   },
+   "droppers": [],
+   "desc": "Cette magnifique ceinture a été confectionnée suite à un pari fou. Le défi était d'améliorer une des plus belles ceintures conçue sur Amakna : la ceinture Fulgurante. Le pari fut réussi par Pakape Prométhé."
+  },
+  "6776": {
+   "name": "Farlature",
+   "slot": "Ceinture",
+   "level": 80,
+   "stats": {
+    "c35": 5,
+    "c34": 5,
+    "c36": 5,
+    "c84": 3,
+    "c86": 3,
+    "c85": 3,
+    "c48": 5,
+    "c17": 5,
+    "c12": 15,
+    "c10": 30
+   },
+   "bonus": {
+    "dmg_terre": 15,
+    "dmg_neutre": 15,
+    "dmg_pct": 2,
+    "kamas_pct": 7,
+    "cooldown_pct": 6
+   },
+   "droppers": [],
+   "desc": "Cette ceinture servait également de tablier de boucher à Farle Ingalsse lorsqu'il devait égorger ses troupeaux de Bouftous. Une tâche ingrate et cruelle, dont il s'affranchissait pourtant avec un plaisir non dissimulé."
+  },
+  "8301": {
+   "name": "Sabots de Shika",
+   "slot": "Bottes",
+   "level": 80,
+   "stats": {
+    "c36": 5,
+    "c84": 4,
+    "c85": 4,
+    "c86": 4,
+    "c23": 1,
+    "c80": 2,
+    "c18": 2,
+    "c13": 30,
+    "c11": 50,
+    "c15": 30
+   },
+   "bonus": {
+    "dmg_feu": 15,
+    "dmg_eau": 15,
+    "dmg_flat": 4,
+    "rate_pct": 8,
+    "crit": 2
+   },
+   "droppers": [],
+   "desc": "Ces sabots ont été conçus pour permettre à Shika de ne jamais écraser les semis, lorsqu'elle ensemençait les plaines de Snossios. Elle y fit rajouter des talons hauts, pour qu'elle puisse courir librement le matin dans les éteules, sans remplir ses sabots de rosée, ou sans abîmer ses chevilles fragiles."
+  },
+  "9129": {
+   "name": "Blopanneau Indigo Royal",
+   "slot": "Anneau",
+   "level": 80,
+   "stats": {
+    "c48": 10,
+    "c44": 200,
+    "c80": 5,
+    "c13": 30,
+    "c12": 15,
+    "c11": 35
+   },
+   "bonus": {
+    "dmg_eau": 15,
+    "dmg_flat": 10,
+    "kamas_pct": 15,
+    "cooldown_pct": 6
+   },
+   "droppers": [],
+   "desc": "Kroula avait jadis tenté d'enfiler cet anneau autour de son gros orteil. Il espérait ainsi que ses ennemis daigneraient lui lécher les pieds dans l'espoir de récupérer quelques gouttes de jus de Blop Royal."
+  },
+  "9162": {
+   "name": "Bloptes Griotte Royales",
+   "slot": "Bottes",
+   "level": 80,
+   "stats": {
+    "c34": 8,
+    "c26": 1,
+    "c23": 1,
+    "c19": 1,
+    "c18": 3,
+    "c15": 30,
+    "c11": 40
+   },
+   "bonus": {
+    "dmg_feu": 15,
+    "rate_pct": 8,
+    "range": 35,
+    "crit": 3,
+    "summons": 1
+   },
+   "droppers": [],
+   "desc": "Prononcez dix-huit fois le mot \"Bloptes\" le plus rapidement possible. Voilà, vous avez l'air d'un Iop."
+  },
+  "9172": {
+   "name": "Blopture Reinette Royale",
+   "slot": "Ceinture",
+   "level": 80,
+   "stats": {
+    "c33": 5,
+    "c48": 10,
+    "c96": 400,
+    "c18": 3,
+    "c10": 30,
+    "c12": 25,
+    "c11": 45
+   },
+   "bonus": {
+    "dmg_terre": 15,
+    "dmg_neutre": 15,
+    "crit": 3,
+    "kamas_pct": 15,
+    "cooldown_pct": 10
+   },
+   "droppers": [],
+   "desc": "Dépourvue de boucle, cette ceinture peut tout de même faire très mal si vous vous en servez comme fouet sur un postérieur à la peau fragile. Les pointes en fer rouillées sont à commander séparément."
+  },
+  "7248": {
+   "name": "Alliance Feudala",
+   "slot": "Anneau",
+   "level": 81,
+   "stats": {
+    "c35": 10,
+    "c49": 5,
+    "c18": 3,
+    "c15": 30,
+    "c12": 30
+   },
+   "bonus": {
+    "dmg_feu": 15,
+    "crit": 3,
+    "cooldown_pct": 12
+   },
+   "droppers": [],
+   "desc": "Cette alliance provient du village de Feudala. Plus proche du porte-bonheur que de la relique magique, elle vous permettra tout de même de faire croire à vos amis que vous avez trouvé l'âme soeur."
+  },
+  "8880": {
+   "name": "Amufafah",
+   "slot": "Amulette",
+   "level": 84,
+   "stats": {
+    "c35": 3,
+    "c34": 3,
+    "c48": 10,
+    "c23": 1,
+    "c14": 25,
+    "c12": 20,
+    "c11": 40,
+    "c10": 25
+   },
+   "bonus": {
+    "dmg_terre": 12,
+    "dmg_air": 12,
+    "dmg_neutre": 12,
+    "rate_pct": 8,
+    "kamas_pct": 15,
+    "cooldown_pct": 8
+   },
+   "droppers": [],
+   "desc": "Ce collier donne une furieuse envie de rugir à son possesseur, simplement parce que les moustaches du Mufafah qui l'ornent lui chatouillent les tétons."
+  },
+  "9157": {
+   "name": "Amublop Multicolore Royale",
+   "slot": "Amulette",
+   "level": 90,
+   "stats": {
+    "c34": 3,
+    "c1": 1,
+    "c17": 30,
+    "c80": 6,
+    "c12": 30,
+    "c11": 70
+   },
+   "bonus": {
+    "dmg_pct": 15,
+    "dmg_flat": 12,
+    "rate_pct": 15,
+    "cooldown_pct": 12
+   },
+   "droppers": [],
+   "desc": "Sans additif ni colorant, cette amulette serait tout simplement transparente. Rassurez-vous, personne ne vous demandera de la manger."
+  },
+  "8278": {
+   "name": "Mules du Dragon Cochon",
+   "slot": "Bottes",
+   "level": 93,
+   "stats": {
+    "c84": 10,
+    "c85": 10,
+    "c86": 10,
+    "c48": 10,
+    "c80": 3,
+    "c26": 1,
+    "c12": 25,
+    "c11": 70,
+    "c23": 1,
+    "c13": 40
+   },
+   "bonus": {
+    "dmg_eau": 20,
+    "dmg_flat": 6,
+    "rate_pct": 8,
+    "kamas_pct": 15,
+    "cooldown_pct": 10,
+    "summons": 1
+   },
+   "droppers": [],
+   "desc": "Une bonne paire de mules et vous vous sentez de suite plus fort, plus puissant, plus performant. Alors que ce ne sont que des mules."
+  },
+  "912": {
+   "name": "Bottes Dorées d'Hogmeiser",
+   "slot": "Bottes",
+   "level": 99,
+   "stats": {
+    "c26": 2,
+    "c84": 12,
+    "c86": 12,
+    "c85": 12,
+    "c11": 70,
+    "c80": 6,
+    "c18": 8,
+    "c14": 50,
+    "c12": 40
+   },
+   "bonus": {
+    "dmg_air": 25,
+    "dmg_flat": 12,
+    "crit": 8,
+    "cooldown_pct": 16,
+    "summons": 2
+   },
+   "droppers": [],
+   "desc": "Ces magnifiques bottes d'Hogmeiser sont recouvertes d'une fine couche de pierres précieuses, pour les rendre insensibles à certaines attaques magiques. C'est avec ces bottes que Brouce Boulgoure a écrasé la tête du Roi des Abraknydes il y a très longtemps, pour animer l'ouverture de la foire du Trool."
+  },
+  "6812": {
+   "name": "Slip du Chef Bwork",
+   "slot": "Ceinture",
+   "level": 100,
+   "stats": {
+    "c35": 5,
+    "c36": 5,
+    "c48": 5,
+    "c80": 4,
+    "c18": 4,
+    "c14": 35,
+    "c12": 25,
+    "c11": 45,
+    "c10": 35
+   },
+   "bonus": {
+    "dmg_terre": 18,
+    "dmg_air": 18,
+    "dmg_neutre": 18,
+    "dmg_flat": 8,
+    "crit": 4,
+    "kamas_pct": 7,
+    "cooldown_pct": 10
+   },
+   "droppers": [],
+   "desc": "Ce slip en cuir violet se suffit à lui-même, vous pouvez vous contenter de ne porter que ça, vous aurez tout de même fière allure, à condition qu'il soit à votre taille et qu'il ne vous tombe pas sur les genoux lors d'une partie de corde à sauter un peu trop mouvementée."
+  },
+  "8454": {
+   "name": "Gantelet du Rat Blanc",
+   "slot": "Anneau",
+   "level": 101,
+   "stats": {
+    "c83": 6,
+    "c87": 6,
+    "c84": 6,
+    "c85": 6,
+    "c86": 6,
+    "c80": 4,
+    "c12": 20,
+    "c11": 40,
+    "c10": 20,
+    "c14": 30
+   },
+   "bonus": {
+    "dmg_terre": 10,
+    "dmg_air": 15,
+    "dmg_neutre": 10,
+    "dmg_flat": 8,
+    "cooldown_pct": 8
+   },
+   "droppers": [],
+   "desc": "Ce gantelet appartenait à Marie Thé, cuisinière du palais de Bonta. Elle s'en servait pour assommer les Bouftous qui refusaient de se faire égorger, les plantes sauvages qui ne voulaient pas aller dans le saladier, et les clients qui ne voulaient pas les manger."
+  },
+  "8271": {
+   "name": "Anneau du Dragon Cochon",
+   "slot": "Anneau",
+   "level": 108,
+   "stats": {
+    "c10": 35,
+    "c80": 5,
+    "c44": 150,
+    "c12": 25,
+    "c17": 5,
+    "c18": 4,
+    "c48": 10,
+    "c14": 35,
+    "c11": 80,
+    "c13": 35
+   },
+   "bonus": {
+    "dmg_terre": 18,
+    "dmg_eau": 18,
+    "dmg_air": 18,
+    "dmg_neutre": 18,
+    "dmg_pct": 2,
+    "dmg_flat": 10,
+    "crit": 4,
+    "kamas_pct": 15,
+    "cooldown_pct": 10
+   },
+   "droppers": [],
+   "desc": "Cet anneau en cuir et en ivoire permet de stimuler plus facilement vos partenaires."
+  },
+  "8412": {
+   "name": "Anneau du Mominotor",
+   "slot": "Anneau",
+   "level": 111,
+   "stats": {
+    "c36": 5,
+    "c34": 5,
+    "c48": 15,
+    "c80": 5,
+    "c49": 5,
+    "c13": 30,
+    "c15": 30,
+    "c11": 100
+   },
+   "bonus": {
+    "dmg_feu": 15,
+    "dmg_eau": 15,
+    "dmg_flat": 10,
+    "kamas_pct": 22
+   },
+   "droppers": [],
+   "desc": "Cet anneau confectionné à partir de bandelettes de Mominotor enroulées sur elles-mêmes, sent plutôt mauvais, et est assez laid, mais fera un très bon pansement lorsque vous vous coincerez un doigt dans une des portes du labyrinthe du Minotoror."
+  }
+ }
+}
