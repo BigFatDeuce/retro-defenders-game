@@ -25,12 +25,12 @@
 
 ## ✨ Features
 
-- **12 classes, 12 towers.** Cra, Feca, Osamodas, Enutrof, Sram, Xelor, Ecaflip, Eniripsa, Iop, Sadida, Sacrier and Pandawa, each with their own spells, two evolution paths and outfits that change as they level up.
+- **12 classes, 12 towers.** Cra, Feca, Osamodas, Enutrof, Sram, Xelor, Ecaflip, Eniripsa, Iop, Sadida, Sacrier and Pandawa, each with their own spells, two evolution paths and outfits that change as they level up. Each class has a full sheet: every level's cost, damage, damage per second, attack speed and range, every spell explained, summons, passive and masteries.
 - **An 18-map campaign** across Amakna, Astrub, Sidimote, Pandala and beyond, from Astrub Fields to Ilyzaelle's Lookout, with a difficulty curve that rises map after map.
 - **147 monsters** from the original game, each with its own resistances, bosses that charge through your lines, and summoners. Slowed, burning, poisoned or stunned monsters show it with effects from the original game. The bestiary gives each one a sheet with its weaknesses, abilities and maps.
 - **12 heroes** to send around the battlefield, each with a special spell and points to spend as they level up, **plus a secret one**: finish the campaign to unmask Vil Smisse the Rogue, who scatters skull bombs on the road and sets them all off at once with his Detonator.
 - **Special waves:** once per battle, a random wave turns into a rush of monsters that fits the map (Tofus, Gobballs, bandits, Bworks and 26 more), announced by an animated banner.
-- **113 items** dropped in battle that boost your towers, collected on their own page, plus a star upgrade tree and achievements.
+- **113 items** dropped in battle that boost your towers, collected on their own page, plus a star upgrade tree and 25 achievements.
 - **Ultimate Mode:** endless stages generated from a seed, with new maps, terrain and waves every stage, and optional challenges for a higher score.
 - **Daily challenge:** every day, the same seed, pacts, hero and team for everyone, always on Insane. Beat your best score of the day.
 - **Tactical pause:** stop time to build, upgrade, move your hero and line up your spells, or speed the battle up to ×3.
@@ -38,6 +38,7 @@
 - **Battle report:** after each battle, see the damage, share and kills of every class (and how many you placed), your hero and your spells, plus the battle in figures.
 - **Map interactions:** fell a tree across the path, roll logs, call the tide and more.
 - **Player profiles:** up to five players on one device, each with their own progress and a face picked among 30 characters of the game; switch, rename or start over at any time.
+- **Game feel:** losing a life shows (red screen edges, a heart that shatters where the monster went out), and the pointer answers every click and drag.
 - **Plays your way:** mouse and keyboard, full gamepad support, or touch, with a colour-blind mode and a reduced-motion option.
 - **5 languages:** English, French, Spanish, German and Portuguese.
 
@@ -84,6 +85,12 @@
     <td align="center"><sub>Once per battle, a special wave rushes in</sub></td>
     <td align="center"><sub>The secret Rogue's bombs, then his Detonator</sub></td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="media/class-sheet.jpg" alt="A class sheet"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub>Every class has its sheet: levels, stats and spells</sub></td>
+  </tr>
 </table>
 
 ### The main menu
@@ -124,7 +131,7 @@ Updates install themselves: when a new version is out, the game offers it at sta
 
 1. Go to the **[latest release](https://github.com/BigFatDeuce/retro-defenders-game/releases/latest)**.
 2. Download the **Linux zip** (the file ending in **`-linux.zip`**) and unzip it into a folder.
-3. Run **`./RetroDefenders.x86_64`** (or double-click it). If your unzip tool dropped the permission, run `chmod +x RetroDefenders.x86_64` first. Keep the `data` folder next to it.
+3. Run **`./RetroDefenders.x86_64`** (or double-click it). If your unzip tool dropped the permission, run `chmod +x RetroDefenders.x86_64` first. Keep the `data` folder next to it. Run `./add-to-menu.sh` once to add the game to your application menu with its icon.
 4. *4K screen?* Unzip the same **4K pack** (**`-pack-4K.zip`**) into the same folder.
 
 Updates install themselves like on Windows: the game downloads the new version, replaces its files and restarts (it uses `unzip`, Python 3 or `bsdtar`, one of which nearly every distribution has).
