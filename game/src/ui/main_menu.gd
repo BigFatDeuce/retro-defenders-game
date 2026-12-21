@@ -3,7 +3,7 @@ extends Control
 ## campaign (map choice), the twelve classes, the bestiary. Options open over any page.
 
 const HALF_LIFE := 0.7  ## pointer clearing in the clouds fades with this half-life (s)
-const DISCORD_URL := "https://discord.gg/N8f62M2eaK"
+const DISCORD_URL := "https://discord.gg/dt4aP5VK4D"
 const DISCORD_COLOR := Color("7983f5")  ## Discord's blurple, a little lighter to read on the dark buttons
 
 var _clouds: ColorRect
